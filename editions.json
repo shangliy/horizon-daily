@@ -1,8 +1,27 @@
 {
-  "latest_date": "2026-11-28",
+  "latest_date": "2026-11-29",
   "default_language": "zh",
-  "updated_at": "2026-11-28T04:28:12Z",
+  "updated_at": "2026-11-29T03:25:32Z",
   "editions": [
+    {
+      "date": "2026-11-29",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "titles": {
+        "zh": "地平线每日快报",
+        "en": "Horizon Daily"
+      },
+      "selected_count": {
+        "zh": 11,
+        "en": 11
+      },
+      "top_headline": {
+        "zh": "头部 AI 实验室或找到破解 RSA 加密的算法",
+        "en": "Leading AI Labs May Have Found RSA Encryption-Breaking Algorithm"
+      }
+    },
     {
       "date": "2026-11-28",
       "languages": [

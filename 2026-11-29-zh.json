@@ -1,0 +1,1101 @@
+{
+  "meta": {
+    "title": "地平线每日快报",
+    "overline": "地平线 · 每日数字大报",
+    "subtitle": "你只需享受新闻，剩下交给地平线 — 多源聚合、AI 研判与深度背景每日速递。",
+    "edition_label": "地平线 · 全球科技与产业快报",
+    "date": "2026-11-29",
+    "date_display": "2026年11月29日 星期日",
+    "updated_at": "03:25 UTC",
+    "language": "zh",
+    "lang_key": "zh",
+    "total_fetched": 51,
+    "selected_count": 11,
+    "avg_score": 7.5,
+    "top_score": 9.0,
+    "drop_rate": 78,
+    "source_count": 3,
+    "profile_count": 2,
+    "wire_code": "A4",
+    "index_code": "A5"
+  },
+  "ticker": [
+    {
+      "kind": "tag",
+      "label": "#AI",
+      "tag": "AI",
+      "metric": "7 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#machine learning",
+      "tag": "machine learning",
+      "metric": "4 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#security",
+      "tag": "security",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#technology",
+      "tag": "technology",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#software engineering",
+      "tag": "software engineering",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#cryptography",
+      "tag": "cryptography",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#RSA",
+      "tag": "RSA",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#algorithm",
+      "tag": "algorithm",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#AI models",
+      "tag": "AI models",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Hugging Face",
+      "tag": "Hugging Face",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-1",
+      "label": "头部 AI 实验室或找到破解 RSA 加密的算法",
+      "metric": "▲ 9.0",
+      "delta": "hot"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-2",
+      "label": "Hugging Face 上的 GGUF LLM 模型…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-3",
+      "label": "Q.ANT CEO Michael Förtsch 谈…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-4",
+      "label": "Embo 从隐秘状态中浮出水面，获得 1.1 亿美元种…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-5",
+      "label": "代码驱动的 AI 插图比专用图像模型更有用",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-6",
+      "label": "任务框架如何改变 Claude Code 的工作方式？…",
+      "metric": "▲ 7.0",
+      "delta": "up"
+    }
+  ],
+  "front_page": {
+    "lead_id": "story-1",
+    "left_ids": [
+      "story-2",
+      "story-3",
+      "story-4"
+    ],
+    "right_ids": [
+      "story-10",
+      "story-11"
+    ],
+    "spotlight_left_ids": [
+      "story-2",
+      "story-6",
+      "story-5",
+      "story-7"
+    ],
+    "spotlight_right_ids": [
+      "story-6",
+      "story-2",
+      "story-3",
+      "story-4"
+    ]
+  },
+  "sections": [
+    {
+      "code": "A2",
+      "dom_id": "sec-tech-news",
+      "profile_id": "tech-news",
+      "name": "科技新闻",
+      "item_ids": [
+        "story-1",
+        "story-2",
+        "story-3",
+        "story-4",
+        "story-5",
+        "story-6",
+        "story-7",
+        "story-8",
+        "story-9"
+      ]
+    },
+    {
+      "code": "A3",
+      "dom_id": "sec-finance-news",
+      "profile_id": "finance-news",
+      "name": "财经新闻",
+      "item_ids": [
+        "story-10",
+        "story-11"
+      ]
+    }
+  ],
+  "wire": [
+    {
+      "id": "wire-community",
+      "title": "社区热榜 · HN / Reddit",
+      "style": "numbered",
+      "item_ids": [
+        "story-2",
+        "story-6"
+      ]
+    },
+    {
+      "id": "wire-builders",
+      "title": "开源与社交 · GitHub / Bluesky / X",
+      "style": "badged",
+      "item_ids": []
+    },
+    {
+      "id": "wire-editorial",
+      "title": "论文、媒体与预测 · RSS / arXiv / Polymarket",
+      "style": "kicker",
+      "item_ids": [
+        "story-1",
+        "story-3",
+        "story-4",
+        "story-5",
+        "story-7",
+        "story-8",
+        "story-9",
+        "story-10"
+      ]
+    }
+  ],
+  "source_breakdown": [
+    {
+      "source_type": "rss",
+      "label": "RSS 订阅",
+      "count": 7,
+      "pct": 64
+    },
+    {
+      "source_type": "telegram",
+      "label": "Telegram",
+      "count": 2,
+      "pct": 18
+    },
+    {
+      "source_type": "hackernews",
+      "label": "Hacker News",
+      "count": 2,
+      "pct": 18
+    }
+  ],
+  "top_tags": [
+    {
+      "tag": "AI",
+      "count": 7
+    },
+    {
+      "tag": "machine learning",
+      "count": 4
+    },
+    {
+      "tag": "security",
+      "count": 2
+    },
+    {
+      "tag": "technology",
+      "count": 2
+    },
+    {
+      "tag": "software engineering",
+      "count": 2
+    },
+    {
+      "tag": "cryptography",
+      "count": 1
+    },
+    {
+      "tag": "RSA",
+      "count": 1
+    },
+    {
+      "tag": "algorithm",
+      "count": 1
+    },
+    {
+      "tag": "AI models",
+      "count": 1
+    },
+    {
+      "tag": "Hugging Face",
+      "count": 1
+    },
+    {
+      "tag": "malware",
+      "count": 1
+    },
+    {
+      "tag": "photonic processors",
+      "count": 1
+    },
+    {
+      "tag": "energy efficiency",
+      "count": 1
+    },
+    {
+      "tag": "hardware",
+      "count": 1
+    },
+    {
+      "tag": "artificial intelligence",
+      "count": 1
+    },
+    {
+      "tag": "robotics",
+      "count": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "story-1",
+      "item_id": "telegram:zaihuapd:45424",
+      "rank": 1,
+      "group_index": 1,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "头部 AI 实验室或找到破解 RSA 加密的算法",
+      "summary": "多名计算机科学家表示，部分头部 AI 实验室可能已找到能在多项式时间内破解 RSA 等公钥密码体系的算法。这一消息尚未得到证实，但如果属实，将对密码学安全产生重大影响。",
+      "score": 9.0,
+      "score_display": "9.0",
+      "reason": "The claim of a potential algorithm that could break RSA encryption represents a groundbreaking development in cryptography and security, with significant implications for software engineering and AI systems.",
+      "url": "https://www.nature.com/articles/d41586-026-03875-6",
+      "domain": "nature.com",
+      "discussion_url": null,
+      "source_type": "telegram",
+      "source_label": "Telegram",
+      "sub_source": "zaihuapd",
+      "author": "zaihuapd",
+      "category": "科技快讯",
+      "published_at": "2026-11-28T16:41:27+00:00",
+      "time_display": "11月28日 16:41",
+      "tags": [
+        "cryptography",
+        "AI",
+        "RSA",
+        "security",
+        "algorithm"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "多名计算机科学家表示，部分头部 AI 实验室可能已找到能在多项式时间内破解 RSA 等公钥密码体系的算法。这一消息尚未得到证实，但如果属实，将对密码学安全产生重大影响。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "RSA 加密背景",
+          "content": "RSA 加密算法（Rivest–Shamir–Adleman）是最早的公钥密码体系之一，广泛用于安全数据传输。该算法于 1977 年首次公开，由 Ron Rivest、Adi Shamir 和 Leonard Adleman 提出，至今仍是保护网络银行和私人通信的重要技术。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "如果这一算法得到证实并有效实施，将对使用 RSA 加密的在线银行和私人通信等领域构成严重威胁，迫使相关系统进行紧急更新以增强安全性。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "RSA 加密背景",
+          "content": "RSA 加密算法（Rivest–Shamir–Adleman）是最早的公钥密码体系之一，广泛用于安全数据传输。该算法于 1977 年首次公开，由 Ron Rivest、Adi Shamir 和 Leonard Adleman 提出，至今仍是保护网络银行和私人通信的重要技术。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "如果这一算法得到证实并有效实施，将对使用 RSA 加密的在线银行和私人通信等领域构成严重威胁，迫使相关系统进行紧急更新以增强安全性。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "RSA cryptosystem - Wikipedia",
+          "url": "https://en.m.wikipedia.org/wiki/RSA_cryptosystem",
+          "domain": "en.m.wikipedia.org"
+        }
+      ],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-2",
+      "item_id": "hackernews:story:50676752",
+      "rank": 2,
+      "group_index": 2,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "Hugging Face 上的 GGUF LLM 模型隐藏恶意软件影响 2400 名用户",
+      "summary": "一项安全漏洞涉及 Hugging Face 上的 GGUF LLM 模型，影响了 2400 名用户。这一事件引发了关于模型安全性和安全实践的讨论，突显了在软件工程和机器学习中 AI 模型的安全性和完整性的重要性。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses a significant security issue involving malicious models on a popular platform, which raises important concerns about the safety and integrity of AI models in software engineering and machine learning. The community engagement indicates a high level of interest and concern among readers.",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "domain": "malspark.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50676752",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "homarp",
+      "author": "homarp",
+      "category": "AI 资讯",
+      "published_at": "2026-11-28T11:57:04+00:00",
+      "time_display": "11月28日 11:57",
+      "tags": [
+        "security",
+        "machine learning",
+        "AI models",
+        "Hugging Face",
+        "malware"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "一项安全漏洞涉及 Hugging Face 上的 GGUF LLM 模型，影响了 2400 名用户。这一事件引发了关于模型安全性和安全实践的讨论，突显了在软件工程和机器学习中 AI 模型的安全性和完整性的重要性。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "GGUF 格式概述",
+          "content": "GGUF（GGML 统一格式）是一种二进制文件格式，用于打包模型权重、分词器数据、架构元数据和量化信息，便于在基于 GGML 的运行时（如 llama.cpp）进行推理。Hugging Face Hub 支持 GGUF 格式，并为其提供了优化的加载和保存功能，使其在推理过程中非常高效。该格式已成为分发量化大型语言模型的标准格式。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "受影响的用户可能面临安全风险，尤其是在下载和执行大型模型时，增加了恶意软件感染的可能性。用户需要更加谨慎地审查模型来源和内容，以保护自身安全。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些用户表达了对模型安全性的担忧，认为在集中化平台上下载和执行大型模型的风险增加了。还有人指出，恶意软件可能通过元数据文件注入，而不是通过模型权重进行污染，这使得检测变得更加复杂。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "GGUF 格式概述",
+          "content": "GGUF（GGML 统一格式）是一种二进制文件格式，用于打包模型权重、分词器数据、架构元数据和量化信息，便于在基于 GGML 的运行时（如 llama.cpp）进行推理。Hugging Face Hub 支持 GGUF 格式，并为其提供了优化的加载和保存功能，使其在推理过程中非常高效。该格式已成为分发量化大型语言模型的标准格式。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "受影响的用户可能面临安全风险，尤其是在下载和执行大型模型时，增加了恶意软件感染的可能性。用户需要更加谨慎地审查模型来源和内容，以保护自身安全。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些用户表达了对模型安全性的担忧，认为在集中化平台上下载和执行大型模型的风险增加了。还有人指出，恶意软件可能通过元数据文件注入，而不是通过模型权重进行污染，这使得检测变得更加复杂。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "GGUF - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/GGUF",
+          "domain": "en.wikipedia.org"
+        },
+        {
+          "id": "tool-1-2",
+          "title": "GGUF · Hugging Face",
+          "url": "https://huggingface.co/docs/hub/gguf",
+          "domain": "huggingface.co"
+        },
+        {
+          "id": "tool-1-3",
+          "title": "GGUF Format: A Complete Guide to Local LLM Inference",
+          "url": "https://www.datacamp.com/tutorial/gguf-format-a-complete-guide",
+          "domain": "datacamp.com"
+        }
+      ],
+      "engagement": [
+        "277 热度",
+        "89 评论"
+      ],
+      "engagement_weight": 505,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-3",
+      "item_id": "rss:www.techmeme.com_feed.xml:810528e56bb04b07",
+      "rank": 3,
+      "group_index": 3,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "Q.ANT CEO Michael Förtsch 谈 AI 光子处理器的开发与挑战",
+      "summary": "Q.ANT 的首席执行官 Michael Förtsch 在采访中讨论了该公司正在开发的 AI 光子处理器，这些处理器可能采用 90 纳米工艺节点，旨在提高能效并减少运行 AI 模型所需的能量。采访中还提到了技术和采用方面的挑战。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The Q&A discusses innovative AI photonic processors, highlighting their potential for energy efficiency and the challenges of adoption, which is relevant and significant for advancements in AI and computing technology.",
+      "url": "https://www.techmeme.com/261128/p6#a261128p6",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI 资讯",
+      "published_at": "2026-11-28T14:40:01+00:00",
+      "time_display": "11月28日 14:40",
+      "tags": [
+        "AI",
+        "photonic processors",
+        "energy efficiency",
+        "technology",
+        "hardware"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "Q.ANT 的首席执行官 Michael Förtsch 在采访中讨论了该公司正在开发的 AI 光子处理器，这些处理器可能采用 90 纳米工艺节点，旨在提高能效并减少运行 AI 模型所需的能量。采访中还提到了技术和采用方面的挑战。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "光子处理器利用光波进行计算，具有潜在的高能效和快速处理能力。Q.ANT 致力于通过这种新型处理器来推动 AI 技术的发展，尤其是在能耗方面。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "光子处理器利用光波进行计算，具有潜在的高能效和快速处理能力。Q.ANT 致力于通过这种新型处理器来推动 AI 技术的发展，尤其是在能耗方面。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-4",
+      "item_id": "rss:www.techmeme.com_feed.xml:e51fbe0604d91237",
+      "rank": 4,
+      "group_index": 4,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "Embo 从隐秘状态中浮出水面，获得 1.1 亿美元种子轮融资",
+      "summary": "Embo 宣布从隐秘状态中浮出水面，获得由 a16z 领投的 1.1 亿美元种子轮融资，旨在开发基于大量互联网视频训练的先进机器人模型。该公司的目标是构建下一代前沿人工智能模型，具备对物理现实的深刻理解和精细的运动技能。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The emergence of Embo with significant funding and a focus on developing advanced AI models for robotics represents an important development in the field, particularly given the potential impact of their technology on robotics and AI applications.",
+      "url": "https://www.techmeme.com/261128/p1#a261128p1",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI 资讯",
+      "published_at": "2026-11-28T05:50:02+00:00",
+      "time_display": "11月28日 05:50",
+      "tags": [
+        "artificial intelligence",
+        "robotics",
+        "funding",
+        "machine learning"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "融资与发展",
+          "content": "Embo 宣布从隐秘状态中浮出水面，获得由 a16z 领投的 1.1 亿美元种子轮融资，旨在开发基于大量互联网视频训练的先进机器人模型。该公司的目标是构建下一代前沿人工智能模型，具备对物理现实的深刻理解和精细的运动技能。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "技术背景",
+          "content": "Embo 专注于开发世界模型，这些模型利用互联网视频数据来训练机器人，以提升其在复杂环境中的操作能力。这一领域的进展可能会对机器人技术和人工智能应用产生深远影响。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "技术背景",
+          "content": "Embo 专注于开发世界模型，这些模型利用互联网视频数据来训练机器人，以提升其在复杂环境中的操作能力。这一领域的进展可能会对机器人技术和人工智能应用产生深远影响。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-5",
+      "item_id": "rss:simonwillison.net_atom_everything_:dd05f6b63cb65485",
+      "rank": 5,
+      "group_index": 5,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "代码驱动的 AI 插图比专用图像模型更有用",
+      "summary": "2026 年下半年发布的前沿大型语言模型（LLM）在视觉推理和创意设计方面表现显著优于其前身。这些模型能够通过代码生成 2D 图像或 3D 模型，用户可以在此基础上进行进一步编辑，避免了传统文本输入、图像输出模型的奇怪问题。这种代码驱动的图像生成方法在软件工程和 AI 社区中被认为更具优势。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses significant advancements in large language models (LLMs) related to visual reasoning and design capabilities, highlighting a novel approach to generating images through code, which is relevant and valuable for the software engineering and AI communities.",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "domain": "simonwillison.net",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Simon Willison",
+      "author": "Simon Willison",
+      "category": "AI 工具",
+      "published_at": "2026-11-28T17:45:40+00:00",
+      "time_display": "11月28日 17:45",
+      "tags": [
+        "AI",
+        "machine learning",
+        "software engineering",
+        "visual design"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "2026 年下半年发布的前沿大型语言模型（LLM）在视觉推理和创意设计方面表现显著优于其前身。这些模型能够通过代码生成 2D 图像或 3D 模型，用户可以在此基础上进行进一步编辑，避免了传统文本输入、图像输出模型的奇怪问题。这种代码驱动的图像生成方法在软件工程和 AI 社区中被认为更具优势。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "近年来，随着大型语言模型的不断发展，视觉推理能力得到了显著提升。传统的 AI 图像生成工具，如 Stable Diffusion 和 DALL-E，主要依赖于直接输出位图图形，而新一代的 LLM 则通过编写代码来生成图像，提供了更高的灵活性和可编辑性。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "对于软件开发者和设计师而言，代码驱动的图像生成方法提供了更高的可编辑性和灵活性，使得他们能够更方便地创建和修改视觉内容，从而提高工作效率。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "近年来，随着大型语言模型的不断发展，视觉推理能力得到了显著提升。传统的 AI 图像生成工具，如 Stable Diffusion 和 DALL-E，主要依赖于直接输出位图图形，而新一代的 LLM 则通过编写代码来生成图像，提供了更高的灵活性和可编辑性。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "对于软件开发者和设计师而言，代码驱动的图像生成方法提供了更高的可编辑性和灵活性，使得他们能够更方便地创建和修改视觉内容，从而提高工作效率。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-6",
+      "item_id": "hackernews:story:50676390",
+      "rank": 6,
+      "group_index": 6,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "任务框架如何改变 Claude Code 的工作方式？初步研究",
+      "summary": "这篇文章探讨了任务框架对 Claude Code 性能的影响，引发了社区对人工智能开发伦理问题的广泛讨论。研究表明，任务的呈现方式可能会影响 Claude Code 的表现，尤其是在竞争性实践方面。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article presents a preliminary study on how task framing may influence the performance of Claude Code, which is relevant to ongoing discussions in AI and software engineering. The community comments indicate a substantive debate about the implications of the findings, particularly regarding competitive practices in AI tools.",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "domain": "xinyadu.github.io",
+      "discussion_url": "https://news.ycombinator.com/item?id=50676390",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "abedelez",
+      "author": "abedelez",
+      "category": "AI 资讯",
+      "published_at": "2026-11-28T10:37:40+00:00",
+      "time_display": "11月28日 10:37",
+      "tags": [
+        "AI",
+        "software engineering",
+        "machine learning",
+        "community debate"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "这篇文章探讨了任务框架对 Claude Code 性能的影响，引发了社区对人工智能开发伦理问题的广泛讨论。研究表明，任务的呈现方式可能会影响 Claude Code 的表现，尤其是在竞争性实践方面。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Claude Code 是由 Anthropic 开发的生成式 AI 聊天机器人，旨在帮助用户进行创意任务，包括代码生成。自 2024 年 6 月起，Claude 引入了生成和交互代码片段的功能，并在 2025 年增加了网络搜索功能。这些功能的变化使得 Claude Code 的性能和用户体验成为研究的重点，尤其是在任务框架的影响方面。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一研究结果可能促使开发者重新考虑如何设计和呈现任务，以优化 Claude Code 的性能，同时也引发了对 AI 工具竞争性行为的关注。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "[seizethecheese] 指出，Claude 的服务条款明确禁止构建竞争产品，这被认为是反竞争的行为。其他用户也讨论了 Claude 可能故意降低性能的情况，表明社区对这一问题的关注和分歧。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Claude Code 是由 Anthropic 开发的生成式 AI 聊天机器人，旨在帮助用户进行创意任务，包括代码生成。自 2024 年 6 月起，Claude 引入了生成和交互代码片段的功能，并在 2025 年增加了网络搜索功能。这些功能的变化使得 Claude Code 的性能和用户体验成为研究的重点，尤其是在任务框架的影响方面。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一研究结果可能促使开发者重新考虑如何设计和呈现任务，以优化 Claude Code 的性能，同时也引发了对 AI 工具竞争性行为的关注。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "[seizethecheese] 指出，Claude 的服务条款明确禁止构建竞争产品，这被认为是反竞争的行为。其他用户也讨论了 Claude 可能故意降低性能的情况，表明社区对这一问题的关注和分歧。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Claude (AI) - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Claude_%28AI%29",
+          "domain": "en.wikipedia.org"
+        }
+      ],
+      "engagement": [
+        "932 热度",
+        "360 评论"
+      ],
+      "engagement_weight": 1702,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-7",
+      "item_id": "rss:www.techmeme.com_feed.xml:803f853146aa50e5",
+      "rank": 7,
+      "group_index": 7,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "伊朗利用 Starlink 进行军事攻击，SpaceX 随后实施新限制",
+      "summary": "据报道，伊朗在战争初期利用 Starlink 技术对美国军队发动攻击，促使 SpaceX 实施新限制并暂停其间接转售计划。此举表明了卫星通信在军事应用中的重要性，以及对相关安全问题的影响。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses the use of Starlink technology by Iran in military operations, highlighting significant implications for satellite communication and security, which is relevant to the technology industry and software engineering.",
+      "url": "https://www.techmeme.com/261128/p10#a261128p10",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI 资讯",
+      "published_at": "2026-11-28T21:20:01+00:00",
+      "time_display": "11月28日 21:20",
+      "tags": [
+        "satellite technology",
+        "military applications",
+        "cybersecurity",
+        "SpaceX",
+        "Iran"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "据报道，伊朗在战争初期利用 Starlink 技术对美国军队发动攻击，促使 SpaceX 实施新限制并暂停其间接转售计划。此举表明了卫星通信在军事应用中的重要性，以及对相关安全问题的影响。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "在伊朗战争初期，伊朗 reportedly 利用 Starlink 技术进行军事攻击，尤其是在无人机操作方面。此后，SpaceX 对 Starlink 的销售施加了更多限制，并暂停了其间接转售计划。这一变化反映了 SpaceX 对其卫星通信服务在军事用途上的关注和管理。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一事件可能导致 SpaceX 对其卫星服务的使用进行更严格的监管，从而影响到其他国家和组织的接入和使用方式。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "在伊朗战争初期，伊朗 reportedly 利用 Starlink 技术进行军事攻击，尤其是在无人机操作方面。此后，SpaceX 对 Starlink 的销售施加了更多限制，并暂停了其间接转售计划。这一变化反映了 SpaceX 对其卫星通信服务在军事用途上的关注和管理。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一事件可能导致 SpaceX 对其卫星服务的使用进行更严格的监管，从而影响到其他国家和组织的接入和使用方式。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Iran reportedly used Starlink in military operations against U.S.",
+          "url": "https://www.yahoo.com/news/politics/articles/iran-reportedly-used-starlink-military-222801643.html",
+          "domain": "yahoo.com"
+        }
+      ],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-8",
+      "item_id": "rss:www.techmeme.com_feed.xml:87e284b6fc120f52",
+      "rank": 8,
+      "group_index": 8,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "谷歌要求 AI 代理使用 MCP 服务器访问 Workspace 应用",
+      "summary": "谷歌宣布，从 2026 年 2 月开始，AI 代理必须使用 MCP 服务器而非 REST API 来访问 Workspace 应用。这一新要求引发了开发者的强烈反对，可能会影响 AI 集成的开发方式。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The announcement about Google's requirement for AI agents to use MCP servers instead of the REST API to access Workspace apps is significant for developers and could impact how AI integrations are developed, drawing notable backlash from the developer community.",
+      "url": "https://www.techmeme.com/261128/p9#a261128p9",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI 资讯",
+      "published_at": "2026-11-28T19:30:01+00:00",
+      "time_display": "11月28日 19:30",
+      "tags": [
+        "Google",
+        "AI",
+        "Developer News",
+        "Workspace",
+        "API Changes"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "谷歌宣布，从 2026 年 2 月开始，AI 代理必须使用 MCP 服务器而非 REST API 来访问 Workspace 应用。这一新要求引发了开发者的强烈反对，可能会影响 AI 集成的开发方式。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "谷歌最近宣布，从 2027 年 2 月开始，所有 AI 代理必须使用 MCP 服务器而非 REST API 来访问 Workspace 应用。这一变化旨在加强对 AI 助手访问谷歌生产力应用的控制，可能会影响开发者如何集成 AI 功能。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "谷歌最近宣布，从 2027 年 2 月开始，所有 AI 代理必须使用 MCP 服务器而非 REST API 来访问 Workspace 应用。这一变化旨在加强对 AI 助手访问谷歌生产力应用的控制，可能会影响开发者如何集成 AI 功能。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-9",
+      "item_id": "rss:www.techmeme.com_feed.xml:1e6b0e8910a1cd69",
+      "rank": 9,
+      "group_index": 9,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "美国航空航天和国防行业在 AI 数据中心繁荣中面临资源短缺",
+      "summary": "美国航空航天和国防行业因 AI 数据中心的快速发展而面临资源短缺，包括内存芯片、劳动力、土地、电力和工厂基础设施。这些短缺可能会影响技术开发和供应链的稳定性。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses significant challenges faced by the US aerospace and defense sector in securing critical resources amid the AI data center boom, highlighting issues that could impact technology development and supply chains.",
+      "url": "https://www.techmeme.com/261128/p7#a261128p7",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI 资讯",
+      "published_at": "2026-11-28T16:15:03+00:00",
+      "time_display": "11月28日 16:15",
+      "tags": [
+        "aerospace",
+        "defense",
+        "AI",
+        "supply chain",
+        "technology"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "美国航空航天和国防行业因 AI 数据中心的快速发展而面临资源短缺，包括内存芯片、劳动力、土地、电力和工厂基础设施。这些短缺可能会影响技术开发和供应链的稳定性。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "美国航空航天和国防部门正面临由于人工智能数据中心的快速增长而导致的资源短缺问题。这一现象使得该行业在获取关键资源（如内存芯片、劳动力、土地、电力和工厂基础设施）方面面临重大挑战。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "美国航空航天和国防部门正面临由于人工智能数据中心的快速增长而导致的资源短缺问题。这一现象使得该行业在获取关键资源（如内存芯片、劳动力、土地、电力和工厂基础设施）方面面临重大挑战。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "AI data centre boom piles pressure on stressed US defence sector",
+          "url": "https://www.ft.com/content/76143592-b1c8-42d2-bf4c-17aa87255467?syn-25a6b1a6=1",
+          "domain": "ft.com"
+        }
+      ],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-10",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:85ade42912b28083",
+      "rank": 10,
+      "group_index": 1,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "美国 AI 数据中心建设热潮导致建筑劳动力短缺",
+      "summary": "美国的 AI 数据中心建设热潮导致建筑行业出现劳动力短缺，预计 2026 年需要吸引 349,000 名新工人以满足需求。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses the significant impact of the AI data center boom on construction labor in the U.S., highlighting worker shortages, economic implications for local communities, and the response from tech companies to address labor needs. This information is timely and relevant, particularly in the context of ongoing developments in the AI industry and its infrastructure demands.",
+      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "科技市场",
+      "published_at": "2026-11-28T14:00:01+00:00",
+      "time_display": "11月28日 14:00",
+      "tags": [
+        "AI",
+        "Construction",
+        "Labor Market",
+        "Economic Impact",
+        "Tech Industry"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "美国的 AI 数据中心建设热潮导致建筑行业出现劳动力短缺，预计 2026 年需要吸引 349,000 名新工人以满足需求。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "随着技术公司争夺电工、管道工等熟练工人，德克萨斯州阿比林等地的建筑工人流失现象加剧，导致当地建筑成本和时间上升。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "建筑劳动力短缺可能导致阿比林等地的住房建设成本上升，影响当地居民的生活和经济发展。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "随着技术公司争夺电工、管道工等熟练工人，德克萨斯州阿比林等地的建筑工人流失现象加剧，导致当地建筑成本和时间上升。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "建筑劳动力短缺可能导致阿比林等地的住房建设成本上升，影响当地居民的生活和经济发展。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-11",
+      "item_id": "telegram:zaihuapd:45419",
+      "rank": 11,
+      "group_index": 2,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "智利监管机构起诉苹果，寻求 8000 万美元罚款",
+      "summary": "智利国家经济检察院已对苹果提起反垄断诉讼，寻求 8000 万美元罚款，并要求苹果允许侧载、第三方应用商店和外部支付系统。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses a significant antitrust lawsuit against Apple by Chile's National Economic Prosecutor's Office, which seeks a substantial fine and changes to Apple's App Store policies. This could have important implications for Apple's business model and the broader tech industry.",
+      "url": "https://9to5mac.com/2026/11/27/apple-faces-potential-80-million-fine-and-app-store-overhaul-in-chile/",
+      "domain": "9to5mac.com",
+      "discussion_url": null,
+      "source_type": "telegram",
+      "source_label": "Telegram",
+      "sub_source": "zaihuapd",
+      "author": "zaihuapd",
+      "category": "科技快讯",
+      "published_at": "2026-11-28T07:00:18+00:00",
+      "time_display": "11月28日 07:00",
+      "tags": [
+        "antitrust",
+        "Apple",
+        "Chile",
+        "App Store",
+        "regulation"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "事件概述",
+          "content": "智利国家经济检察院已对苹果提起反垄断诉讼，寻求 8000 万美元罚款，并要求苹果允许侧载、第三方应用商店和外部支付系统。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景信息",
+          "content": "该诉讼指控苹果在 iOS 应用分发和应用内购买市场滥用主导地位，影响其商业模式和整个科技行业。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景信息",
+          "content": "该诉讼指控苹果在 iOS 应用分发和应用内购买市场滥用主导地位，影响其商业模式和整个科技行业。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    }
+  ],
+  "editorial": {
+    "headline": "AI技术的安全与伦理双重挑战",
+    "body": "头部AI实验室可能已找到破解RSA加密的算法，这一消息如果属实，将对整个密码学领域带来颠覆性影响。同时，Hugging Face上的GGUF LLM模型出现安全漏洞，影响了2400名用户，暴露了AI模型在安全性和完整性上的隐患。这两则消息共同提醒我们，随着AI技术的飞速发展，安全和伦理问题变得愈发紧迫。\n\n在追求技术进步的同时，如何确保AI的安全性和伦理性将是业界必须面对的重大挑战。我们不能仅仅关注技术的创新，更要关注其潜在的风险，确保技术服务于社会的良性发展。只有在安全和伦理的基础上，AI才能真正为人类带来福祉。",
+    "story_ids": [
+      "story-1",
+      "story-2"
+    ]
+  }
+}
