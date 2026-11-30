@@ -1,0 +1,1213 @@
+{
+  "meta": {
+    "title": "Horizon Daily",
+    "overline": "AI-CURATED BROADSHEET EDITION",
+    "subtitle": "Just enjoy the news — Horizon gathers, ranks, deduplicates, and enriches your daily signal.",
+    "edition_label": "HORIZON · GLOBAL TECH & SIGNAL",
+    "date": "2026-11-30",
+    "date_display": "Monday, November 30, 2026",
+    "updated_at": "03:52 UTC",
+    "language": "en",
+    "lang_key": "en",
+    "total_fetched": 67,
+    "selected_count": 11,
+    "avg_score": 7.4,
+    "top_score": 8.0,
+    "drop_rate": 84,
+    "source_count": 4,
+    "profile_count": 2,
+    "wire_code": "A4",
+    "index_code": "A5"
+  },
+  "ticker": [
+    {
+      "kind": "tag",
+      "label": "#open source",
+      "tag": "open source",
+      "metric": "2 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#AI",
+      "tag": "AI",
+      "metric": "2 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#encryption",
+      "tag": "encryption",
+      "metric": "2 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#software engineering",
+      "tag": "software engineering",
+      "metric": "2 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#cybersecurity",
+      "tag": "cybersecurity",
+      "metric": "2 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#AI Security",
+      "tag": "AI Security",
+      "metric": "1 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Machine Learning",
+      "tag": "Machine Learning",
+      "metric": "1 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#VLM",
+      "tag": "VLM",
+      "metric": "1 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Backdoors",
+      "tag": "Backdoors",
+      "metric": "1 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Weight-Space Programming",
+      "tag": "Weight-Space Programming",
+      "metric": "1 items",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-1",
+      "label": "TrojanMaxxing: Exploiting VLM Backdoors w…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-2",
+      "label": "Ant Group Open-Sources 6 Billion Paramete…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-3",
+      "label": "UT Dallas Develops DNA Storage Technology…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-4",
+      "label": "Anthropic's Upcoming AI Breakthrough in C…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-5",
+      "label": "Post-Quantum Encryption Adoption Insights",
+      "metric": "▲ 7.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-6",
+      "label": "Frequent Testing of Failover Systems Enha…",
+      "metric": "▲ 7.0",
+      "delta": "up"
+    }
+  ],
+  "front_page": {
+    "lead_id": "story-1",
+    "left_ids": [
+      "story-2",
+      "story-3",
+      "story-4"
+    ],
+    "right_ids": [
+      "story-10",
+      "story-11"
+    ],
+    "spotlight_left_ids": [
+      "story-5",
+      "story-6",
+      "story-7",
+      "story-8"
+    ],
+    "spotlight_right_ids": [
+      "story-6",
+      "story-7",
+      "story-9",
+      "story-8"
+    ]
+  },
+  "sections": [
+    {
+      "code": "A2",
+      "dom_id": "sec-tech-news",
+      "profile_id": "tech-news",
+      "name": "Technology News",
+      "item_ids": [
+        "story-1",
+        "story-2",
+        "story-3",
+        "story-4",
+        "story-5",
+        "story-6",
+        "story-7",
+        "story-8",
+        "story-9"
+      ]
+    },
+    {
+      "code": "A3",
+      "dom_id": "sec-finance-news",
+      "profile_id": "finance-news",
+      "name": "Financial News",
+      "item_ids": [
+        "story-10",
+        "story-11"
+      ]
+    }
+  ],
+  "wire": [
+    {
+      "id": "wire-community",
+      "title": "COMMUNITY · HN & REDDIT",
+      "style": "numbered",
+      "item_ids": [
+        "story-1",
+        "story-5",
+        "story-6",
+        "story-7",
+        "story-8",
+        "story-9"
+      ]
+    },
+    {
+      "id": "wire-builders",
+      "title": "OPEN SOURCE, BLUESKY & X",
+      "style": "badged",
+      "item_ids": [
+        "story-4"
+      ]
+    },
+    {
+      "id": "wire-editorial",
+      "title": "PAPERS, MEDIA & POLYMARKET",
+      "style": "kicker",
+      "item_ids": [
+        "story-2",
+        "story-3",
+        "story-10",
+        "story-11"
+      ]
+    }
+  ],
+  "source_breakdown": [
+    {
+      "source_type": "hackernews",
+      "label": "Hacker News",
+      "count": 6,
+      "pct": 55
+    },
+    {
+      "source_type": "telegram",
+      "label": "Telegram",
+      "count": 3,
+      "pct": 27
+    },
+    {
+      "source_type": "bluesky",
+      "label": "Bluesky",
+      "count": 1,
+      "pct": 9
+    },
+    {
+      "source_type": "rss",
+      "label": "RSS Feed",
+      "count": 1,
+      "pct": 9
+    }
+  ],
+  "top_tags": [
+    {
+      "tag": "open source",
+      "count": 2
+    },
+    {
+      "tag": "AI",
+      "count": 2
+    },
+    {
+      "tag": "encryption",
+      "count": 2
+    },
+    {
+      "tag": "software engineering",
+      "count": 2
+    },
+    {
+      "tag": "cybersecurity",
+      "count": 2
+    },
+    {
+      "tag": "AI Security",
+      "count": 1
+    },
+    {
+      "tag": "Machine Learning",
+      "count": 1
+    },
+    {
+      "tag": "VLM",
+      "count": 1
+    },
+    {
+      "tag": "Backdoors",
+      "count": 1
+    },
+    {
+      "tag": "Weight-Space Programming",
+      "count": 1
+    },
+    {
+      "tag": "machine learning",
+      "count": 1
+    },
+    {
+      "tag": "visual design",
+      "count": 1
+    },
+    {
+      "tag": "technology",
+      "count": 1
+    },
+    {
+      "tag": "DNA storage",
+      "count": 1
+    },
+    {
+      "tag": "biotechnology",
+      "count": 1
+    },
+    {
+      "tag": "data storage",
+      "count": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "story-1",
+      "item_id": "hackernews:story:50689903",
+      "rank": 1,
+      "group_index": 1,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "TrojanMaxxing: Exploiting VLM Backdoors with Weight-Space Programming",
+      "summary": "The paper presents a novel method called TrojanMaxxing, which exploits Variable Length Models (VLMs) through weight-space programming. This approach raises significant concerns regarding the security of AI models, as it allows for the manipulation of VLMs to produce attacker-chosen outputs based on specific inputs. The implications of this research highlight vulnerabilities in AI model trustworthiness and security.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The content discusses a novel approach to manipulating VLMs (Variable Length Models) through weight-space programming, which presents significant implications for AI security and model trustworthiness. The community engagement reflects a deep interest and debate on the topic, indicating its relevance and importance in the field.",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "domain": "arxiv.org",
+      "discussion_url": "https://news.ycombinator.com/item?id=50689903",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "hvp1621",
+      "author": "hvp1621",
+      "category": "AI News",
+      "published_at": "2026-11-29T17:12:02+00:00",
+      "time_display": "Nov 29 · 17:12",
+      "tags": [
+        "AI Security",
+        "Machine Learning",
+        "VLM",
+        "Backdoors",
+        "Weight-Space Programming"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary of Findings",
+          "content": "The paper presents a novel method called TrojanMaxxing, which exploits Variable Length Models (VLMs) through weight-space programming. This approach raises significant concerns regarding the security of AI models, as it allows for the manipulation of VLMs to produce attacker-chosen outputs based on specific inputs. The implications of this research highlight vulnerabilities in AI model trustworthiness and security.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Understanding VLMs and AI Security",
+          "content": "Variable Length Models (VLMs) are a type of AI model that can process inputs of varying lengths, making them versatile for tasks like content moderation and optical character recognition (OCR). The concept of backdoors in AI refers to vulnerabilities that can be exploited to manipulate model outputs, raising significant concerns about the security and trustworthiness of AI systems.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact on AI Security",
+          "content": "This research suggests that organizations using VLMs must reconsider their trust in these models, as the ability to manipulate outputs through weight-space programming could lead to significant security breaches. Users and developers are urged to treat AI models with the same caution as untrusted software binaries.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Perspectives",
+          "content": "Community members have expressed varied opinions on the implications of the findings. Some argue that the concept of backdoors in VLMs may not align with traditional definitions, while others emphasize the need for caution when deploying AI models, comparing them to untrusted software binaries.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Understanding VLMs and AI Security",
+          "content": "Variable Length Models (VLMs) are a type of AI model that can process inputs of varying lengths, making them versatile for tasks like content moderation and optical character recognition (OCR). The concept of backdoors in AI refers to vulnerabilities that can be exploited to manipulate model outputs, raising significant concerns about the security and trustworthiness of AI systems.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact on AI Security",
+          "content": "This research suggests that organizations using VLMs must reconsider their trust in these models, as the ability to manipulate outputs through weight-space programming could lead to significant security breaches. Users and developers are urged to treat AI models with the same caution as untrusted software binaries.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Perspectives",
+          "content": "Community members have expressed varied opinions on the implications of the findings. Some argue that the concept of backdoors in VLMs may not align with traditional definitions, while others emphasize the need for caution when deploying AI models, comparing them to untrusted software binaries.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [
+        "203 pts",
+        "69 comments"
+      ],
+      "engagement_weight": 391,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-2",
+      "item_id": "telegram:zaihuapd:45436",
+      "rank": 2,
+      "group_index": 2,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Ant Group Open-Sources 6 Billion Parameter Visual Design Model Ming-Image-0.2-Design",
+      "summary": "Ant Group has open-sourced the Ming-Image-0.2-Design model, which features 6 billion parameters and enhances rendering capabilities for various design applications. This model, released under the MIT license, improves complex composition, lighting, and text rendering, making it suitable for generating e-commerce main images, UI design drafts, and spatial effect diagrams.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The release of the Ming-Image-0.2-Design model by Ant Group represents a significant advancement in visual design technology, particularly with its high parameter count and improvements in rendering capabilities, making it relevant for software engineering and AI applications.",
+      "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+      "domain": "huggingface.co",
+      "discussion_url": null,
+      "source_type": "telegram",
+      "source_label": "Telegram",
+      "sub_source": "zaihuapd",
+      "author": "zaihuapd",
+      "category": "Tech Flash",
+      "published_at": "2026-11-29T13:08:58+00:00",
+      "time_display": "Nov 29 · 13:08",
+      "tags": [
+        "open source",
+        "AI",
+        "machine learning",
+        "visual design",
+        "technology"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Ant Group has open-sourced the Ming-Image-0.2-Design model, which features 6 billion parameters and enhances rendering capabilities for various design applications. This model, released under the MIT license, improves complex composition, lighting, and text rendering, making it suitable for generating e-commerce main images, UI design drafts, and spatial effect diagrams.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The Ming-Image-0.2-Design model is part of Ant Group's inclusionAI initiative and represents a significant advancement in visual design technology. The model's high parameter count and rendering improvements are particularly relevant for software engineering and AI applications.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The release of Ming-Image-0.2-Design allows developers and designers to leverage advanced rendering capabilities in their projects, potentially improving the quality and efficiency of visual design workflows.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The Ming-Image-0.2-Design model is part of Ant Group's inclusionAI initiative and represents a significant advancement in visual design technology. The model's high parameter count and rendering improvements are particularly relevant for software engineering and AI applications.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The release of Ming-Image-0.2-Design allows developers and designers to leverage advanced rendering capabilities in their projects, potentially improving the quality and efficiency of visual design workflows.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-3",
+      "item_id": "telegram:zaihuapd:45440",
+      "rank": 3,
+      "group_index": 3,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "UT Dallas Develops DNA Storage Technology for Living Cells with Encryption",
+      "summary": "A team from the University of Texas at Dallas has developed a DNA storage technology called DNA CODEC, which encodes digital information into DNA sequences embedded in living human cells. This technology allows for both storage and encryption of data, demonstrated by successfully encoding a 272-character song into kidney cells, which maintained data integrity through 10 rounds of cell division over approximately one month.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The development of a DNA storage technology that encodes digital information into living cells represents a significant advancement in data storage and encryption, with potential implications for genetic engineering and biotechnology.",
+      "url": "https://news.utdallas.edu/science-technology/data-storage-in-living-cells-2026/",
+      "domain": "news.utdallas.edu",
+      "discussion_url": null,
+      "source_type": "telegram",
+      "source_label": "Telegram",
+      "sub_source": "zaihuapd",
+      "author": "zaihuapd",
+      "category": "Tech Flash",
+      "published_at": "2026-11-30T02:05:46+00:00",
+      "time_display": "Nov 30 · 02:05",
+      "tags": [
+        "DNA storage",
+        "biotechnology",
+        "encryption",
+        "data storage",
+        "genetic engineering"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "A team from the University of Texas at Dallas has developed a DNA storage technology called DNA CODEC, which encodes digital information into DNA sequences embedded in living human cells. This technology allows for both storage and encryption of data, demonstrated by successfully encoding a 272-character song into kidney cells, which maintained data integrity through 10 rounds of cell division over approximately one month.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The DNA CODEC technology represents a significant advancement in the field of data storage and encryption, merging biological systems with digital information storage. This development could have important implications for genetic engineering and biotechnology, particularly in creating traceable genetic records.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "This technology could enable the storage of hundreds of megabytes of data in a cell population smaller than a raindrop, with potential applications in establishing traceable genetic records for engineered cells.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The DNA CODEC technology represents a significant advancement in the field of data storage and encryption, merging biological systems with digital information storage. This development could have important implications for genetic engineering and biotechnology, particularly in creating traceable genetic records.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "This technology could enable the storage of hundreds of megabytes of data in a cell population smaller than a raindrop, with potential applications in establishing traceable genetic records for engineered cells.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-4",
+      "item_id": "bluesky:post:emollick.bsky.social:3n3i73xis3s2b",
+      "rank": 4,
+      "group_index": 4,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Anthropic's Upcoming AI Breakthrough in Cryptanalysis",
+      "summary": "Anthropic is expected to announce a significant breakthrough in theoretical cryptanalysis, following a presentation at MIT CSAIL's Lattice Frontier Workshop on November 17, 2026. This development is anticipated to have important implications for the fields of software engineering and artificial intelligence.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The announcement of a major breakthrough in theoretical cryptanalysis by Anthropic, particularly in the context of AI, is significant for the fields of software engineering and artificial intelligence. The involvement of a reputable institution like MIT CSAIL adds credibility, and the potential implications for cryptography are noteworthy.",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3i73xis3s2b",
+      "domain": "bsky.app",
+      "discussion_url": null,
+      "source_type": "bluesky",
+      "source_label": "Bluesky",
+      "sub_source": "@emollick.bsky.social",
+      "author": "Ethan Mollick",
+      "category": "Bluesky",
+      "published_at": "2026-11-29T21:49:17.652000+00:00",
+      "time_display": "Nov 29 · 21:49",
+      "tags": [
+        "AI",
+        "cryptanalysis",
+        "breakthrough",
+        "software engineering",
+        "MIT"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Anthropic is expected to announce a significant breakthrough in theoretical cryptanalysis, following a presentation at MIT CSAIL's Lattice Frontier Workshop on November 17, 2026. This development is anticipated to have important implications for the fields of software engineering and artificial intelligence.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on Anthropic's Breakthrough",
+          "content": "Anthropic's recent breakthrough in theoretical cryptanalysis was presented at the Lattice Frontier Workshop at MIT CSAIL on November 17, 2026. This event was invitation-only, suggesting the significance and confidentiality of the findings, which are expected to have substantial implications for cryptography and AI.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on Anthropic's Breakthrough",
+          "content": "Anthropic's recent breakthrough in theoretical cryptanalysis was presented at the Lattice Frontier Workshop at MIT CSAIL on November 17, 2026. This event was invitation-only, suggesting the significance and confidentiality of the findings, which are expected to have substantial implications for cryptography and AI.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+          "url": "https://news.ycombinator.com/item?id=50691466",
+          "domain": "news.ycombinator.com"
+        }
+      ],
+      "engagement": [
+        "172 likes",
+        "38 RTs"
+      ],
+      "engagement_weight": 248,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-5",
+      "item_id": "hackernews:story:50693569",
+      "rank": 5,
+      "group_index": 5,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Post-Quantum Encryption Adoption Insights",
+      "summary": "The article discusses the adoption of post-quantum encryption, emphasizing community concerns and varying levels of readiness among organizations. It highlights that only 28.7% of origins currently support this technology, which raises questions about the preparedness of many web servers and operating systems for emerging quantum threats.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses the adoption of post-quantum encryption, which is a significant topic in the context of emerging threats to current cryptographic systems. The community comments reflect a substantive discussion on the implications and readiness for such technology, indicating its relevance and importance in the field.",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "domain": "radar.cloudflare.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50693569",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "mfiguiere",
+      "author": "mfiguiere",
+      "category": "AI News",
+      "published_at": "2026-11-29T23:31:48+00:00",
+      "time_display": "Nov 29 · 23:31",
+      "tags": [
+        "encryption",
+        "quantum computing",
+        "cybersecurity",
+        "technology adoption"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary of Post-Quantum Encryption Adoption",
+          "content": "The article discusses the adoption of post-quantum encryption, emphasizing community concerns and varying levels of readiness among organizations. It highlights that only 28.7% of origins currently support this technology, which raises questions about the preparedness of many web servers and operating systems for emerging quantum threats.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Understanding Post-Quantum Encryption",
+          "content": "Post-quantum encryption is designed to secure data against potential threats posed by quantum computing, which could break traditional cryptographic algorithms. Recent developments indicate that while the adoption of post-quantum encryption is progressing, the transition to post-quantum authentication is still in its early stages, with significant portions of web traffic already utilizing this new encryption standard.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact on Readiness for Quantum Threats",
+          "content": "The low adoption rate of post-quantum encryption suggests that many organizations may be vulnerable to future quantum computing threats, necessitating urgent upgrades to their cryptographic systems to ensure security.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Perspectives",
+          "content": "Community members expressed concerns about the readiness for post-quantum encryption, with one commenter noting the surprisingly low support rate of 28.7%. Others highlighted the need for better tools to assess individual domain readiness.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Understanding Post-Quantum Encryption",
+          "content": "Post-quantum encryption is designed to secure data against potential threats posed by quantum computing, which could break traditional cryptographic algorithms. Recent developments indicate that while the adoption of post-quantum encryption is progressing, the transition to post-quantum authentication is still in its early stages, with significant portions of web traffic already utilizing this new encryption standard.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact on Readiness for Quantum Threats",
+          "content": "The low adoption rate of post-quantum encryption suggests that many organizations may be vulnerable to future quantum computing threats, necessitating urgent upgrades to their cryptographic systems to ensure security.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Perspectives",
+          "content": "Community members expressed concerns about the readiness for post-quantum encryption, with one commenter noting the surprisingly low support rate of 28.7%. Others highlighted the need for better tools to assess individual domain readiness.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-2",
+          "title": "The post - quantum EO is an important milestone. Now it’s time to get...",
+          "url": "https://icymi.in/article/the-post-quantum-eo-is-an-important-milestone-now-it-s-time-to-get-to-work",
+          "domain": "icymi.in"
+        }
+      ],
+      "engagement": [
+        "138 pts",
+        "54 comments"
+      ],
+      "engagement_weight": 296,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-6",
+      "item_id": "hackernews:story:50689816",
+      "rank": 6,
+      "group_index": 6,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Frequent Testing of Failover Systems Enhances Reliability",
+      "summary": "The article emphasizes the necessity of frequently testing failover systems to improve their reliability. It draws on community discussions that highlight practical implementations and the broader implications for system reliability in software engineering and chaos engineering.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses the importance of regularly testing failover systems, supported by community insights that emphasize practical applications and broader implications for system reliability. This topic is relevant and valuable for software engineering and system reliability, though it does not introduce groundbreaking concepts.",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "domain": "bencane.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50689816",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "madflojo",
+      "author": "madflojo",
+      "category": "AI News",
+      "published_at": "2026-11-29T17:02:54+00:00",
+      "time_display": "Nov 29 · 17:02",
+      "tags": [
+        "failover",
+        "system reliability",
+        "software engineering",
+        "chaos engineering"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "The article emphasizes the necessity of frequently testing failover systems to improve their reliability. It draws on community discussions that highlight practical implementations and the broader implications for system reliability in software engineering and chaos engineering.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Failover systems are designed to provide backup functionality in case of a failure in primary systems. Regular testing of these systems is crucial to ensure they function correctly when needed, as infrequent use can lead to unexpected failures during actual incidents.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "By adopting a practice of frequent failover testing, organizations can significantly enhance their system reliability, reducing the risk of downtime during critical failures.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Discussion",
+          "content": "Community members echoed the article's sentiment, with one user noting the importance of integrating failover testing into regular operations, while another highlighted the benefits of chaos engineering in identifying system weaknesses through controlled failure scenarios.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Failover systems are designed to provide backup functionality in case of a failure in primary systems. Regular testing of these systems is crucial to ensure they function correctly when needed, as infrequent use can lead to unexpected failures during actual incidents.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "By adopting a practice of frequent failover testing, organizations can significantly enhance their system reliability, reducing the risk of downtime during critical failures.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Discussion",
+          "content": "Community members echoed the article's sentiment, with one user noting the importance of integrating failover testing into regular operations, while another highlighted the benefits of chaos engineering in identifying system weaknesses through controlled failure scenarios.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [
+        "327 pts",
+        "84 comments"
+      ],
+      "engagement_weight": 545,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-7",
+      "item_id": "hackernews:story:50690625",
+      "rank": 7,
+      "group_index": 7,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Federal Cases Link $974M in Nvidia Chips and Servers to China",
+      "summary": "Four federal cases have traced approximately $974 million worth of Nvidia chips and servers to China, raising significant concerns regarding U.S. export controls. This situation highlights the ongoing geopolitical tensions and the implications for the technology industry, particularly in relation to the legality of such transactions under current regulations.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses significant legal cases involving Nvidia chips and servers linked to China, highlighting the implications of U.S. export controls and the ongoing geopolitical tensions, which are relevant to the technology industry and software engineering community.",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "domain": "ailately.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50690625",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "ryanedennis",
+      "author": "ryanedennis",
+      "category": "AI News",
+      "published_at": "2026-11-29T18:28:11+00:00",
+      "time_display": "Nov 29 · 18:28",
+      "tags": [
+        "Nvidia",
+        "export controls",
+        "geopolitics",
+        "technology industry"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary of Legal Cases",
+          "content": "Four federal cases have traced approximately $974 million worth of Nvidia chips and servers to China, raising significant concerns regarding U.S. export controls. This situation highlights the ongoing geopolitical tensions and the implications for the technology industry, particularly in relation to the legality of such transactions under current regulations.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Context on Nvidia Export Controls",
+          "content": "The U.S. has implemented strict export controls on advanced semiconductors, particularly targeting high-performance chips like Nvidia's Blackwell series, to prevent their access by China. Previous reports indicated that Nvidia had halted shipments to Southeast Asia amid these tightening regulations, reflecting ongoing geopolitical tensions and concerns over technology transfer to China.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact on Export Controls",
+          "content": "The tracing of these Nvidia products to China may lead to stricter enforcement of U.S. export controls, affecting companies that rely on these technologies and potentially limiting their market access in China.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Perspectives",
+          "content": "Community members expressed varied opinions, with some questioning the rationale behind the export restrictions on Nvidia chips to China, while others highlighted the potential retaliatory measures China could take against U.S. supply chains.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Context on Nvidia Export Controls",
+          "content": "The U.S. has implemented strict export controls on advanced semiconductors, particularly targeting high-performance chips like Nvidia's Blackwell series, to prevent their access by China. Previous reports indicated that Nvidia had halted shipments to Southeast Asia amid these tightening regulations, reflecting ongoing geopolitical tensions and concerns over technology transfer to China.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact on Export Controls",
+          "content": "The tracing of these Nvidia products to China may lead to stricter enforcement of U.S. export controls, affecting companies that rely on these technologies and potentially limiting their market access in China.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Perspectives",
+          "content": "Community members expressed varied opinions, with some questioning the rationale behind the export restrictions on Nvidia chips to China, while others highlighted the potential retaliatory measures China could take against U.S. supply chains.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Nvidia halts chip shipments to south-east Asia",
+          "url": "https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370?syn-25a6b1a6=1",
+          "domain": "ft.com"
+        },
+        {
+          "id": "tool-1-3",
+          "title": "Bloomberg: Nvidia Servers Banned for Export to China ... | ForkLog",
+          "url": "https://forklog.com/en/bloomberg-nvidia-servers-banned-for-export-to-china-found-in-shanghai/",
+          "domain": "forklog.com"
+        }
+      ],
+      "engagement": [
+        "255 pts",
+        "104 comments"
+      ],
+      "engagement_weight": 513,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-8",
+      "item_id": "hackernews:story:50687448",
+      "rank": 8,
+      "group_index": 8,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Reconstruction of Borland's DOS Compilers from Binaries",
+      "summary": "The reconstruction of Borland's DOS compilers from their own binaries has been completed, providing valuable insights for reverse engineering and compiler development. This project, available on GitHub, aims to facilitate the decompilation of binaries compiled with these compilers, enhancing tools for software engineering projects.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The content discusses the reconstruction of Borland's DOS compilers, which is a notable technical achievement that can aid in decompiling binaries. The community engagement highlights its relevance and potential usefulness for software engineering projects, particularly in reverse engineering and compiler analysis.",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "domain": "github.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50687448",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "frostbyte7",
+      "author": "frostbyte7",
+      "category": "AI News",
+      "published_at": "2026-11-29T12:51:39+00:00",
+      "time_display": "Nov 29 · 12:51",
+      "tags": [
+        "reverse engineering",
+        "compilers",
+        "software development",
+        "open source"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary of the Reconstruction",
+          "content": "The reconstruction of Borland's DOS compilers from their own binaries has been completed, providing valuable insights for reverse engineering and compiler development. This project, available on GitHub, aims to facilitate the decompilation of binaries compiled with these compilers, enhancing tools for software engineering projects.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on Borland's Compilers",
+          "content": "Borland's DOS compilers, such as Turbo Pascal, were widely used in the 1980s and 1990s for software development. The ability to reconstruct these compilers from binaries allows developers to better understand their inner workings and improve reverse engineering techniques.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact on Software Development",
+          "content": "This reconstruction is expected to significantly aid developers working on decompilation projects, particularly those focused on legacy software that relies on Borland's compilers. It may also inspire further research and development in compiler technology and reverse engineering.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Insights",
+          "content": "Community members have expressed excitement about the project, noting its potential usefulness for decompiling binaries. Some users shared their own experiences with Borland compilers and discussed related projects, highlighting the ongoing interest in legacy software development.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on Borland's Compilers",
+          "content": "Borland's DOS compilers, such as Turbo Pascal, were widely used in the 1980s and 1990s for software development. The ability to reconstruct these compilers from binaries allows developers to better understand their inner workings and improve reverse engineering techniques.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact on Software Development",
+          "content": "This reconstruction is expected to significantly aid developers working on decompilation projects, particularly those focused on legacy software that relies on Borland's compilers. It may also inspire further research and development in compiler technology and reverse engineering.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Insights",
+          "content": "Community members have expressed excitement about the project, noting its potential usefulness for decompiling binaries. Some users shared their own experiences with Borland compilers and discussed related projects, highlighting the ongoing interest in legacy software development.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [
+        "206 pts",
+        "80 comments"
+      ],
+      "engagement_weight": 416,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-9",
+      "item_id": "hackernews:story:50690043",
+      "rank": 9,
+      "group_index": 9,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Nearly 2 Billion Credentials Exposed in Public Database",
+      "summary": "A significant security breach has exposed nearly 2 billion credentials in a publicly accessible database, raising serious concerns about data management and protection. This incident highlights the urgent need for improved cybersecurity practices to safeguard sensitive information.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The exposure of nearly 2 billion credentials in a publicly accessible database represents a significant security concern, warranting prompt attention due to its implications for data privacy and cybersecurity practices.",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "domain": "expressvpn.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50690043",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "basilgohar",
+      "author": "basilgohar",
+      "category": "AI News",
+      "published_at": "2026-11-29T17:26:09+00:00",
+      "time_display": "Nov 29 · 17:26",
+      "tags": [
+        "data breach",
+        "cybersecurity",
+        "privacy",
+        "credentials",
+        "technology news"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "A significant security breach has exposed nearly 2 billion credentials in a publicly accessible database, raising serious concerns about data management and protection. This incident highlights the urgent need for improved cybersecurity practices to safeguard sensitive information.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Context of the Credential Leak",
+          "content": "The recent exposure of nearly 2 billion credentials in a publicly accessible database highlights ongoing vulnerabilities in data management and cybersecurity practices. Previous reports have indicated that such breaches often involve unencrypted data, making it easier for malicious actors to exploit the information. This incident underscores the critical need for improved security measures to protect sensitive user information.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The exposure of such a vast number of credentials poses a heightened risk for users, as their personal information may be compromised, leading to potential identity theft and unauthorized access to accounts.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Discussion",
+          "content": "Some users are questioning whether this incident will gain mainstream media attention, while others are inquiring about the possibility of the dataset being indexed in Have I Been Pwned (HIBP) for user awareness.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Context of the Credential Leak",
+          "content": "The recent exposure of nearly 2 billion credentials in a publicly accessible database highlights ongoing vulnerabilities in data management and cybersecurity practices. Previous reports have indicated that such breaches often involve unencrypted data, making it easier for malicious actors to exploit the information. This incident underscores the critical need for improved security measures to protect sensitive user information.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The exposure of such a vast number of credentials poses a heightened risk for users, as their personal information may be compromised, leading to potential identity theft and unauthorized access to accounts.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Discussion",
+          "content": "Some users are questioning whether this incident will gain mainstream media attention, while others are inquiring about the possibility of the dataset being indexed in Have I Been Pwned (HIBP) for user awareness.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Massive data breach exposes 2 billion credentials ... | TechRadar",
+          "url": "https://www.techradar.com/pro/security/massive-data-breach-exposes-2-billion-credentials-email-addresses-login-names-passwords-and-more-all-leaked-online-in-major-database-breach",
+          "domain": "techradar.com"
+        },
+        {
+          "id": "tool-1-2",
+          "title": "Massive Password Leak Exposes Nearly 2 Billion Login Records...",
+          "url": "https://wccftech.com/massive-password-leak-exposes-nearly-2-billion-login-records-including-amazon-google-netflix-and-paypal-credentials-even-2fa-may-not-be-enough/",
+          "domain": "wccftech.com"
+        }
+      ],
+      "engagement": [
+        "207 pts",
+        "101 comments"
+      ],
+      "engagement_weight": 459,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-10",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:b70b89b8c6d76a09",
+      "rank": 10,
+      "group_index": 1,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "U.S. Chip Restrictions May Widen AI Gap with China",
+      "summary": "New U.S. chip restrictions are expected to widen the artificial intelligence development gap between China and the U.S., as the Department of Commerce's Bureau of Industry and Security blocks Chinese firms from accessing Nvidia chips in overseas data centers. This policy change targets a workaround that allowed Chinese companies to utilize advanced AI chips despite shipping bans.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses significant U.S. policy changes regarding chip access that could materially affect the competitive landscape of AI development between the U.S. and China, impacting companies and the broader tech industry.",
+      "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "Tech Markets",
+      "published_at": "2026-11-29T23:03:44+00:00",
+      "time_display": "Nov 29 · 23:03",
+      "tags": [
+        "AI Development",
+        "U.S.-China Relations",
+        "Chip Restrictions",
+        "Technology Policy",
+        "Market Impact"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "New U.S. chip restrictions are expected to widen the artificial intelligence development gap between China and the U.S., as the Department of Commerce's Bureau of Industry and Security blocks Chinese firms from accessing Nvidia chips in overseas data centers. This policy change targets a workaround that allowed Chinese companies to utilize advanced AI chips despite shipping bans.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The U.S. has previously restricted the export of advanced chips to China, but these new rules specifically aim to prevent Chinese firms from renting Nvidia chip capacity in Southeast Asia, which has been a key method for accessing advanced AI technology.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The restrictions are likely to hinder the development of advanced AI models in China, particularly affecting smaller firms like Z.AI and Moonshot, while larger companies like Alibaba and Tencent may be less impacted due to their resources.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The U.S. has previously restricted the export of advanced chips to China, but these new rules specifically aim to prevent Chinese firms from renting Nvidia chip capacity in Southeast Asia, which has been a key method for accessing advanced AI technology.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The restrictions are likely to hinder the development of advanced AI models in China, particularly affecting smaller firms like Z.AI and Moonshot, while larger companies like Alibaba and Tencent may be less impacted due to their resources.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-11",
+      "item_id": "telegram:zaihuapd:45434",
+      "rank": 11,
+      "group_index": 2,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "UK Plans to Require Streaming Users to Pay BBC License Fee by 2028",
+      "summary": "The UK government plans to require users of streaming services like Netflix and Amazon Prime Video to pay a BBC license fee starting in 2028, which is currently £180 per year.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The proposed requirement for streaming users to pay a BBC license fee represents a significant policy change that could impact a large number of consumers and streaming services in the UK, though the implementation is not immediate.",
+      "url": "https://www.thetimes.com/uk/media/article/netflix-viewers-pay-bbc-licence-fee-8jzj0ql68",
+      "domain": "thetimes.com",
+      "discussion_url": null,
+      "source_type": "telegram",
+      "source_label": "Telegram",
+      "sub_source": "zaihuapd",
+      "author": "zaihuapd",
+      "category": "Tech Flash",
+      "published_at": "2026-11-29T09:06:14+00:00",
+      "time_display": "Nov 29 · 09:06",
+      "tags": [
+        "UK policy",
+        "streaming services",
+        "BBC license fee",
+        "media reform",
+        "government regulation"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "The UK government plans to require users of streaming services like Netflix and Amazon Prime Video to pay a BBC license fee starting in 2028, which is currently £180 per year.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "This proposal, described as the largest reform of the license fee in 80 years, aims to secure the BBC's long-term finances amid declining household contributions, which are projected to drop from 80% to 40% by 2038.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "This policy change could lead to increased costs for streaming service users and may result in subscription cancellations, affecting investments in the UK by streaming companies.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "This proposal, described as the largest reform of the license fee in 80 years, aims to secure the BBC's long-term finances amid declining household contributions, which are projected to drop from 80% to 40% by 2038.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "This policy change could lead to increased costs for streaming service users and may result in subscription cancellations, affecting investments in the UK by streaming companies.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    }
+  ],
+  "editorial": {
+    "headline": "Security Concerns in AI and Data Storage Demand Urgent Attention",
+    "body": "The emergence of TrojanMaxxing, which exploits vulnerabilities in AI models through weight-space programming, underscores a critical need for heightened security in artificial intelligence. As AI becomes more integrated into various applications, the potential for malicious manipulation poses risks not only to technology but also to users who rely on its integrity. This concern is further echoed by the staggering breach exposing nearly 2 billion credentials, amplifying the urgency for robust cybersecurity practices across all sectors.\n\nIn parallel, the development of DNA storage technology demonstrates promising advancements in data encryption and storage, yet it also raises questions about the security implications of embedding sensitive information in living cells. Together, these narratives reflect a broader tension in the technology landscape: while innovation propels us forward, it simultaneously opens doors to new vulnerabilities. As we advance, prioritizing security must be a cornerstone of technological development to protect against potential threats that could undermine trust in these exciting innovations.",
+    "story_ids": [
+      "story-1",
+      "story-3",
+      "story-9"
+    ]
+  }
+}

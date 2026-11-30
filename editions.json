@@ -1,8 +1,27 @@
 {
-  "latest_date": "2026-11-29",
+  "latest_date": "2026-11-30",
   "default_language": "zh",
-  "updated_at": "2026-11-29T03:25:32Z",
+  "updated_at": "2026-11-30T03:52:30Z",
   "editions": [
+    {
+      "date": "2026-11-30",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "titles": {
+        "zh": "地平线每日快报",
+        "en": "Horizon Daily"
+      },
+      "selected_count": {
+        "zh": 11,
+        "en": 11
+      },
+      "top_headline": {
+        "zh": "TrojanMaxxing：通过权重空间编程一击致命 VLM 后门",
+        "en": "TrojanMaxxing: Exploiting VLM Backdoors with Weight-Space Programming"
+      }
+    },
     {
       "date": "2026-11-29",
       "languages": [

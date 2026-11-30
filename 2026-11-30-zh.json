@@ -1,0 +1,1226 @@
+{
+  "meta": {
+    "title": "地平线每日快报",
+    "overline": "地平线 · 每日数字大报",
+    "subtitle": "你只需享受新闻，剩下交给地平线 — 多源聚合、AI 研判与深度背景每日速递。",
+    "edition_label": "地平线 · 全球科技与产业快报",
+    "date": "2026-11-30",
+    "date_display": "2026年11月30日 星期一",
+    "updated_at": "03:52 UTC",
+    "language": "zh",
+    "lang_key": "zh",
+    "total_fetched": 67,
+    "selected_count": 11,
+    "avg_score": 7.4,
+    "top_score": 8.0,
+    "drop_rate": 84,
+    "source_count": 4,
+    "profile_count": 2,
+    "wire_code": "A4",
+    "index_code": "A5"
+  },
+  "ticker": [
+    {
+      "kind": "tag",
+      "label": "#open source",
+      "tag": "open source",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#AI",
+      "tag": "AI",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#encryption",
+      "tag": "encryption",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#software engineering",
+      "tag": "software engineering",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#cybersecurity",
+      "tag": "cybersecurity",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#AI Security",
+      "tag": "AI Security",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Machine Learning",
+      "tag": "Machine Learning",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#VLM",
+      "tag": "VLM",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Backdoors",
+      "tag": "Backdoors",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Weight-Space Programming",
+      "tag": "Weight-Space Programming",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-1",
+      "label": "TrojanMaxxing：通过权重空间编程一击致命…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-2",
+      "label": "蚂蚁集团开源 60 亿参数视觉设计模型 Ming-Im…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-3",
+      "label": "得克萨斯大学达拉斯分校开发活细胞 DNA 存储与加密技术",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-4",
+      "label": "Anthropic 即将宣布密码分析领域的 AI 突破",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-5",
+      "label": "后量子加密的采用情况",
+      "metric": "▲ 7.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-6",
+      "label": "频繁测试故障转移系统以提高可靠性",
+      "metric": "▲ 7.0",
+      "delta": "up"
+    }
+  ],
+  "front_page": {
+    "lead_id": "story-1",
+    "left_ids": [
+      "story-2",
+      "story-3",
+      "story-4"
+    ],
+    "right_ids": [
+      "story-10",
+      "story-11"
+    ],
+    "spotlight_left_ids": [
+      "story-5",
+      "story-6",
+      "story-7",
+      "story-8"
+    ],
+    "spotlight_right_ids": [
+      "story-6",
+      "story-7",
+      "story-9",
+      "story-8"
+    ]
+  },
+  "sections": [
+    {
+      "code": "A2",
+      "dom_id": "sec-tech-news",
+      "profile_id": "tech-news",
+      "name": "科技新闻",
+      "item_ids": [
+        "story-1",
+        "story-2",
+        "story-3",
+        "story-4",
+        "story-5",
+        "story-6",
+        "story-7",
+        "story-8",
+        "story-9"
+      ]
+    },
+    {
+      "code": "A3",
+      "dom_id": "sec-finance-news",
+      "profile_id": "finance-news",
+      "name": "财经新闻",
+      "item_ids": [
+        "story-10",
+        "story-11"
+      ]
+    }
+  ],
+  "wire": [
+    {
+      "id": "wire-community",
+      "title": "社区热榜 · HN / Reddit",
+      "style": "numbered",
+      "item_ids": [
+        "story-1",
+        "story-5",
+        "story-6",
+        "story-7",
+        "story-8",
+        "story-9"
+      ]
+    },
+    {
+      "id": "wire-builders",
+      "title": "开源与社交 · GitHub / Bluesky / X",
+      "style": "badged",
+      "item_ids": [
+        "story-4"
+      ]
+    },
+    {
+      "id": "wire-editorial",
+      "title": "论文、媒体与预测 · RSS / arXiv / Polymarket",
+      "style": "kicker",
+      "item_ids": [
+        "story-2",
+        "story-3",
+        "story-10",
+        "story-11"
+      ]
+    }
+  ],
+  "source_breakdown": [
+    {
+      "source_type": "hackernews",
+      "label": "Hacker News",
+      "count": 6,
+      "pct": 55
+    },
+    {
+      "source_type": "telegram",
+      "label": "Telegram",
+      "count": 3,
+      "pct": 27
+    },
+    {
+      "source_type": "bluesky",
+      "label": "Bluesky",
+      "count": 1,
+      "pct": 9
+    },
+    {
+      "source_type": "rss",
+      "label": "RSS 订阅",
+      "count": 1,
+      "pct": 9
+    }
+  ],
+  "top_tags": [
+    {
+      "tag": "open source",
+      "count": 2
+    },
+    {
+      "tag": "AI",
+      "count": 2
+    },
+    {
+      "tag": "encryption",
+      "count": 2
+    },
+    {
+      "tag": "software engineering",
+      "count": 2
+    },
+    {
+      "tag": "cybersecurity",
+      "count": 2
+    },
+    {
+      "tag": "AI Security",
+      "count": 1
+    },
+    {
+      "tag": "Machine Learning",
+      "count": 1
+    },
+    {
+      "tag": "VLM",
+      "count": 1
+    },
+    {
+      "tag": "Backdoors",
+      "count": 1
+    },
+    {
+      "tag": "Weight-Space Programming",
+      "count": 1
+    },
+    {
+      "tag": "machine learning",
+      "count": 1
+    },
+    {
+      "tag": "visual design",
+      "count": 1
+    },
+    {
+      "tag": "technology",
+      "count": 1
+    },
+    {
+      "tag": "DNA storage",
+      "count": 1
+    },
+    {
+      "tag": "biotechnology",
+      "count": 1
+    },
+    {
+      "tag": "data storage",
+      "count": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "story-1",
+      "item_id": "hackernews:story:50689903",
+      "rank": 1,
+      "group_index": 1,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "TrojanMaxxing：通过权重空间编程一击致命 VLM 后门",
+      "summary": "该论文介绍了一种通过权重空间编程利用可变长度模型（VLM）的方法，提出了对 AI 模型安全性的重大担忧。此方法可能导致攻击者操控 VLM 处理特定输入并生成预设结果，从而影响模型的可信度和安全性。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The content discusses a novel approach to manipulating VLMs (Variable Length Models) through weight-space programming, which presents significant implications for AI security and model trustworthiness. The community engagement reflects a deep interest and debate on the topic, indicating its relevance and importance in the field.",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "domain": "arxiv.org",
+      "discussion_url": "https://news.ycombinator.com/item?id=50689903",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "hvp1621",
+      "author": "hvp1621",
+      "category": "AI 资讯",
+      "published_at": "2026-11-29T17:12:02+00:00",
+      "time_display": "11月29日 17:12",
+      "tags": [
+        "AI Security",
+        "Machine Learning",
+        "VLM",
+        "Backdoors",
+        "Weight-Space Programming"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "该论文介绍了一种通过权重空间编程利用可变长度模型（VLM）的方法，提出了对 AI 模型安全性的重大担忧。此方法可能导致攻击者操控 VLM 处理特定输入并生成预设结果，从而影响模型的可信度和安全性。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "该论文介绍了一种通过权重空间编程来利用可变长度模型（VLM）的方法。这种方法引发了对 AI 模型安全性的重大关注，尤其是在模型可能被恶意操控的情况下。此前的研究表明，AI 模型的响应不应被信任，尤其是在处理攻击者控制的输入时。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一发现提醒用户和开发者在使用 VLM 时需谨慎，尤其是在处理不可信输入时，可能导致模型输出不可预测的结果，增加了安全风险。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些评论者指出，这种后门的定义与传统理解有所不同，强调了对 AI 模型的信任问题。有人认为，AI 模型应被视为不可信的程序二进制文件，使用时需谨慎。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "该论文介绍了一种通过权重空间编程来利用可变长度模型（VLM）的方法。这种方法引发了对 AI 模型安全性的重大关注，尤其是在模型可能被恶意操控的情况下。此前的研究表明，AI 模型的响应不应被信任，尤其是在处理攻击者控制的输入时。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一发现提醒用户和开发者在使用 VLM 时需谨慎，尤其是在处理不可信输入时，可能导致模型输出不可预测的结果，增加了安全风险。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些评论者指出，这种后门的定义与传统理解有所不同，强调了对 AI 模型的信任问题。有人认为，AI 模型应被视为不可信的程序二进制文件，使用时需谨慎。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [
+        "203 热度",
+        "69 评论"
+      ],
+      "engagement_weight": 391,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-2",
+      "item_id": "telegram:zaihuapd:45436",
+      "rank": 2,
+      "group_index": 2,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "蚂蚁集团开源 60 亿参数视觉设计模型 Ming-Image-0.2-Design",
+      "summary": "蚂蚁集团旗下的 inclusionAI 开源了一个 60 亿参数的视觉设计模型 Ming-Image-0.2-Design，旨在增强各种设计应用的渲染能力。该模型改进了复杂构图、光照和文字渲染，能够生成电商主图、UI 设计稿和空间效果图。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The release of the Ming-Image-0.2-Design model by Ant Group represents a significant advancement in visual design technology, particularly with its high parameter count and improvements in rendering capabilities, making it relevant for software engineering and AI applications.",
+      "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+      "domain": "huggingface.co",
+      "discussion_url": null,
+      "source_type": "telegram",
+      "source_label": "Telegram",
+      "sub_source": "zaihuapd",
+      "author": "zaihuapd",
+      "category": "科技快讯",
+      "published_at": "2026-11-29T13:08:58+00:00",
+      "time_display": "11月29日 13:08",
+      "tags": [
+        "open source",
+        "AI",
+        "machine learning",
+        "visual design",
+        "technology"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "蚂蚁集团旗下的 inclusionAI 开源了一个 60 亿参数的视觉设计模型 Ming-Image-0.2-Design，旨在增强各种设计应用的渲染能力。该模型改进了复杂构图、光照和文字渲染，能够生成电商主图、UI 设计稿和空间效果图。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Ming-Image-0.2-Design 模型以 MIT 许可证开源，并在初步评测中以 1095 Elo 的分数位列开放权重模型首位。该模型的发布标志着视觉设计技术的显著进步，尤其是在高参数计数和渲染能力方面。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "该模型的开源将为软件工程师和设计师提供更强大的工具，提升他们在电商和用户界面设计中的工作效率和创意表现。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Ming-Image-0.2-Design 模型以 MIT 许可证开源，并在初步评测中以 1095 Elo 的分数位列开放权重模型首位。该模型的发布标志着视觉设计技术的显著进步，尤其是在高参数计数和渲染能力方面。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "该模型的开源将为软件工程师和设计师提供更强大的工具，提升他们在电商和用户界面设计中的工作效率和创意表现。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-3",
+      "item_id": "telegram:zaihuapd:45440",
+      "rank": 3,
+      "group_index": 3,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "得克萨斯大学达拉斯分校开发活细胞 DNA 存储与加密技术",
+      "summary": "得克萨斯大学达拉斯分校的团队开发了一种细胞内压缩混淆 DNA 编码技术（DNA CODEC），能够将数字信息编码为 DNA 序列并嵌入活体人体细胞基因组中，实现存储与加密的结合。该技术已在《自然·通讯》上发表，团队成功将一首歌曲的 272 个字符写入人体肾细胞，并在细胞分裂后准确读取信息。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The development of a DNA storage technology that encodes digital information into living cells represents a significant advancement in data storage and encryption, with potential implications for genetic engineering and biotechnology.",
+      "url": "https://news.utdallas.edu/science-technology/data-storage-in-living-cells-2026/",
+      "domain": "news.utdallas.edu",
+      "discussion_url": null,
+      "source_type": "telegram",
+      "source_label": "Telegram",
+      "sub_source": "zaihuapd",
+      "author": "zaihuapd",
+      "category": "科技快讯",
+      "published_at": "2026-11-30T02:05:46+00:00",
+      "time_display": "11月30日 02:05",
+      "tags": [
+        "DNA storage",
+        "biotechnology",
+        "encryption",
+        "data storage",
+        "genetic engineering"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "技术概述",
+          "content": "得克萨斯大学达拉斯分校的团队开发了一种细胞内压缩混淆 DNA 编码技术（DNA CODEC），能够将数字信息编码为 DNA 序列并嵌入活体人体细胞基因组中，实现存储与加密的结合。该技术已在《自然·通讯》上发表，团队成功将一首歌曲的 272 个字符写入人体肾细胞，并在细胞分裂后准确读取信息。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景信息",
+          "content": "DNA 存储技术利用 DNA 分子作为信息存储介质，近年来在数据存储和加密领域引起了广泛关注。通过将数字信息转化为 DNA 序列，研究人员希望实现更高密度和更持久的数据存储解决方案。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "潜在影响",
+          "content": "该技术的成功开发可能为基因工程和生物技术领域带来新的应用，尤其是在建立可追溯的遗传档案方面，能够存储大量数据而不占用传统存储介质的空间。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景信息",
+          "content": "DNA 存储技术利用 DNA 分子作为信息存储介质，近年来在数据存储和加密领域引起了广泛关注。通过将数字信息转化为 DNA 序列，研究人员希望实现更高密度和更持久的数据存储解决方案。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "潜在影响",
+          "content": "该技术的成功开发可能为基因工程和生物技术领域带来新的应用，尤其是在建立可追溯的遗传档案方面，能够存储大量数据而不占用传统存储介质的空间。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-4",
+      "item_id": "bluesky:post:emollick.bsky.social:3n3i73xis3s2b",
+      "rank": 4,
+      "group_index": 4,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "Anthropic 即将宣布密码分析领域的 AI 突破",
+      "summary": "Anthropic 预计将在不久后宣布其在密码分析领域的重大 AI 突破，此消息源于 MIT CSAIL 最近的 Lattice Frontier Workshop 会议。该突破的理论成果于 11 月 17 日的邀请-only 会议上进行了展示，可能对密码学领域产生重要影响。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The announcement of a major breakthrough in theoretical cryptanalysis by Anthropic, particularly in the context of AI, is significant for the fields of software engineering and artificial intelligence. The involvement of a reputable institution like MIT CSAIL adds credibility, and the potential implications for cryptography are noteworthy.",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3i73xis3s2b",
+      "domain": "bsky.app",
+      "discussion_url": null,
+      "source_type": "bluesky",
+      "source_label": "Bluesky",
+      "sub_source": "@emollick.bsky.social",
+      "author": "Ethan Mollick",
+      "category": "Bluesky 讨论",
+      "published_at": "2026-11-29T21:49:17.652000+00:00",
+      "time_display": "11月29日 21:49",
+      "tags": [
+        "AI",
+        "cryptanalysis",
+        "breakthrough",
+        "software engineering",
+        "MIT"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "Anthropic 预计将在不久后宣布其在密码分析领域的重大 AI 突破，此消息源于 MIT CSAIL 最近的 Lattice Frontier Workshop 会议。该突破的理论成果于 11 月 17 日的邀请-only 会议上进行了展示，可能对密码学领域产生重要影响。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "在 2026 年 11 月 17 日，Anthropic 在麻省理工学院计算机科学与人工智能实验室（MIT CSAIL）举办的 Lattice Frontier Workshop 上，展示了其在理论密码分析方面的重大突破。这一成果的发布引发了对其潜在影响的广泛关注，尤其是在软件工程和人工智能领域。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "在 2026 年 11 月 17 日，Anthropic 在麻省理工学院计算机科学与人工智能实验室（MIT CSAIL）举办的 Lattice Frontier Workshop 上，展示了其在理论密码分析方面的重大突破。这一成果的发布引发了对其潜在影响的广泛关注，尤其是在软件工程和人工智能领域。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+          "url": "https://news.ycombinator.com/item?id=50691466",
+          "domain": "news.ycombinator.com"
+        }
+      ],
+      "engagement": [
+        "172 赞",
+        "38 转发"
+      ],
+      "engagement_weight": 248,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-5",
+      "item_id": "hackernews:story:50693569",
+      "rank": 5,
+      "group_index": 5,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "后量子加密的采用情况",
+      "summary": "文章讨论了后量子加密的采用情况，强调了社区的担忧和准备程度。尽管后量子加密被认为是应对当前加密系统面临的新威胁的重要技术，但社区评论显示出对其实际应用和准备状态的深刻讨论。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses the adoption of post-quantum encryption, which is a significant topic in the context of emerging threats to current cryptographic systems. The community comments reflect a substantive discussion on the implications and readiness for such technology, indicating its relevance and importance in the field.",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "domain": "radar.cloudflare.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50693569",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "mfiguiere",
+      "author": "mfiguiere",
+      "category": "AI 资讯",
+      "published_at": "2026-11-29T23:31:48+00:00",
+      "time_display": "11月29日 23:31",
+      "tags": [
+        "encryption",
+        "quantum computing",
+        "cybersecurity",
+        "technology adoption"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "文章讨论了后量子加密的采用情况，强调了社区的担忧和准备程度。尽管后量子加密被认为是应对当前加密系统面临的新威胁的重要技术，但社区评论显示出对其实际应用和准备状态的深刻讨论。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "后量子加密是针对量子计算威胁的加密技术，旨在保护现有的加密系统免受未来量子计算机的攻击。根据 Cloudflare 的报告，后量子加密的采用正在逐步推进，目前超过三分之二的浏览器流量已通过后量子加密进行保护，而后量子身份验证的过渡才刚刚开始。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "后量子加密的采用可能会影响网络安全领域的标准和实践，尤其是在现代网络服务器和操作系统的支持程度上，只有 28.7%的支持率显示出许多网站可能仍未做好准备。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "社区成员对后量子加密的准备情况表示关注，尤其是对支持率较低的惊讶，认为这可能与许多独立网站使用过时操作系统或缺乏 TLS 有关。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "后量子加密是针对量子计算威胁的加密技术，旨在保护现有的加密系统免受未来量子计算机的攻击。根据 Cloudflare 的报告，后量子加密的采用正在逐步推进，目前超过三分之二的浏览器流量已通过后量子加密进行保护，而后量子身份验证的过渡才刚刚开始。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "后量子加密的采用可能会影响网络安全领域的标准和实践，尤其是在现代网络服务器和操作系统的支持程度上，只有 28.7%的支持率显示出许多网站可能仍未做好准备。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "社区成员对后量子加密的准备情况表示关注，尤其是对支持率较低的惊讶，认为这可能与许多独立网站使用过时操作系统或缺乏 TLS 有关。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-2",
+          "title": "The post - quantum EO is an important milestone. Now it’s time to get...",
+          "url": "https://icymi.in/article/the-post-quantum-eo-is-an-important-milestone-now-it-s-time-to-get-to-work",
+          "domain": "icymi.in"
+        }
+      ],
+      "engagement": [
+        "138 热度",
+        "54 评论"
+      ],
+      "engagement_weight": 296,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-6",
+      "item_id": "hackernews:story:50689816",
+      "rank": 6,
+      "group_index": 6,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "频繁测试故障转移系统以提高可靠性",
+      "summary": "这篇文章提倡频繁测试故障转移系统，以增强其可靠性，并得到了社区讨论的支持，强调了实际应用的重要性。作者指出，定期进行故障转移测试可以帮助团队更好地应对潜在的系统故障，从而提高整体系统的可靠性。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses the importance of regularly testing failover systems, supported by community insights that emphasize practical applications and broader implications for system reliability. This topic is relevant and valuable for software engineering and system reliability, though it does not introduce groundbreaking concepts.",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "domain": "bencane.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50689816",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "madflojo",
+      "author": "madflojo",
+      "category": "AI 资讯",
+      "published_at": "2026-11-29T17:02:54+00:00",
+      "time_display": "11月29日 17:02",
+      "tags": [
+        "failover",
+        "system reliability",
+        "software engineering",
+        "chaos engineering"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "这篇文章提倡频繁测试故障转移系统，以增强其可靠性，并得到了社区讨论的支持，强调了实际应用的重要性。作者指出，定期进行故障转移测试可以帮助团队更好地应对潜在的系统故障，从而提高整体系统的可靠性。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "故障转移系统是确保系统在发生故障时能够继续运行的重要机制。随着软件工程和系统可靠性的重要性日益增加，频繁测试这些系统的必要性也变得更加突出。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "频繁测试故障转移系统将使开发人员和组织能够更有效地识别和解决潜在问题，从而提高系统的整体可靠性和可用性。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "社区成员普遍同意频繁测试故障转移的重要性，许多人分享了他们在实际工作中实施这一策略的经验，强调了通过引入故障来验证系统可靠性的有效性。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "故障转移系统是确保系统在发生故障时能够继续运行的重要机制。随着软件工程和系统可靠性的重要性日益增加，频繁测试这些系统的必要性也变得更加突出。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "频繁测试故障转移系统将使开发人员和组织能够更有效地识别和解决潜在问题，从而提高系统的整体可靠性和可用性。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "社区成员普遍同意频繁测试故障转移的重要性，许多人分享了他们在实际工作中实施这一策略的经验，强调了通过引入故障来验证系统可靠性的有效性。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [
+        "327 热度",
+        "84 评论"
+      ],
+      "engagement_weight": 545,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-7",
+      "item_id": "hackernews:story:50690625",
+      "rank": 7,
+      "group_index": 7,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "四个联邦案件追踪到中国的 9.74 亿美元 Nvidia 芯片和服务器",
+      "summary": "文章探讨了四个联邦案件，这些案件追踪到中国的 Nvidia 芯片和服务器，涉及的金额达到 9.74 亿美元。这引发了对美国出口管制及其影响的担忧，尤其是在当前的地缘政治紧张局势下。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses significant legal cases involving Nvidia chips and servers linked to China, highlighting the implications of U.S. export controls and the ongoing geopolitical tensions, which are relevant to the technology industry and software engineering community.",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "domain": "ailately.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50690625",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "ryanedennis",
+      "author": "ryanedennis",
+      "category": "AI 资讯",
+      "published_at": "2026-11-29T18:28:11+00:00",
+      "time_display": "11月29日 18:28",
+      "tags": [
+        "Nvidia",
+        "export controls",
+        "geopolitics",
+        "technology industry"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "文章探讨了四个联邦案件，这些案件追踪到中国的 Nvidia 芯片和服务器，涉及的金额达到 9.74 亿美元。这引发了对美国出口管制及其影响的担忧，尤其是在当前的地缘政治紧张局势下。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "近年来，美国对高端半导体的出口控制不断加强，尤其是针对中国市场。Nvidia 曾因美国政府的要求，停止向东南亚四个国家发货，以防止中国获取 AI 计算能力。此类出口限制的实施反映了美国对技术供应链安全的关注，以及与中国之间日益紧张的地缘政治关系。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这些案件可能会加剧对 Nvidia 及其供应链的监管，影响其在中国市场的销售和合作机会，进而影响公司的整体营收和市场策略。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些评论者指出，尽管美国禁止向中国出售某些 Nvidia 芯片，但仍有人质疑这一禁令的合理性和影响，认为中国公司购买这些芯片并不一定是坏事。另一些人则担心中国可能会对美国的出口管制采取报复措施。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "近年来，美国对高端半导体的出口控制不断加强，尤其是针对中国市场。Nvidia 曾因美国政府的要求，停止向东南亚四个国家发货，以防止中国获取 AI 计算能力。此类出口限制的实施反映了美国对技术供应链安全的关注，以及与中国之间日益紧张的地缘政治关系。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这些案件可能会加剧对 Nvidia 及其供应链的监管，影响其在中国市场的销售和合作机会，进而影响公司的整体营收和市场策略。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些评论者指出，尽管美国禁止向中国出售某些 Nvidia 芯片，但仍有人质疑这一禁令的合理性和影响，认为中国公司购买这些芯片并不一定是坏事。另一些人则担心中国可能会对美国的出口管制采取报复措施。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Nvidia halts chip shipments to south-east Asia",
+          "url": "https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370?syn-25a6b1a6=1",
+          "domain": "ft.com"
+        },
+        {
+          "id": "tool-1-2",
+          "title": "U.S. to tighten chip export controls if China diversion confirmed...",
+          "url": "https://www.investing.com/news/company-news/us-to-tighten-chip-export-controls-if-china-diversion-confirmed-trump-aide-says-5054566",
+          "domain": "investing.com"
+        },
+        {
+          "id": "tool-1-3",
+          "title": "Bloomberg: Nvidia Servers Banned for Export to China ... | ForkLog",
+          "url": "https://forklog.com/en/bloomberg-nvidia-servers-banned-for-export-to-china-found-in-shanghai/",
+          "domain": "forklog.com"
+        }
+      ],
+      "engagement": [
+        "255 热度",
+        "104 评论"
+      ],
+      "engagement_weight": 513,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-8",
+      "item_id": "hackernews:story:50687448",
+      "rank": 8,
+      "group_index": 8,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "Borland DOS 编译器从二进制文件重建",
+      "summary": "Borland 的 DOS 编译器已从其二进制文件重建，这一过程为逆向工程和编译器开发提供了宝贵的见解。该项目在 GitHub 上发布，旨在帮助开发者更好地理解和分析这些编译器的工作原理。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The content discusses the reconstruction of Borland's DOS compilers, which is a notable technical achievement that can aid in decompiling binaries. The community engagement highlights its relevance and potential usefulness for software engineering projects, particularly in reverse engineering and compiler analysis.",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "domain": "github.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50687448",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "frostbyte7",
+      "author": "frostbyte7",
+      "category": "AI 资讯",
+      "published_at": "2026-11-29T12:51:39+00:00",
+      "time_display": "11月29日 12:51",
+      "tags": [
+        "reverse engineering",
+        "compilers",
+        "software development",
+        "open source"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "Borland 的 DOS 编译器已从其二进制文件重建，这一过程为逆向工程和编译器开发提供了宝贵的见解。该项目在 GitHub 上发布，旨在帮助开发者更好地理解和分析这些编译器的工作原理。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Borland 的 DOS 编译器曾在上世纪广泛使用，尤其是在 Turbo Pascal 和 Turbo C 等产品中。重建这些编译器的过程不仅有助于恢复旧软件的功能，还能为现代软件开发提供参考。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一重建项目将为需要逆向工程 Borland 编译器生成的二进制文件的开发者提供支持，可能会加速相关软件的开发和维护工作。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "社区成员对这一项目表示积极关注，许多人认为这将对逆向工程和编译器分析项目非常有帮助。一些用户分享了与 Borland 编译器相关的其他资源和个人经历，显示出对这一技术的怀旧情感。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Borland 的 DOS 编译器曾在上世纪广泛使用，尤其是在 Turbo Pascal 和 Turbo C 等产品中。重建这些编译器的过程不仅有助于恢复旧软件的功能，还能为现代软件开发提供参考。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一重建项目将为需要逆向工程 Borland 编译器生成的二进制文件的开发者提供支持，可能会加速相关软件的开发和维护工作。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "社区成员对这一项目表示积极关注，许多人认为这将对逆向工程和编译器分析项目非常有帮助。一些用户分享了与 Borland 编译器相关的其他资源和个人经历，显示出对这一技术的怀旧情感。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [
+        "206 热度",
+        "80 评论"
+      ],
+      "engagement_weight": 416,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-9",
+      "item_id": "hackernews:story:50690043",
+      "rank": 9,
+      "group_index": 9,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "近 20 亿凭证泄露于公开数据库",
+      "summary": "近 20 亿个凭证在一个公开可访问的数据库中泄露，带来了严重的安全风险。这一事件引发了对数据管理和保护的重大质疑，尤其是在数据隐私和网络安全实践方面。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The exposure of nearly 2 billion credentials in a publicly accessible database represents a significant security concern, warranting prompt attention due to its implications for data privacy and cybersecurity practices.",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "domain": "expressvpn.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50690043",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "basilgohar",
+      "author": "basilgohar",
+      "category": "AI 资讯",
+      "published_at": "2026-11-29T17:26:09+00:00",
+      "time_display": "11月29日 17:26",
+      "tags": [
+        "data breach",
+        "cybersecurity",
+        "privacy",
+        "credentials",
+        "technology news"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "近 20 亿个凭证在一个公开可访问的数据库中泄露，带来了严重的安全风险。这一事件引发了对数据管理和保护的重大质疑，尤其是在数据隐私和网络安全实践方面。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "最近曝光的近 20 亿条凭证数据泄露事件引发了广泛关注。这些凭证包括电子邮件地址、登录名和密码，且以明文形式存储在一个公开可访问的数据库中，数据库中包含超过 8400 个文件夹，显示出其组织结构良好。此事件的严重性在于，泄露的数据中包含了来自多个知名服务（如亚马逊、谷歌、Netflix 和 PayPal）的凭证，甚至包括两步验证信息，这使得用户的安全面临重大风险。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一泄露事件可能导致大量用户的个人信息被滥用，用户应立即检查自己的账户安全，并考虑更改密码以防止潜在的身份盗用。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些用户对这一事件的影响表示担忧，尤其是它是否会成为主流新闻，以及该数据集是否会被纳入\"我是否被泄露\"（Have I Been Pwned）服务中。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "最近曝光的近 20 亿条凭证数据泄露事件引发了广泛关注。这些凭证包括电子邮件地址、登录名和密码，且以明文形式存储在一个公开可访问的数据库中，数据库中包含超过 8400 个文件夹，显示出其组织结构良好。此事件的严重性在于，泄露的数据中包含了来自多个知名服务（如亚马逊、谷歌、Netflix 和 PayPal）的凭证，甚至包括两步验证信息，这使得用户的安全面临重大风险。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一泄露事件可能导致大量用户的个人信息被滥用，用户应立即检查自己的账户安全，并考虑更改密码以防止潜在的身份盗用。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些用户对这一事件的影响表示担忧，尤其是它是否会成为主流新闻，以及该数据集是否会被纳入\"我是否被泄露\"（Have I Been Pwned）服务中。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Massive data breach exposes 2 billion credentials ... | TechRadar",
+          "url": "https://www.techradar.com/pro/security/massive-data-breach-exposes-2-billion-credentials-email-addresses-login-names-passwords-and-more-all-leaked-online-in-major-database-breach",
+          "domain": "techradar.com"
+        },
+        {
+          "id": "tool-1-2",
+          "title": "Massive Password Leak Exposes Nearly 2 Billion Login Records...",
+          "url": "https://wccftech.com/massive-password-leak-exposes-nearly-2-billion-login-records-including-amazon-google-netflix-and-paypal-credentials-even-2fa-may-not-be-enough/",
+          "domain": "wccftech.com"
+        },
+        {
+          "id": "tool-1-3",
+          "title": "2 billion passwords are exposed , and multiple malware strains are...",
+          "url": "https://www.howtogeek.com/2-billion-passwords-are-exposed-and-multiple-malware-strains-behind-the-leak/",
+          "domain": "howtogeek.com"
+        }
+      ],
+      "engagement": [
+        "207 热度",
+        "101 评论"
+      ],
+      "engagement_weight": 459,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-10",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:b70b89b8c6d76a09",
+      "rank": 10,
+      "group_index": 1,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "美国芯片限制可能加大中美人工智能差距",
+      "summary": "美国商务部本月出台的新芯片限制预计将加大中国与美国在人工智能模型开发方面的差距，影响主要科技公司及其能力。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses significant U.S. policy changes regarding chip access that could materially affect the competitive landscape of AI development between the U.S. and China, impacting companies and the broader tech industry.",
+      "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "科技市场",
+      "published_at": "2026-11-29T23:03:44+00:00",
+      "time_display": "11月29日 23:03",
+      "tags": [
+        "AI Development",
+        "U.S.-China Relations",
+        "Chip Restrictions",
+        "Technology Policy",
+        "Market Impact"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "美国商务部本月出台的新芯片限制预计将加大中国与美国在人工智能模型开发方面的差距，影响主要科技公司及其能力。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "这些新规旨在阻止中国公司访问位于中国以外的数据中心的 Nvidia 芯片，尤其是在中国公司被认为正在赶上美国竞争对手的关键时刻。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "新限制可能会影响中国人工智能实验室的开发进度，尤其是在训练更先进模型方面，导致中美在计算密集型领域的差距进一步扩大。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "这些新规旨在阻止中国公司访问位于中国以外的数据中心的 Nvidia 芯片，尤其是在中国公司被认为正在赶上美国竞争对手的关键时刻。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "新限制可能会影响中国人工智能实验室的开发进度，尤其是在训练更先进模型方面，导致中美在计算密集型领域的差距进一步扩大。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-11",
+      "item_id": "telegram:zaihuapd:45434",
+      "rank": 11,
+      "group_index": 2,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "英国拟要求流媒体用户缴纳 BBC 牌照费，最早 2028 年生效",
+      "summary": "英国政府计划从 2028 年开始要求流媒体服务用户缴纳 BBC 牌照费，目前该费用为每年 180 英镑，这是 80 年来最大的政策改革。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The proposed requirement for streaming users to pay a BBC license fee represents a significant policy change that could impact a large number of consumers and streaming services in the UK, though the implementation is not immediate.",
+      "url": "https://www.thetimes.com/uk/media/article/netflix-viewers-pay-bbc-licence-fee-8jzj0ql68",
+      "domain": "thetimes.com",
+      "discussion_url": null,
+      "source_type": "telegram",
+      "source_label": "Telegram",
+      "sub_source": "zaihuapd",
+      "author": "zaihuapd",
+      "category": "科技快讯",
+      "published_at": "2026-11-29T09:06:14+00:00",
+      "time_display": "11月29日 09:06",
+      "tags": [
+        "UK policy",
+        "streaming services",
+        "BBC license fee",
+        "media reform",
+        "government regulation"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "英国政府计划从 2028 年开始要求流媒体服务用户缴纳 BBC 牌照费，目前该费用为每年 180 英镑，这是 80 年来最大的政策改革。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "文化大臣 Lisa Nandy 将在圣诞节前公布改革方案，旨在保障 BBC 的长期财务稳定。当前，缴纳牌照费的家庭占比约 80%。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "此政策可能导致流媒体用户退订，进而影响相关企业在英国的投资。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "文化大臣 Lisa Nandy 将在圣诞节前公布改革方案，旨在保障 BBC 的长期财务稳定。当前，缴纳牌照费的家庭占比约 80%。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "此政策可能导致流媒体用户退订，进而影响相关企业在英国的投资。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    }
+  ],
+  "editorial": {
+    "headline": "安全与创新的双刃剑",
+    "body": "当我们看到新技术的兴起，如蚂蚁集团的开源视觉设计模型和德克萨斯大学的DNA存储技术，令人振奋的是创新在不断推动边界。然而，伴随而来的安全隐患也不容忽视，尤其是TrojanMaxxing方法对AI模型安全性的威胁。这种矛盾提醒我们，技术的进步往往需要以更高的安全标准为代价。随着后量子加密的采用讨论愈发深入，我们必须认真思考，如何在追求创新的同时，确保安全性不被忽视。技术的未来不仅关乎其能力，更关乎我们如何保护这些能力不被滥用。",
+    "story_ids": [
+      "story-1",
+      "story-2",
+      "story-3",
+      "story-5"
+    ]
+  }
+}
