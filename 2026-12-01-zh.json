@@ -1,0 +1,1702 @@
+{
+  "meta": {
+    "title": "地平线每日快报",
+    "overline": "地平线 · 每日数字大报",
+    "subtitle": "你只需享受新闻，剩下交给地平线 — 多源聚合、AI 研判与深度背景每日速递。",
+    "edition_label": "地平线 · 全球科技与产业快报",
+    "date": "2026-12-01",
+    "date_display": "2026年12月1日 星期二",
+    "updated_at": "11:24 UTC",
+    "language": "zh",
+    "lang_key": "zh",
+    "total_fetched": 102,
+    "selected_count": 19,
+    "avg_score": 7.7,
+    "top_score": 8.0,
+    "drop_rate": 81,
+    "source_count": 3,
+    "profile_count": 3,
+    "wire_code": "A5",
+    "index_code": "A6"
+  },
+  "ticker": [
+    {
+      "kind": "tag",
+      "label": "#AI",
+      "tag": "AI",
+      "metric": "6 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Nvidia",
+      "tag": "Nvidia",
+      "metric": "6 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#machine learning",
+      "tag": "machine learning",
+      "metric": "4 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#quantum computing",
+      "tag": "quantum computing",
+      "metric": "3 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Machine Learning",
+      "tag": "Machine Learning",
+      "metric": "3 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#technology",
+      "tag": "technology",
+      "metric": "3 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#lattice cryptography",
+      "tag": "lattice cryptography",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#security",
+      "tag": "security",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Open Source",
+      "tag": "Open Source",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#hardware",
+      "tag": "hardware",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-1",
+      "label": "引入准多项式量子算法的晶格结构研究",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-2",
+      "label": "Usb2shell：通过 USB 插入在 Linux…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-3",
+      "label": "Nvdriver：开源 Rust Linux 内核驱动…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-4",
+      "label": "Soket AI 发布 Eka-1，获得 2700 万…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-5",
+      "label": "Nvidia 发布 Nemotron 4 及其新开放权…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-6",
+      "label": "Nvidia 推出 Kyber Galaxy，专为太空…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    }
+  ],
+  "front_page": {
+    "lead_id": "story-1",
+    "left_ids": [
+      "story-2",
+      "story-3",
+      "story-4"
+    ],
+    "right_ids": [
+      "story-10",
+      "story-11"
+    ],
+    "spotlight_left_ids": [
+      "story-10",
+      "story-11",
+      "story-12",
+      "story-13"
+    ],
+    "spotlight_right_ids": [
+      "story-3",
+      "story-9",
+      "story-2",
+      "story-4"
+    ]
+  },
+  "sections": [
+    {
+      "code": "A2",
+      "dom_id": "sec-tech-news",
+      "profile_id": "tech-news",
+      "name": "科技新闻",
+      "item_ids": [
+        "story-1",
+        "story-2",
+        "story-3",
+        "story-4",
+        "story-5",
+        "story-6",
+        "story-7",
+        "story-8",
+        "story-9"
+      ]
+    },
+    {
+      "code": "A3",
+      "dom_id": "sec-tech-blog",
+      "profile_id": "tech-blog",
+      "name": "科技博客",
+      "item_ids": [
+        "story-10",
+        "story-11",
+        "story-12",
+        "story-13",
+        "story-14"
+      ]
+    },
+    {
+      "code": "A4",
+      "dom_id": "sec-finance-news",
+      "profile_id": "finance-news",
+      "name": "财经新闻",
+      "item_ids": [
+        "story-15",
+        "story-16",
+        "story-17",
+        "story-18",
+        "story-19"
+      ]
+    }
+  ],
+  "wire": [
+    {
+      "id": "wire-community",
+      "title": "社区热榜 · HN / Reddit",
+      "style": "numbered",
+      "item_ids": [
+        "story-1",
+        "story-2",
+        "story-3",
+        "story-9"
+      ]
+    },
+    {
+      "id": "wire-builders",
+      "title": "开源与社交 · GitHub / Bluesky / X",
+      "style": "badged",
+      "item_ids": []
+    },
+    {
+      "id": "wire-editorial",
+      "title": "论文、媒体与预测 · RSS / arXiv / Polymarket",
+      "style": "kicker",
+      "item_ids": [
+        "story-4",
+        "story-5",
+        "story-6",
+        "story-7",
+        "story-8",
+        "story-10",
+        "story-11",
+        "story-12"
+      ]
+    }
+  ],
+  "source_breakdown": [
+    {
+      "source_type": "rss",
+      "label": "RSS 订阅",
+      "count": 10,
+      "pct": 53
+    },
+    {
+      "source_type": "arxiv",
+      "label": "arXiv 论文",
+      "count": 5,
+      "pct": 26
+    },
+    {
+      "source_type": "hackernews",
+      "label": "Hacker News",
+      "count": 4,
+      "pct": 21
+    }
+  ],
+  "top_tags": [
+    {
+      "tag": "AI",
+      "count": 6
+    },
+    {
+      "tag": "Nvidia",
+      "count": 6
+    },
+    {
+      "tag": "machine learning",
+      "count": 4
+    },
+    {
+      "tag": "quantum computing",
+      "count": 3
+    },
+    {
+      "tag": "Machine Learning",
+      "count": 3
+    },
+    {
+      "tag": "technology",
+      "count": 3
+    },
+    {
+      "tag": "lattice cryptography",
+      "count": 2
+    },
+    {
+      "tag": "security",
+      "count": 2
+    },
+    {
+      "tag": "Open Source",
+      "count": 2
+    },
+    {
+      "tag": "hardware",
+      "count": 2
+    },
+    {
+      "tag": "space technology",
+      "count": 2
+    },
+    {
+      "tag": "SpaceX",
+      "count": 2
+    },
+    {
+      "tag": "半导体",
+      "count": 2
+    },
+    {
+      "tag": "China",
+      "count": 2
+    },
+    {
+      "tag": "algorithms",
+      "count": 1
+    },
+    {
+      "tag": "research",
+      "count": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "story-1",
+      "item_id": "hackernews:story:50707904",
+      "rank": 1,
+      "group_index": 1,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "引入准多项式量子算法的晶格结构研究",
+      "summary": "一篇新论文介绍了针对整数和模晶格的准多项式量子算法，这在量子计算和密码学领域具有重要意义。该论文引发了社区的广泛讨论和兴趣，表明其在相关领域的潜在影响。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The paper presents quasi-polynomial quantum algorithms for integral and module lattices, which is a significant development in quantum computing and cryptography. The community discussion reflects a high level of interest and engagement, indicating the paper's relevance and potential impact in the field.",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "domain": "github.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50707904",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "Skrillor",
+      "author": "Skrillor",
+      "category": "AI 资讯",
+      "published_at": "2026-11-30T23:00:42+00:00",
+      "time_display": "11月30日 23:00",
+      "tags": [
+        "quantum computing",
+        "lattice cryptography",
+        "algorithms",
+        "AI",
+        "research"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "一篇新论文介绍了针对整数和模晶格的准多项式量子算法，这在量子计算和密码学领域具有重要意义。该论文引发了社区的广泛讨论和兴趣，表明其在相关领域的潜在影响。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "这篇论文介绍了针对整数和模格的准多项式量子算法，这是量子计算和密码学领域的重要进展。该研究由 Anthropic 发布，并由其内部研究模型 Claude 发现，相关讨论引起了社区的广泛关注。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "这篇论文介绍了针对整数和模格的准多项式量子算法，这是量子计算和密码学领域的重要进展。该研究由 Anthropic 发布，并由其内部研究模型 Claude 发现，相关讨论引起了社区的广泛关注。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-2",
+          "title": "Anthropic Publishes AI-Discovered Quasi-Polynomial Quantum ...",
+          "url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/",
+          "domain": "quantumcomputingreport.com"
+        }
+      ],
+      "engagement": [
+        "272 热度",
+        "135 评论"
+      ],
+      "engagement_weight": 592,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-2",
+      "item_id": "hackernews:story:50706614",
+      "rank": 2,
+      "group_index": 2,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "Usb2shell：通过 USB 插入在 Linux 上获取 Root 权限",
+      "summary": "Usb2shell 揭示了一个严重的安全漏洞，允许攻击者通过 USB 设备在 Linux 系统上获得 root 权限。这一漏洞引发了社区对其影响和缓解措施的讨论，尤其是在物理安全和系统完整性方面的担忧。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The content discusses a significant security vulnerability that allows for root access on Linux systems via a USB device, which is a noteworthy exploit that raises concerns about physical security and system integrity. The community discussion highlights technical depth and varying perspectives on the implications of the exploit, indicating its relevance and importance.",
+      "url": "https://usb2shell.com/",
+      "domain": "usb2shell.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50706614",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "matanyall",
+      "author": "matanyall",
+      "category": "AI 资讯",
+      "published_at": "2026-11-30T21:26:04+00:00",
+      "time_display": "11月30日 21:26",
+      "tags": [
+        "security",
+        "Linux",
+        "exploit",
+        "USB",
+        "vulnerability"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "Usb2shell 揭示了一个严重的安全漏洞，允许攻击者通过 USB 设备在 Linux 系统上获得 root 权限。这一漏洞引发了社区对其影响和缓解措施的讨论，尤其是在物理安全和系统完整性方面的担忧。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "usb2shell 是一个新的安全漏洞，编号为 CVE-2026-98232，影响 Linux 6.5 及更高版本。该漏洞存在于 Linux SCSI 核心中，允许恶意 USB 设备在未登录的情况下执行攻击者的命令，导致系统获得 root 权限。此漏洞在 Linux 6.6.158、6.12.112、6.18.54、7.2.8 和 7.3 中已被修复。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一漏洞使得任何能够在短时间内接触到物理设备的攻击者都能在不被检测的情况下获得 root 权限，尽管系统处于锁定状态或没有用户登录。这对 Linux 系统的安全性构成了重大威胁，用户需要及时更新系统以防范此类攻击。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些用户指出，这一漏洞不仅仅是普通的攻击手段，而是对 SCSI 驱动程序的真正利用，强调了物理接触的风险。还有人提到，使用 QubesOS 等安全模型可以有效限制此类漏洞的影响范围。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "usb2shell 是一个新的安全漏洞，编号为 CVE-2026-98232，影响 Linux 6.5 及更高版本。该漏洞存在于 Linux SCSI 核心中，允许恶意 USB 设备在未登录的情况下执行攻击者的命令，导致系统获得 root 权限。此漏洞在 Linux 6.6.158、6.12.112、6.18.54、7.2.8 和 7.3 中已被修复。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一漏洞使得任何能够在短时间内接触到物理设备的攻击者都能在不被检测的情况下获得 root 权限，尽管系统处于锁定状态或没有用户登录。这对 Linux 系统的安全性构成了重大威胁，用户需要及时更新系统以防范此类攻击。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些用户指出，这一漏洞不仅仅是普通的攻击手段，而是对 SCSI 驱动程序的真正利用，强调了物理接触的风险。还有人提到，使用 QubesOS 等安全模型可以有效限制此类漏洞的影响范围。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-2",
+          "title": "usb2shell: Root on Linux from a USB Plug-In (CVE-2026-98232)",
+          "url": "https://usb2shell.com/",
+          "domain": "usb2shell.com"
+        }
+      ],
+      "engagement": [
+        "280 热度",
+        "125 评论"
+      ],
+      "engagement_weight": 580,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-3",
+      "item_id": "hackernews:story:50698903",
+      "rank": 3,
+      "group_index": 3,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "Nvdriver：开源 Rust Linux 内核驱动程序用于 Nvidia GPU",
+      "summary": "Nvdriver 是一个开源的 Rust Linux 内核驱动程序，专为 Nvidia GPU 设计。这一项目采用了干净房间设计，激发了社区对其法律和技术挑战的广泛讨论，标志着 GPU 驱动领域的重要发展。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The introduction of an open-source Rust driver for Nvidia GPUs represents a significant development in the field of GPU drivers, particularly in the context of clean-room design, which raises important legal and technical discussions. The community engagement indicates a strong interest and debate around the implications of this project.",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "domain": "github.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50698903",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "rreyes1979",
+      "author": "rreyes1979",
+      "category": "AI 资讯",
+      "published_at": "2026-11-30T12:24:47+00:00",
+      "time_display": "11月30日 12:24",
+      "tags": [
+        "open source",
+        "GPU drivers",
+        "Rust",
+        "Linux kernel",
+        "Nvidia"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "Nvdriver 是一个开源的 Rust Linux 内核驱动程序，专为 Nvidia GPU 设计。这一项目采用了干净房间设计，激发了社区对其法律和技术挑战的广泛讨论，标志着 GPU 驱动领域的重要发展。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Nvdriver 是一个开源的 Rust Linux 内核驱动程序，旨在作为 NVIDIA 专有内核驱动的替代品。该项目采用了清室设计，意味着它是在没有访问 NVIDIA 原始代码的情况下开发的，这引发了关于法律和技术的讨论。与 AMD 的开源内核驱动相比，Nvdriver 的功能可能更为有限，因为它主要作为 NVIDIA 驱动的加载器，后者仍然依赖于二进制文件。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一开源驱动程序的推出可能会促进 Nvidia GPU 的兼容性和可访问性，尤其是对于希望使用 Rust 语言进行开发的开发者和研究人员。用户可能会面临与现有 Nvidia 驱动程序的兼容性问题。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "社区成员对干净房间设计的合法性展开了激烈讨论，一些人支持完全废除知识产权，而另一些人则对实现这一驱动程序的技术细节表示怀疑，认为这可能面临许多未记录的挑战。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Nvdriver 是一个开源的 Rust Linux 内核驱动程序，旨在作为 NVIDIA 专有内核驱动的替代品。该项目采用了清室设计，意味着它是在没有访问 NVIDIA 原始代码的情况下开发的，这引发了关于法律和技术的讨论。与 AMD 的开源内核驱动相比，Nvdriver 的功能可能更为有限，因为它主要作为 NVIDIA 驱动的加载器，后者仍然依赖于二进制文件。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一开源驱动程序的推出可能会促进 Nvidia GPU 的兼容性和可访问性，尤其是对于希望使用 Rust 语言进行开发的开发者和研究人员。用户可能会面临与现有 Nvidia 驱动程序的兼容性问题。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "社区成员对干净房间设计的合法性展开了激烈讨论，一些人支持完全废除知识产权，而另一些人则对实现这一驱动程序的技术细节表示怀疑，认为这可能面临许多未记录的挑战。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "GitHub - QuixiAI/ nvdriver · GitHub",
+          "url": "https://github.com/QuixiAI/nvdriver",
+          "domain": "github.com"
+        },
+        {
+          "id": "tool-1-2",
+          "title": "Nvdriver is a clean-room, open - source Rust Linux kernel driver for...",
+          "url": "https://news.ycombinator.com/item?id=50698903",
+          "domain": "news.ycombinator.com"
+        }
+      ],
+      "engagement": [
+        "893 热度",
+        "441 评论"
+      ],
+      "engagement_weight": 1825,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-4",
+      "item_id": "rss:www.techmeme.com_feed.xml:6b4e4c5f0e51cfe1",
+      "rank": 4,
+      "group_index": 4,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "Soket AI 发布 Eka-1，获得 2700 万美元种子资金",
+      "summary": "位于班加罗尔的 Soket AI 发布了 Eka-1，这是一个具有 263 亿参数的开放模型，专为 22 种印度语言优化。同时，该公司获得了由印度政府主导的 2700 万美元种子资金。这一发展标志着印度在人工智能领域的重要进展，尤其是在各国努力开发本土技术的背景下。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The release of a 26.3B-parameter open AI model optimized for 22 Indian languages represents a significant development in the AI field, particularly in the context of increasing efforts by countries to develop their own technologies. The substantial seed funding led by the Indian government further underscores its importance.",
+      "url": "https://www.techmeme.com/261201/p15#a261201p15",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI 资讯",
+      "published_at": "2026-12-01T11:05:43+00:00",
+      "time_display": "12月1日 11:05",
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "Open Source",
+        "Funding",
+        "Indian Technology"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "位于班加罗尔的 Soket AI 发布了 Eka-1，这是一个具有 263 亿参数的开放模型，专为 22 种印度语言优化。同时，该公司获得了由印度政府主导的 2700 万美元种子资金。这一发展标志着印度在人工智能领域的重要进展，尤其是在各国努力开发本土技术的背景下。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Soket AI 最近推出了 Eka-1，这是一个具有 26.3 亿参数的开放模型，专门优化了 22 种印度语言。该模型的发布标志着印度在人工智能领域的重大进展，尤其是在减少对美国和中国技术依赖的背景下。Eka-1 的训练数据量达到约 7.5 万亿个标记，涵盖了所有 22 种印度官方语言及英语。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Soket AI 最近推出了 Eka-1，这是一个具有 26.3 亿参数的开放模型，专门优化了 22 种印度语言。该模型的发布标志着印度在人工智能领域的重大进展，尤其是在减少对美国和中国技术依赖的背景下。Eka-1 的训练数据量达到约 7.5 万亿个标记，涵盖了所有 22 种印度官方语言及英语。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Soket Labs and ZenteiQ release Indian AI models that run offline",
+          "url": "https://unicornapi.net/blog/soket-labs-zenteiq-release-indian-ai-models-run-offline",
+          "domain": "unicornapi.net"
+        },
+        {
+          "id": "tool-1-2",
+          "title": "India leads Soket 's $27M round after VCs balked at its AI model ...",
+          "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+          "domain": "techcrunch.com"
+        }
+      ],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-5",
+      "item_id": "rss:www.techmeme.com_feed.xml:2d8166faf75e0adb",
+      "rank": 5,
+      "group_index": 5,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "Nvidia 发布 Nemotron 4 及其新开放权重模型",
+      "summary": "Nvidia 宣布了 Nemotron 4，这是其最新的开放权重人工智能模型，同时推出了 Super、Ultra 和 Lightning 等变体，Super 将在 2027 年初发布。这标志着开放权重 AI 技术的重要进展，特别是在编码和决策应用方面。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The announcement of Nvidia's Nemotron 4 and its new open-weight models represents a significant development in AI technology, particularly in coding and decision-making applications, warranting prompt attention from the software engineering and AI community.",
+      "url": "https://www.techmeme.com/261201/p14#a261201p14",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI 资讯",
+      "published_at": "2026-12-01T11:01:20+00:00",
+      "time_display": "12月1日 11:01",
+      "tags": [
+        "Nvidia",
+        "AI",
+        "Machine Learning",
+        "Software Engineering",
+        "Open Source"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "Nvidia 宣布了 Nemotron 4，这是其最新的开放权重人工智能模型，同时推出了 Super、Ultra 和 Lightning 等变体，Super 将在 2027 年初发布。这标志着开放权重 AI 技术的重要进展，特别是在编码和决策应用方面。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Nvidia 的 Nemotron 系列模型是其在开放权重人工智能领域的重要发展。早期版本 Nemotron 3.5 已经推出，并且 Nemotron 4 的发布标志着该系列在编码和决策模型方面的进一步进步。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Nvidia 的 Nemotron 系列模型是其在开放权重人工智能领域的重要发展。早期版本 Nemotron 3.5 已经推出，并且 Nemotron 4 的发布标志着该系列在编码和决策模型方面的进一步进步。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-6",
+      "item_id": "rss:www.techmeme.com_feed.xml:b7074aa467ace602",
+      "rank": 6,
+      "group_index": 6,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "Nvidia 推出 Kyber Galaxy，专为太空设计的 AI 系统",
+      "summary": "Nvidia 推出了 Kyber Galaxy，这是一款专为太空设计的人工智能系统，配备 72 个 Rubin GPU 和 36 个 Vera CPU，体积紧凑，计划于 2027 年通过 SpaceX 发射。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The announcement of Nvidia's Kyber Galaxy, an AI system specifically designed for space with advanced hardware specifications, represents a significant development in both AI and aerospace technology, warranting prompt attention from the tech community.",
+      "url": "https://www.techmeme.com/261201/p10#a261201p10",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI 资讯",
+      "published_at": "2026-12-01T10:15:02+00:00",
+      "time_display": "12月1日 10:15",
+      "tags": [
+        "AI",
+        "hardware",
+        "space technology",
+        "Nvidia",
+        "SpaceX"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "Nvidia 推出了 Kyber Galaxy，这是一款专为太空设计的人工智能系统，配备 72 个 Rubin GPU 和 36 个 Vera CPU，体积紧凑，计划于 2027 年通过 SpaceX 发射。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Nvidia 的 Kyber Galaxy 是针对太空环境优化的 AI 系统，旨在提升太空任务中的计算能力。这一系统的推出标志着 AI 技术与航天技术的结合，具有重要的应用潜力。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Nvidia 的 Kyber Galaxy 是针对太空环境优化的 AI 系统，旨在提升太空任务中的计算能力。这一系统的推出标志着 AI 技术与航天技术的结合，具有重要的应用潜力。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-7",
+      "item_id": "rss:www.techmeme.com_feed.xml:99a0e7027cf63cd5",
+      "rank": 7,
+      "group_index": 7,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "Nvidia 在华盛顿 GTC 发布太空专用 AI 服务器及与富士康合作",
+      "summary": "Nvidia 在华盛顿的 GTC 大会上发布了专为太空设计的新 AI 服务器，并宣布与富士康达成合作，在美国休斯顿生产部分系统。这些新服务器旨在满足太空环境的特殊需求，同时富士康的参与将增强 Nvidia 在美国的制造能力。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The announcement of Nvidia's new AI servers designed for space and the collaboration with Foxconn for US production represents significant developments in AI hardware and manufacturing, which are relevant to the technology industry.",
+      "url": "https://www.techmeme.com/261201/p9#a261201p9",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI 资讯",
+      "published_at": "2026-12-01T10:10:02+00:00",
+      "time_display": "12月1日 10:10",
+      "tags": [
+        "AI",
+        "hardware",
+        "Nvidia",
+        "space technology",
+        "manufacturing"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "Nvidia 在华盛顿的 GTC 大会上发布了专为太空设计的新 AI 服务器，并宣布与富士康达成合作，在美国休斯顿生产部分系统。这些新服务器旨在满足太空环境的特殊需求，同时富士康的参与将增强 Nvidia 在美国的制造能力。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Nvidia 在华盛顿的 GTC 展会上宣布了针对太空设计的新型人工智能服务器，并与富士康达成合作，计划在美国制造部分系统。这一合作标志着 Nvidia 在 AI 硬件和制造领域的重要进展，尤其是在全球对 AI 服务器需求不断增长的背景下。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Nvidia 在华盛顿的 GTC 展会上宣布了针对太空设计的新型人工智能服务器，并与富士康达成合作，计划在美国制造部分系统。这一合作标志着 Nvidia 在 AI 硬件和制造领域的重要进展，尤其是在全球对 AI 服务器需求不断增长的背景下。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-8",
+      "item_id": "rss:www.techmeme.com_feed.xml:a2d42939231c84d7",
+      "rank": 8,
+      "group_index": 8,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "法国 Quandela 筹集 1.3 亿欧元以扩大量子芯片生产",
+      "summary": "法国量子计算公司 Quandela 成功筹集 1.3 亿欧元（约合 1.43 亿美元），由 ALC Capital、Firgun 和 Equans 主导，旨在扩大其半导体组件的生产。这一资金将用于提升量子芯片的生产能力，标志着量子计算领域的重要进展。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The funding raised by Quandela for expanding quantum chip production represents a significant development in the quantum computing sector, which is of high relevance to software engineering and AI systems.",
+      "url": "https://www.techmeme.com/261201/p7#a261201p7",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI 资讯",
+      "published_at": "2026-12-01T09:01:39+00:00",
+      "time_display": "12月1日 09:01",
+      "tags": [
+        "quantum computing",
+        "funding",
+        "technology industry",
+        "半导体",
+        "AI"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "资金筹集",
+          "content": "法国量子计算公司 Quandela 成功筹集 1.3 亿欧元（约合 1.43 亿美元），由 ALC Capital、Firgun 和 Equans 主导，旨在扩大其半导体组件的生产。这一资金将用于提升量子芯片的生产能力，标志着量子计算领域的重要进展。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "量子计算背景",
+          "content": "Quandela 专注于利用光子构建量子计算机，其技术通过光粒子编码信息。此次融资将帮助其在竞争激烈的量子计算市场中提升生产能力。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "行业影响",
+          "content": "这一融资将使 Quandela 能够加速量子芯片的生产，可能会对量子计算技术的商业化进程产生积极影响，进而影响软件工程和人工智能系统的发展。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "量子计算背景",
+          "content": "Quandela 专注于利用光子构建量子计算机，其技术通过光粒子编码信息。此次融资将帮助其在竞争激烈的量子计算市场中提升生产能力。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "行业影响",
+          "content": "这一融资将使 Quandela 能够加速量子芯片的生产，可能会对量子计算技术的商业化进程产生积极影响，进而影响软件工程和人工智能系统的发展。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-9",
+      "item_id": "hackernews:story:50707834",
+      "rank": 9,
+      "group_index": 9,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "Anthropic 对格子密码学的初步评估",
+      "summary": "Anthropic 对格子密码学的研究结果强调了某些系统在量子攻击下的韧性，引发了社区的广泛讨论。这些发现对后量子密码学的安全格局提供了重要见解，尤其是在量子攻击的背景下。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The findings from Anthropic regarding lattice cryptography present important insights into the security landscape of post-quantum cryptography, particularly in relation to quantum attacks. The community discussion indicates a significant level of engagement and analysis, suggesting that the topic is of high relevance and interest to those in the field.",
+      "url": "https://cirg.org/statements/1/",
+      "domain": "cirg.org",
+      "discussion_url": "https://news.ycombinator.com/item?id=50707834",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "nwcs",
+      "author": "nwcs",
+      "category": "AI 资讯",
+      "published_at": "2026-11-30T22:55:32+00:00",
+      "time_display": "11月30日 22:55",
+      "tags": [
+        "lattice cryptography",
+        "quantum computing",
+        "post-quantum cryptography",
+        "security analysis"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "Anthropic 对格子密码学的研究结果强调了某些系统在量子攻击下的韧性，引发了社区的广泛讨论。这些发现对后量子密码学的安全格局提供了重要见解，尤其是在量子攻击的背景下。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Anthropic 最近发布了关于格子密码学的四篇理论论文，探讨了其在抵御量子攻击方面的潜力。这些研究为后量子密码学的安全性提供了重要见解，尤其是在量子计算机可能对现有加密标准构成威胁的背景下。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "尽管 Anthropic 的研究未发现对主流格子密码系统的经典攻击或量子攻击的改进，但其结果加强了基于非结构化格子的密码学的理论基础，表明这些系统在后量子安全性方面仍然具有意义。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些评论者指出，尽管初步结果引发了恐慌，但实际影响并没有那么严重，且当前没有可用的量子计算机能够实施这些攻击。另一些人则强调，Anthropic 的研究为非结构化格子系统的后量子安全性提供了有力证据。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Anthropic 最近发布了关于格子密码学的四篇理论论文，探讨了其在抵御量子攻击方面的潜力。这些研究为后量子密码学的安全性提供了重要见解，尤其是在量子计算机可能对现有加密标准构成威胁的背景下。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "尽管 Anthropic 的研究未发现对主流格子密码系统的经典攻击或量子攻击的改进，但其结果加强了基于非结构化格子的密码学的理论基础，表明这些系统在后量子安全性方面仍然具有意义。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些评论者指出，尽管初步结果引发了恐慌，但实际影响并没有那么严重，且当前没有可用的量子计算机能够实施这些攻击。另一些人则强调，Anthropic 的研究为非结构化格子系统的后量子安全性提供了有力证据。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Anthropic releases lattice cryptography papers, says quantum ...",
+          "url": "https://cryptobriefing.com/anthropic-lattice-cryptography-quantum/",
+          "domain": "cryptobriefing.com"
+        },
+        {
+          "id": "tool-1-2",
+          "title": "Anthropic's lattice findings: What they mean for your online ...",
+          "url": "https://www.notebookcheck.net/Anthropic-s-lattice-findings-What-they-mean-for-your-online-banking.1464208.0.html",
+          "domain": "notebookcheck.net"
+        },
+        {
+          "id": "tool-1-3",
+          "title": "Anthropic says its AI models found a way to crack encryption ...",
+          "url": "https://apnews.com/article/anthropic-encryption-cryptography-lattice-88c9148acb39fb23fc344f0f53cd1596",
+          "domain": "apnews.com"
+        }
+      ],
+      "engagement": [
+        "681 热度",
+        "339 评论"
+      ],
+      "engagement_weight": 1409,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-10",
+      "item_id": "arxiv:paper:2611.41910v1",
+      "rank": 10,
+      "group_index": 1,
+      "profile_id": "tech-blog",
+      "profile_name": "科技博客",
+      "title": "SelfGuard：自监督偏差建模用于多模态越狱检测",
+      "summary": "The paper presents SelfGuard, a self-supervised framework for detecting multi-modal jailbreak attacks by modeling benign data deviations.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article provides substantial technical depth in addressing the challenge of multi-modal jailbreak detection through a novel self-supervised framework. It offers concrete implementation details and insights into the methodology, making it valuable for practitioners in the field.",
+      "url": "https://arxiv.org/abs/2611.41910v1",
+      "domain": "arxiv.org",
+      "discussion_url": null,
+      "source_type": "arxiv",
+      "source_label": "arXiv 论文",
+      "sub_source": "arXiv (cs.AI)",
+      "author": "Chenchen Jing, Hongli Guo, Huarong Jia et al.",
+      "category": "前沿论文",
+      "published_at": "2026-11-30T18:59:51+00:00",
+      "time_display": "11月30日 18:59",
+      "tags": [
+        "multi-modal",
+        "self-supervised learning",
+        "jailbreak detection",
+        "machine learning",
+        "security"
+      ],
+      "blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "多模态大型语言模型（MLLMs）在视觉-语言推理方面表现出色，但仍然容易受到越狱攻击，这些攻击利用微妙的跨模态线索绕过安全机制。由于有害数据稀缺且快速演变，检测这些攻击变得困难，而基于已知模式训练的检测器往往无法泛化。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "本文提出了 SelfGuard，一个自监督框架，通过建模良性数据的偏差来检测多模态越狱攻击。SelfGuard 通过控制伪有害偏差的变换，合成伪有害样本，针对三种特征线索：跨模态语义不一致性、格式操控和语义毒性。该框架通过多任务自监督学习，学习互补的偏差统计，包括错位判别、基于重构的毒性建模和对比格式建模。在推理阶段，SelfGuard 通过聚合特定任务的偏差得分，进行多视角偏差估计，以识别与良性多模态规律的偏离。大量实验表明该方法的有效性，代码可在 GitHub 上获取。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "SelfGuard 展示了一种创新的自监督学习方法，通过建模良性数据的偏差来有效检测多模态越狱攻击，具有重要的安全意义。该框架的成功应用为未来的安全检测技术提供了新的思路。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "多模态大型语言模型（MLLMs）在视觉-语言推理方面表现出色，但仍然容易受到越狱攻击，这些攻击利用微妙的跨模态线索绕过安全机制。由于有害数据稀缺且快速演变，检测这些攻击变得困难，而基于已知模式训练的检测器往往无法泛化。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "本文提出了 SelfGuard，一个自监督框架，通过建模良性数据的偏差来检测多模态越狱攻击。SelfGuard 通过控制伪有害偏差的变换，合成伪有害样本，针对三种特征线索：跨模态语义不一致性、格式操控和语义毒性。该框架通过多任务自监督学习，学习互补的偏差统计，包括错位判别、基于重构的毒性建模和对比格式建模。在推理阶段，SelfGuard 通过聚合特定任务的偏差得分，进行多视角偏差估计，以识别与良性多模态规律的偏离。大量实验表明该方法的有效性，代码可在 GitHub 上获取。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "SelfGuard 展示了一种创新的自监督学习方法，通过建模良性数据的偏差来有效检测多模态越狱攻击，具有重要的安全意义。该框架的成功应用为未来的安全检测技术提供了新的思路。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-11",
+      "item_id": "arxiv:paper:2611.41901v1",
+      "rank": 11,
+      "group_index": 2,
+      "profile_id": "tech-blog",
+      "profile_name": "科技博客",
+      "title": "EnvOpt：闭环环境优化用于代理后训练",
+      "summary": "The article introduces a framework for closed-loop environment optimization in agent training, addressing challenges in data-centric recursive self-improvement with substantial experimental support.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article presents a substantial technical framework for improving agent training through closed-loop environment optimization, supported by extensive experiments. It offers insights that can be applied beyond the specific implementation, although some aspects may be complex for less experienced readers.",
+      "url": "https://arxiv.org/abs/2611.41901v1",
+      "domain": "arxiv.org",
+      "discussion_url": null,
+      "source_type": "arxiv",
+      "source_label": "arXiv 论文",
+      "sub_source": "arXiv (cs.AI)",
+      "author": "Zisu Huang, Zicong Zhang, Jingwen Xu et al.",
+      "category": "前沿论文",
+      "published_at": "2026-11-30T18:59:23+00:00",
+      "time_display": "11月30日 18:59",
+      "tags": [
+        "machine learning",
+        "agent training",
+        "environment optimization",
+        "data-centric AI"
+      ],
+      "blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "数据驱动的递归自我改进（RSI）旨在通过不断将模型的演变行为转化为新的训练数据来提升模型性能。然而，对于使用工具的代理而言，这一过程更为复杂，因为数据是可执行的环境：每一轮都必须保持观察到的行为与训练意图、可执行实现和学习结果之间的紧密联系。我们的分析发现，即使是能力强大的代理，常常也会失去这种联系，表现出对模型行为的不完整理解、对预期环境的不忠实实现以及在迭代中反馈利用的低效。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "为了解决这些挑战，我们提出了\textit{EnvOpt}框架，该框架围绕可追踪的训练目标组织环境演变。它结合了可追踪的行为图谱，以揭示重复模式，迭代环境构建，以忠实实现训练目标为可执行环境，以及目标条件的上下文优化，以促进累积反馈的利用。这一方法将环境生成从一系列孤立的尝试转变为一个闭环的数据改进过程，能够随着目标模型的变化而适应。我们在$τ^2$-Bench、BFCL-v4 和 AppWorld 上的大量实验表明，\textit{EnvOpt}显著提升了目标模型的性能，而传统代理基线则未显示出一致的改进趋势。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "本文的核心论点是，通过闭环环境优化，代理训练可以实现更有效的自我改进，显著提升模型性能。这一框架不仅为代理训练提供了新的思路，也为数据驱动的 AI 研究开辟了新的方向。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "数据驱动的递归自我改进（RSI）旨在通过不断将模型的演变行为转化为新的训练数据来提升模型性能。然而，对于使用工具的代理而言，这一过程更为复杂，因为数据是可执行的环境：每一轮都必须保持观察到的行为与训练意图、可执行实现和学习结果之间的紧密联系。我们的分析发现，即使是能力强大的代理，常常也会失去这种联系，表现出对模型行为的不完整理解、对预期环境的不忠实实现以及在迭代中反馈利用的低效。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "为了解决这些挑战，我们提出了\textit{EnvOpt}框架，该框架围绕可追踪的训练目标组织环境演变。它结合了可追踪的行为图谱，以揭示重复模式，迭代环境构建，以忠实实现训练目标为可执行环境，以及目标条件的上下文优化，以促进累积反馈的利用。这一方法将环境生成从一系列孤立的尝试转变为一个闭环的数据改进过程，能够随着目标模型的变化而适应。我们在$τ^2$-Bench、BFCL-v4 和 AppWorld 上的大量实验表明，\textit{EnvOpt}显著提升了目标模型的性能，而传统代理基线则未显示出一致的改进趋势。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "本文的核心论点是，通过闭环环境优化，代理训练可以实现更有效的自我改进，显著提升模型性能。这一框架不仅为代理训练提供了新的思路，也为数据驱动的 AI 研究开辟了新的方向。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-12",
+      "item_id": "arxiv:paper:2611.41893v1",
+      "rank": 12,
+      "group_index": 3,
+      "profile_id": "tech-blog",
+      "profile_name": "科技博客",
+      "title": "FlowSplat：使用归一化流的稀疏视图重建的全局高斯分配",
+      "summary": "The article presents FlowSplat, a novel model for 3D scene reconstruction that improves primitive allocation using normalizing flows, achieving high-quality results with fewer primitives.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article provides substantial technical depth on the FlowSplat model, detailing its innovative approach to global Gaussian allocation for sparse-view reconstruction and its advantages over previous methods. It explains the use of normalizing flows and the implications of decoupling primitive count from model architecture, offering insights that can be applied to similar problems in 3D scene representation.",
+      "url": "https://arxiv.org/abs/2611.41893v1",
+      "domain": "arxiv.org",
+      "discussion_url": null,
+      "source_type": "arxiv",
+      "source_label": "arXiv 论文",
+      "sub_source": "arXiv (cs.CV)",
+      "author": "Guy Levy, Dana Cohen-Bar, Dor Verbin et al.",
+      "category": "前沿论文",
+      "published_at": "2026-11-30T18:55:21+00:00",
+      "time_display": "11月30日 18:55",
+      "tags": [
+        "3D Reconstruction",
+        "Normalizing Flows",
+        "Computer Vision",
+        "Machine Learning"
+      ],
+      "blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "高斯点云已成为一种广泛采用的 3D 场景表示方法，结合了高视觉保真度和快速渲染。然而，在整个场景中分配有限的原始元素是一项具有挑战性的全局优化问题。现有的每场景优化技术通常通过初始化、稠密化和修剪的启发式方法来解决这一问题，但在前馈重建中，这些启发式方法难以应用，导致原始元素的分配往往依赖于像素对齐的预测或具有固定预算的学习查询解码器。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "本文提出了 FlowSplat，这是一种前馈场景重建模型，通过建模条件于场景的 3D 空间连续分布来学习预测全局原始元素分配。该分布使用归一化流表示，模型通过从渲染损失中端到端训练，而无需直接的 3D 监督。FlowSplat 通过从连续分布中采样原始元素位置，解耦了原始元素的数量与模型架构，使得单一模型能够在广泛的推理时间采样预算下运行。与之前的方法相比，FlowSplat 在使用更少的原始元素时实现了最先进的重建质量，并且在推理时随着原始元素数量的增加而进一步改善，无需额外训练。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "FlowSplat 模型通过使用归一化流实现了高效的全局高斯分配，显著提高了稀疏视图重建的质量和灵活性。这一方法为 3D 场景表示中的类似问题提供了新的思路和解决方案。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "高斯点云已成为一种广泛采用的 3D 场景表示方法，结合了高视觉保真度和快速渲染。然而，在整个场景中分配有限的原始元素是一项具有挑战性的全局优化问题。现有的每场景优化技术通常通过初始化、稠密化和修剪的启发式方法来解决这一问题，但在前馈重建中，这些启发式方法难以应用，导致原始元素的分配往往依赖于像素对齐的预测或具有固定预算的学习查询解码器。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "本文提出了 FlowSplat，这是一种前馈场景重建模型，通过建模条件于场景的 3D 空间连续分布来学习预测全局原始元素分配。该分布使用归一化流表示，模型通过从渲染损失中端到端训练，而无需直接的 3D 监督。FlowSplat 通过从连续分布中采样原始元素位置，解耦了原始元素的数量与模型架构，使得单一模型能够在广泛的推理时间采样预算下运行。与之前的方法相比，FlowSplat 在使用更少的原始元素时实现了最先进的重建质量，并且在推理时随着原始元素数量的增加而进一步改善，无需额外训练。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "FlowSplat 模型通过使用归一化流实现了高效的全局高斯分配，显著提高了稀疏视图重建的质量和灵活性。这一方法为 3D 场景表示中的类似问题提供了新的思路和解决方案。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-13",
+      "item_id": "arxiv:paper:2611.41884v1",
+      "rank": 13,
+      "group_index": 4,
+      "profile_id": "tech-blog",
+      "profile_name": "科技博客",
+      "title": "QFrBLiMa：魁北克法语区域语言标记基准",
+      "summary": "The article presents QFrBLiMa, a benchmark for evaluating regional linguistic markers in Quebec French, supported by empirical analysis of classification strategies using large language models.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article provides substantial technical depth and concrete implementation experience regarding the evaluation of regional linguistic markers in Quebec French, supported by empirical results from experiments with various models. It offers insights that can be applied to similar linguistic technology challenges.",
+      "url": "https://arxiv.org/abs/2611.41884v1",
+      "domain": "arxiv.org",
+      "discussion_url": null,
+      "source_type": "arxiv",
+      "source_label": "arXiv 论文",
+      "sub_source": "arXiv (cs.CL)",
+      "author": "Nasma Chaoui, Richard Khoury",
+      "category": "前沿论文",
+      "published_at": "2026-11-30T18:52:48+00:00",
+      "time_display": "11月30日 18:52",
+      "tags": [
+        "linguistics",
+        "language technology",
+        "benchmarking",
+        "machine learning",
+        "regional variation"
+      ],
+      "blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "识别区域语言变异对于开发能够反映语言使用多样性的语言技术至关重要。现有方法往往未能充分考虑这些区域差异，因此需要新的基准来评估魁北克法语和大都市法语中的语言标记。为此，本文提出了 QFrBLiMa，一个对比基准，用于评估魁北克法语中记录的区域语言标记的识别能力。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "QFrBLiMa 基于《大词典术语》构建，包含 1,205 对句子，涵盖 241 个语言标记和 12 个主题类别。研究评估了两种广泛使用的分类策略：零-shot 提示的大型语言模型（LLMs）和 BERT 系列分类器的监督微调。实验涉及八个 LLM 和五个经过微调的编码器，使用 938,484 个标记文本样本的独立语料库进行训练。在各自的评估协议下，Gemini 在 LLM 的顺序鲁棒性准确率上达到了 93.53%的最高值，而 CamemBERT 在编码器的严格成对准确率上达到了 72.45%。这两种策略展现了互补的识别模式，分析表明，较强的偏好并不一定伴随更高的准确率，候选顺序对多个 LLM 有显著影响，基于源的分类在区域词汇识别中转移不完全。此外，识别相关变体并不保证正确的区域归属。这些发现促使对区域语言知识进行专门的对比评估，超越一般的多语言能力。该方法论可适用于其他语言变体，基准、代码和实验结果已在 GitHub 上公开，基准和五个微调分类器也可在 Hugging Face 上获取。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "QFrBLiMa 为评估区域语言标记提供了一个重要的对比基准，强调了在语言技术中考虑区域变异的重要性。这一研究不仅为魁北克法语的语言技术挑战提供了实证支持，也为其他语言变体的研究提供了可借鉴的方法论。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "识别区域语言变异对于开发能够反映语言使用多样性的语言技术至关重要。现有方法往往未能充分考虑这些区域差异，因此需要新的基准来评估魁北克法语和大都市法语中的语言标记。为此，本文提出了 QFrBLiMa，一个对比基准，用于评估魁北克法语中记录的区域语言标记的识别能力。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "QFrBLiMa 基于《大词典术语》构建，包含 1,205 对句子，涵盖 241 个语言标记和 12 个主题类别。研究评估了两种广泛使用的分类策略：零-shot 提示的大型语言模型（LLMs）和 BERT 系列分类器的监督微调。实验涉及八个 LLM 和五个经过微调的编码器，使用 938,484 个标记文本样本的独立语料库进行训练。在各自的评估协议下，Gemini 在 LLM 的顺序鲁棒性准确率上达到了 93.53%的最高值，而 CamemBERT 在编码器的严格成对准确率上达到了 72.45%。这两种策略展现了互补的识别模式，分析表明，较强的偏好并不一定伴随更高的准确率，候选顺序对多个 LLM 有显著影响，基于源的分类在区域词汇识别中转移不完全。此外，识别相关变体并不保证正确的区域归属。这些发现促使对区域语言知识进行专门的对比评估，超越一般的多语言能力。该方法论可适用于其他语言变体，基准、代码和实验结果已在 GitHub 上公开，基准和五个微调分类器也可在 Hugging Face 上获取。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "QFrBLiMa 为评估区域语言标记提供了一个重要的对比基准，强调了在语言技术中考虑区域变异的重要性。这一研究不仅为魁北克法语的语言技术挑战提供了实证支持，也为其他语言变体的研究提供了可借鉴的方法论。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-14",
+      "item_id": "arxiv:paper:2611.41874v1",
+      "rank": 14,
+      "group_index": 5,
+      "profile_id": "tech-blog",
+      "profile_name": "科技博客",
+      "title": "Millie 2：在手机上流式传输 1770 亿参数语言模型",
+      "summary": "The article discusses the implementation of Millie 2, a large language model capable of running on phones, highlighting innovative techniques for managing memory and processing efficiency.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article provides substantial technical depth on the implementation of a large language model on mobile devices, detailing innovative methods like Residency-Biased Attention and expert selection, which are applicable beyond the specific technology discussed.",
+      "url": "https://arxiv.org/abs/2611.41874v1",
+      "domain": "arxiv.org",
+      "discussion_url": null,
+      "source_type": "arxiv",
+      "source_label": "arXiv 论文",
+      "sub_source": "arXiv (cs.CL)",
+      "author": "Ben Krause",
+      "category": "前沿论文",
+      "published_at": "2026-11-30T18:49:24+00:00",
+      "time_display": "11月30日 18:49",
+      "tags": [
+        "language model",
+        "mobile computing",
+        "machine learning",
+        "attention mechanisms"
+      ],
+      "blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Millie 2 是一个能够在手机上运行的 1770 亿参数语言模型，支持百万令牌的上下文。然而，模型的压缩权重和注意力数据占用 69.5 GB 的内存，这对于只有 12 GB RAM 的手机来说是一个巨大的挑战。现有的技术在处理如此大规模的模型时，往往无法有效管理内存和计算效率。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "Millie 2 通过预测每层将使用哪些专家并优先选择已经在 RAM 中的专家来流式传输模型权重。为此，提出了居留偏向注意力（Residency-Biased Attention, RBA）机制，该机制利用早期层的状态对完整历史的紧凑索引进行评分，给予已经在 RAM 中的键和值的块额外加分。在计算注意力时，模型在早期层计算的同时获取缺失的块，从而提高了处理效率。此外，为了恢复模型质量，保持压缩权重不变，并在与手机上使用的专家选择约束下训练共享比例。最终，Millie 2 在推理、编码、指令跟随和代理基准测试中表现接近其父模型。该方法使得在手机上运行大规模语言模型成为可能，即使其压缩权重和注意力历史的总和远超手机的 RAM。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "Millie 2 的实现展示了在移动设备上高效运行大规模语言模型的可能性，尤其是在内存和计算资源有限的情况下。其创新的流式传输和注意力机制为未来的移动计算和机器学习应用提供了重要的技术参考。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Millie 2 是一个能够在手机上运行的 1770 亿参数语言模型，支持百万令牌的上下文。然而，模型的压缩权重和注意力数据占用 69.5 GB 的内存，这对于只有 12 GB RAM 的手机来说是一个巨大的挑战。现有的技术在处理如此大规模的模型时，往往无法有效管理内存和计算效率。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "Millie 2 通过预测每层将使用哪些专家并优先选择已经在 RAM 中的专家来流式传输模型权重。为此，提出了居留偏向注意力（Residency-Biased Attention, RBA）机制，该机制利用早期层的状态对完整历史的紧凑索引进行评分，给予已经在 RAM 中的键和值的块额外加分。在计算注意力时，模型在早期层计算的同时获取缺失的块，从而提高了处理效率。此外，为了恢复模型质量，保持压缩权重不变，并在与手机上使用的专家选择约束下训练共享比例。最终，Millie 2 在推理、编码、指令跟随和代理基准测试中表现接近其父模型。该方法使得在手机上运行大规模语言模型成为可能，即使其压缩权重和注意力历史的总和远超手机的 RAM。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "Millie 2 的实现展示了在移动设备上高效运行大规模语言模型的可能性，尤其是在内存和计算资源有限的情况下。其创新的流式传输和注意力机制为未来的移动计算和机器学习应用提供了重要的技术参考。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-15",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:09ddfcdf48cbd22b",
+      "rank": 15,
+      "group_index": 1,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "中国收紧对外投资监管",
+      "summary": "中国于 2026 年 12 月 1 日开始实施更严格的对外投资规则，要求企业在进行任何投资前提前 10 个工作日报告，取消了之前 300 百万美元的门槛。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses significant regulatory changes affecting outbound investment from China, which have broad implications for Chinese companies and the global economy, particularly in technology sectors. The enforcement of stricter rules reflects a material shift in policy that could impact investment flows and economic strategies.",
+      "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "科技市场",
+      "published_at": "2026-12-01T05:07:54+00:00",
+      "time_display": "12月1日 05:07",
+      "tags": [
+        "China",
+        "outbound investment",
+        "regulation",
+        "geopolitics",
+        "technology"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "中国于 2026 年 12 月 1 日开始实施更严格的对外投资规则，要求企业在进行任何投资前提前 10 个工作日报告，取消了之前 300 百万美元的门槛。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "这些新规由国家发展和改革委员会发布，旨在加强对资本、技术和人才流出的监管，以应对日益加剧的地缘政治紧张局势。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这些规则可能会使中国企业在海外投资的速度和复杂性增加，尤其是在技术和制造业领域，影响其国际扩张计划。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "这些新规由国家发展和改革委员会发布，旨在加强对资本、技术和人才流出的监管，以应对日益加剧的地缘政治紧张局势。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这些规则可能会使中国企业在海外投资的速度和复杂性增加，尤其是在技术和制造业领域，影响其国际扩张计划。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-16",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=10000664:7e851e7c4c556dd6",
+      "rank": 16,
+      "group_index": 2,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "中国限制人形机器人及相关技术出口",
+      "summary": "中国计划从 12 月 29 日起限制人形机器人及相关技术的出口，理由是国家安全考虑。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The announcement of China's export restrictions on humanoid robots and related technology is significant for the robotics industry and has implications for international trade and national security, affecting companies and markets broadly.",
+      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Finance",
+      "author": "CNBC Finance",
+      "category": "财经要闻",
+      "published_at": "2026-12-01T02:56:04+00:00",
+      "time_display": "12月1日 02:56",
+      "tags": [
+        "China",
+        "robotics",
+        "export controls",
+        "national security",
+        "technology"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "中国计划从 12 月 29 日起限制人形机器人及相关技术的出口，理由是国家安全考虑。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "此次出口限制涵盖重量至少为 80 公斤（约 177 磅）的人形机器人，或在特定环境下操作的机器人，涉及的技术包括数据采集和模型训练系统等。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "此次出口限制涵盖重量至少为 80 公斤（约 177 磅）的人形机器人，或在特定环境下操作的机器人，涉及的技术包括数据采集和模型训练系统等。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-17",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:3422826aee7255ef",
+      "rank": 17,
+      "group_index": 3,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "Nvidia 开发太空 GPU 系统，明年与 SpaceX 发射",
+      "summary": "Nvidia 宣布开发了一种用于太空的紧凑型人工智能系统 Kyber Galaxy，计划明年与 SpaceX 一起发射。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The announcement of Nvidia's Kyber Galaxy system for space represents significant technological advancement and a strategic partnership with SpaceX, which could have material implications for the AI and space industries. However, while it is important, it does not indicate a major policy shift or severe market disruption.",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "科技市场",
+      "published_at": "2026-12-01T10:00:01+00:00",
+      "time_display": "12月1日 10:00",
+      "tags": [
+        "Nvidia",
+        "SpaceX",
+        "AI technology",
+        "data centers",
+        "partnership"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "Nvidia 宣布开发了一种用于太空的紧凑型人工智能系统 Kyber Galaxy，计划明年与 SpaceX 一起发射。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Kyber Galaxy 包含 72 个 Rubin GPU 和 32 个 Vera CPU，经过重新设计，体积约为地球上同类设备的三分之一，旨在满足地球上对数据处理的需求。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Kyber Galaxy 包含 72 个 Rubin GPU 和 32 个 Vera CPU，经过重新设计，体积约为地球上同类设备的三分之一，旨在满足地球上对数据处理的需求。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-18",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:6193ad60ca030fc5",
+      "rank": 18,
+      "group_index": 4,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "英伟达推出 Nemotron 4，重申对开放模型的支持",
+      "summary": "英伟达于 2026 年 12 月 1 日宣布推出最新的开放权重人工智能模型 Nemotron 4，强调其对开放模型的长期承诺。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The announcement of Nvidia's Nemotron 4 and its commitment to open-weight AI models is significant for the tech industry, particularly in the context of AI development and regulatory discussions. It highlights Nvidia's strategic positioning and potential impacts on competition and innovation in AI, though it lacks immediate broad economic implications.",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "科技市场",
+      "published_at": "2026-12-01T10:00:01+00:00",
+      "time_display": "12月1日 10:00",
+      "tags": [
+        "Nvidia",
+        "AI Models",
+        "开源项目",
+        "Technology",
+        "Regulation"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "英伟达于 2026 年 12 月 1 日宣布推出最新的开放权重人工智能模型 Nemotron 4，强调其对开放模型的长期承诺。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "英伟达首席执行官黄仁勋在经历了一段时间的争议后重新担任 CEO，并在国会面临关于开放模型的监管问题的质询。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "英伟达首席执行官黄仁勋在经历了一段时间的争议后重新担任 CEO，并在国会面临关于开放模型的监管问题的质询。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-19",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:b2081b0e6d79c2b4",
+      "rank": 19,
+      "group_index": 5,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "小鹏汽车宣布所有车型均采用自家芯片，并计划向竞争对手销售",
+      "summary": "小鹏汽车宣布其所有销售的车辆均使用自家开发的图灵芯片，并计划向其他汽车和机器人制造商销售该技术。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses Xpeng's strategic shift to develop and utilize its own chips for electric vehicles, which has significant implications for the company's operations and potential revenue streams. The information is timely and relevant to the EV market, highlighting a competitive move that could affect industry dynamics.",
+      "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "科技市场",
+      "published_at": "2026-12-01T06:00:01+00:00",
+      "time_display": "12月1日 06:00",
+      "tags": [
+        "Xpeng",
+        "electric vehicles",
+        "半导体",
+        "autonomous driving",
+        "technology"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "小鹏汽车宣布其所有销售的车辆均使用自家开发的图灵芯片，并计划向其他汽车和机器人制造商销售该技术。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "小鹏自 2020 年开始开发自家芯片，以增强对技术的控制并与竞争对手区分开来。该公司希望通过图灵芯片实现更紧密的软件、人工智能模型和硬件的整合。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "小鹏的这一战略转变可能会影响电动车和机器人行业的竞争格局，尤其是在对高性能芯片需求日益增长的背景下。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "小鹏自 2020 年开始开发自家芯片，以增强对技术的控制并与竞争对手区分开来。该公司希望通过图灵芯片实现更紧密的软件、人工智能模型和硬件的整合。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "小鹏的这一战略转变可能会影响电动车和机器人行业的竞争格局，尤其是在对高性能芯片需求日益增长的背景下。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    }
+  ],
+  "editorial": {
+    "headline": "量子计算与安全漏洞的双重挑战",
+    "body": "在量子计算领域，新的准多项式量子算法引发了广泛讨论，显示出其在密码学中的潜在影响。然而，与此形成鲜明对比的是，Usb2shell揭示的Linux安全漏洞，暴露了现代系统在物理安全和系统完整性方面的脆弱性。这两则新闻揭示了一个深刻的矛盾：在追求技术进步的同时，我们是否忽视了基本的安全防护？量子计算的进步可能会为安全提供新的解决方案，但如果基础设施不安全，这些进步又有何意义？",
+    "story_ids": [
+      "story-1",
+      "story-2"
+    ]
+  }
+}

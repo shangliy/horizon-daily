@@ -1,0 +1,1734 @@
+{
+  "meta": {
+    "title": "Horizon Daily",
+    "overline": "AI-CURATED BROADSHEET EDITION",
+    "subtitle": "Just enjoy the news — Horizon gathers, ranks, deduplicates, and enriches your daily signal.",
+    "edition_label": "HORIZON · GLOBAL TECH & SIGNAL",
+    "date": "2026-12-01",
+    "date_display": "Tuesday, December 1, 2026",
+    "updated_at": "11:24 UTC",
+    "language": "en",
+    "lang_key": "en",
+    "total_fetched": 102,
+    "selected_count": 19,
+    "avg_score": 7.7,
+    "top_score": 8.0,
+    "drop_rate": 81,
+    "source_count": 3,
+    "profile_count": 3,
+    "wire_code": "A5",
+    "index_code": "A6"
+  },
+  "ticker": [
+    {
+      "kind": "tag",
+      "label": "#AI",
+      "tag": "AI",
+      "metric": "6 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Nvidia",
+      "tag": "Nvidia",
+      "metric": "6 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#machine learning",
+      "tag": "machine learning",
+      "metric": "4 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#quantum computing",
+      "tag": "quantum computing",
+      "metric": "3 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Machine Learning",
+      "tag": "Machine Learning",
+      "metric": "3 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Open Source",
+      "tag": "Open Source",
+      "metric": "3 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#technology",
+      "tag": "technology",
+      "metric": "3 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#lattice cryptography",
+      "tag": "lattice cryptography",
+      "metric": "2 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#security",
+      "tag": "security",
+      "metric": "2 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#hardware",
+      "tag": "hardware",
+      "metric": "2 items",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-1",
+      "label": "New Quasi-Polynomial Quantum Algorithms f…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-2",
+      "label": "Usb2shell: Serious Linux Security Exploit…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-3",
+      "label": "Nvdriver: Open-Source Rust Driver for Nvi…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-4",
+      "label": "Soket AI Launches Eka-1 Model and Secures…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-5",
+      "label": "Nvidia Launches Nemotron 4 and New Open-W…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-6",
+      "label": "Nvidia Launches Kyber Galaxy AI System fo…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    }
+  ],
+  "front_page": {
+    "lead_id": "story-1",
+    "left_ids": [
+      "story-2",
+      "story-3",
+      "story-4"
+    ],
+    "right_ids": [
+      "story-10",
+      "story-11"
+    ],
+    "spotlight_left_ids": [
+      "story-10",
+      "story-11",
+      "story-12",
+      "story-13"
+    ],
+    "spotlight_right_ids": [
+      "story-3",
+      "story-9",
+      "story-2",
+      "story-4"
+    ]
+  },
+  "sections": [
+    {
+      "code": "A2",
+      "dom_id": "sec-tech-news",
+      "profile_id": "tech-news",
+      "name": "Technology News",
+      "item_ids": [
+        "story-1",
+        "story-2",
+        "story-3",
+        "story-4",
+        "story-5",
+        "story-6",
+        "story-7",
+        "story-8",
+        "story-9"
+      ]
+    },
+    {
+      "code": "A3",
+      "dom_id": "sec-tech-blog",
+      "profile_id": "tech-blog",
+      "name": "Technology Blog",
+      "item_ids": [
+        "story-10",
+        "story-11",
+        "story-12",
+        "story-13",
+        "story-14"
+      ]
+    },
+    {
+      "code": "A4",
+      "dom_id": "sec-finance-news",
+      "profile_id": "finance-news",
+      "name": "Financial News",
+      "item_ids": [
+        "story-15",
+        "story-16",
+        "story-17",
+        "story-18",
+        "story-19"
+      ]
+    }
+  ],
+  "wire": [
+    {
+      "id": "wire-community",
+      "title": "COMMUNITY · HN & REDDIT",
+      "style": "numbered",
+      "item_ids": [
+        "story-1",
+        "story-2",
+        "story-3",
+        "story-9"
+      ]
+    },
+    {
+      "id": "wire-builders",
+      "title": "OPEN SOURCE, BLUESKY & X",
+      "style": "badged",
+      "item_ids": []
+    },
+    {
+      "id": "wire-editorial",
+      "title": "PAPERS, MEDIA & POLYMARKET",
+      "style": "kicker",
+      "item_ids": [
+        "story-4",
+        "story-5",
+        "story-6",
+        "story-7",
+        "story-8",
+        "story-10",
+        "story-11",
+        "story-12"
+      ]
+    }
+  ],
+  "source_breakdown": [
+    {
+      "source_type": "rss",
+      "label": "RSS Feed",
+      "count": 10,
+      "pct": 53
+    },
+    {
+      "source_type": "arxiv",
+      "label": "arXiv",
+      "count": 5,
+      "pct": 26
+    },
+    {
+      "source_type": "hackernews",
+      "label": "Hacker News",
+      "count": 4,
+      "pct": 21
+    }
+  ],
+  "top_tags": [
+    {
+      "tag": "AI",
+      "count": 6
+    },
+    {
+      "tag": "Nvidia",
+      "count": 6
+    },
+    {
+      "tag": "machine learning",
+      "count": 4
+    },
+    {
+      "tag": "quantum computing",
+      "count": 3
+    },
+    {
+      "tag": "Machine Learning",
+      "count": 3
+    },
+    {
+      "tag": "Open Source",
+      "count": 3
+    },
+    {
+      "tag": "technology",
+      "count": 3
+    },
+    {
+      "tag": "lattice cryptography",
+      "count": 2
+    },
+    {
+      "tag": "security",
+      "count": 2
+    },
+    {
+      "tag": "hardware",
+      "count": 2
+    },
+    {
+      "tag": "space technology",
+      "count": 2
+    },
+    {
+      "tag": "SpaceX",
+      "count": 2
+    },
+    {
+      "tag": "Semiconductors",
+      "count": 2
+    },
+    {
+      "tag": "China",
+      "count": 2
+    },
+    {
+      "tag": "algorithms",
+      "count": 1
+    },
+    {
+      "tag": "research",
+      "count": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "story-1",
+      "item_id": "hackernews:story:50707904",
+      "rank": 1,
+      "group_index": 1,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "New Quasi-Polynomial Quantum Algorithms for Lattice Structures",
+      "summary": "A new paper presents quasi-polynomial quantum algorithms specifically designed for integral and module lattices, marking a notable advancement in quantum computing and cryptography. This development has generated significant interest and discussion within the community, highlighting its potential implications for the field.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The paper presents quasi-polynomial quantum algorithms for integral and module lattices, which is a significant development in quantum computing and cryptography. The community discussion reflects a high level of interest and engagement, indicating the paper's relevance and potential impact in the field.",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "domain": "github.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50707904",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "Skrillor",
+      "author": "Skrillor",
+      "category": "AI News",
+      "published_at": "2026-11-30T23:00:42+00:00",
+      "time_display": "Nov 30 · 23:00",
+      "tags": [
+        "quantum computing",
+        "lattice cryptography",
+        "algorithms",
+        "AI",
+        "research"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary of New Algorithms",
+          "content": "A new paper presents quasi-polynomial quantum algorithms specifically designed for integral and module lattices, marking a notable advancement in quantum computing and cryptography. This development has generated significant interest and discussion within the community, highlighting its potential implications for the field.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on Quantum Algorithms and Lattices",
+          "content": "The newly introduced quasi-polynomial quantum algorithms for integral and module lattices represent a significant advancement in quantum computing, particularly in the context of lattice-based cryptography. This development builds on previous research in quantum algorithms and their applications to cryptographic structures, highlighting the ongoing evolution of techniques in this field.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact on Quantum Computing and Cryptography",
+          "content": "The introduction of these algorithms may influence future research and applications in lattice-based cryptography, although their practical implementation remains uncertain due to the asymptotic nature of their running times.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Reactions",
+          "content": "Community members expressed a mix of excitement about the paper's findings and a desire for more technical contributions from Anthropic in the AI field, reflecting a broader interest in the implications of these quantum algorithms.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on Quantum Algorithms and Lattices",
+          "content": "The newly introduced quasi-polynomial quantum algorithms for integral and module lattices represent a significant advancement in quantum computing, particularly in the context of lattice-based cryptography. This development builds on previous research in quantum algorithms and their applications to cryptographic structures, highlighting the ongoing evolution of techniques in this field.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact on Quantum Computing and Cryptography",
+          "content": "The introduction of these algorithms may influence future research and applications in lattice-based cryptography, although their practical implementation remains uncertain due to the asymptotic nature of their running times.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Reactions",
+          "content": "Community members expressed a mix of excitement about the paper's findings and a desire for more technical contributions from Anthropic in the AI field, reflecting a broader interest in the implications of these quantum algorithms.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-2",
+          "title": "Anthropic Publishes AI-Discovered Quasi-Polynomial Quantum ...",
+          "url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/",
+          "domain": "quantumcomputingreport.com"
+        }
+      ],
+      "engagement": [
+        "272 pts",
+        "135 comments"
+      ],
+      "engagement_weight": 592,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-2",
+      "item_id": "hackernews:story:50706614",
+      "rank": 2,
+      "group_index": 2,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Usb2shell: Serious Linux Security Exploit via USB Devices",
+      "summary": "Usb2shell has uncovered a critical security vulnerability in Linux systems that allows attackers to gain root access through a USB device. This exploit can be executed quickly and undetected, even when the system is locked or not logged in. The community is actively discussing the implications and potential mitigations for this vulnerability.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The content discusses a significant security vulnerability that allows for root access on Linux systems via a USB device, which is a noteworthy exploit that raises concerns about physical security and system integrity. The community discussion highlights technical depth and varying perspectives on the implications of the exploit, indicating its relevance and importance.",
+      "url": "https://usb2shell.com/",
+      "domain": "usb2shell.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50706614",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "matanyall",
+      "author": "matanyall",
+      "category": "AI News",
+      "published_at": "2026-11-30T21:26:04+00:00",
+      "time_display": "Nov 30 · 21:26",
+      "tags": [
+        "security",
+        "Linux",
+        "exploit",
+        "USB",
+        "vulnerability"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary of the Usb2shell Exploit",
+          "content": "Usb2shell has uncovered a critical security vulnerability in Linux systems that allows attackers to gain root access through a USB device. This exploit can be executed quickly and undetected, even when the system is locked or not logged in. The community is actively discussing the implications and potential mitigations for this vulnerability.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on USB2Shell Vulnerability",
+          "content": "The USB2Shell vulnerability, tracked as CVE-2026-98232, is a stack out-of-bounds bug in the Linux SCSI core that affects Linux kernel versions 6.5 and later. This flaw allows a malicious USB device to execute commands with root privileges on unpatched systems as soon as the device is connected, without requiring user interaction. The issue has been addressed in kernel versions 6.6.158, 6.12.112, 6.18.54, 7.2.8, and 7.3.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact on Linux Users",
+          "content": "Users of Linux systems need to be aware of this exploit, as it poses a significant risk if an attacker has physical access to the device. Regular updates to the system are crucial, as patches have been released to address this vulnerability in recent versions.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Perspectives",
+          "content": "Community members have expressed varying opinions on the exploit's severity, with some highlighting its novelty and potential for misuse, while others emphasize the importance of maintaining updated systems to mitigate risks. Discussions also point to alternative security models, such as QubesOS, which may limit the impact of such vulnerabilities.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on USB2Shell Vulnerability",
+          "content": "The USB2Shell vulnerability, tracked as CVE-2026-98232, is a stack out-of-bounds bug in the Linux SCSI core that affects Linux kernel versions 6.5 and later. This flaw allows a malicious USB device to execute commands with root privileges on unpatched systems as soon as the device is connected, without requiring user interaction. The issue has been addressed in kernel versions 6.6.158, 6.12.112, 6.18.54, 7.2.8, and 7.3.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact on Linux Users",
+          "content": "Users of Linux systems need to be aware of this exploit, as it poses a significant risk if an attacker has physical access to the device. Regular updates to the system are crucial, as patches have been released to address this vulnerability in recent versions.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Perspectives",
+          "content": "Community members have expressed varying opinions on the exploit's severity, with some highlighting its novelty and potential for misuse, while others emphasize the importance of maintaining updated systems to mitigate risks. Discussions also point to alternative security models, such as QubesOS, which may limit the impact of such vulnerabilities.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-2",
+          "title": "usb2shell: Root on Linux from a USB Plug-In (CVE-2026-98232)",
+          "url": "https://usb2shell.com/",
+          "domain": "usb2shell.com"
+        }
+      ],
+      "engagement": [
+        "280 pts",
+        "125 comments"
+      ],
+      "engagement_weight": 580,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-3",
+      "item_id": "hackernews:story:50698903",
+      "rank": 3,
+      "group_index": 3,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Nvdriver: Open-Source Rust Driver for Nvidia GPUs",
+      "summary": "Nvdriver is a newly introduced open-source Rust Linux kernel driver specifically designed for Nvidia GPUs. This clean-room project has generated considerable community interest and discussion regarding its technical challenges and legal implications, particularly in the context of GPU driver development.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The introduction of an open-source Rust driver for Nvidia GPUs represents a significant development in the field of GPU drivers, particularly in the context of clean-room design, which raises important legal and technical discussions. The community engagement indicates a strong interest and debate around the implications of this project.",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "domain": "github.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50698903",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "rreyes1979",
+      "author": "rreyes1979",
+      "category": "AI News",
+      "published_at": "2026-11-30T12:24:47+00:00",
+      "time_display": "Nov 30 · 12:24",
+      "tags": [
+        "open source",
+        "GPU drivers",
+        "Rust",
+        "Linux kernel",
+        "Nvidia"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Nvdriver is a newly introduced open-source Rust Linux kernel driver specifically designed for Nvidia GPUs. This clean-room project has generated considerable community interest and discussion regarding its technical challenges and legal implications, particularly in the context of GPU driver development.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Overview of Nvdriver",
+          "content": "Nvdriver is an open-source Rust Linux kernel driver designed for Nvidia GPUs, created as a clean-room project to provide a drop-in replacement for Nvidia's proprietary driver. This initiative aims to enhance user control over their hardware while addressing legal and technical challenges associated with GPU driver development.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The introduction of the Nvdriver project may lead to improved accessibility and customization options for users and developers working with Nvidia GPUs, potentially reducing reliance on proprietary drivers.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Discussion",
+          "content": "Community members have expressed curiosity about the technical feasibility of creating a clean-room driver, with some highlighting the complexities involved in GPU driver development. Others have debated the legal aspects of clean-room design, reflecting a range of opinions on intellectual property.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Overview of Nvdriver",
+          "content": "Nvdriver is an open-source Rust Linux kernel driver designed for Nvidia GPUs, created as a clean-room project to provide a drop-in replacement for Nvidia's proprietary driver. This initiative aims to enhance user control over their hardware while addressing legal and technical challenges associated with GPU driver development.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The introduction of the Nvdriver project may lead to improved accessibility and customization options for users and developers working with Nvidia GPUs, potentially reducing reliance on proprietary drivers.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Discussion",
+          "content": "Community members have expressed curiosity about the technical feasibility of creating a clean-room driver, with some highlighting the complexities involved in GPU driver development. Others have debated the legal aspects of clean-room design, reflecting a range of opinions on intellectual property.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "GitHub - QuixiAI/ nvdriver · GitHub",
+          "url": "https://github.com/QuixiAI/nvdriver",
+          "domain": "github.com"
+        }
+      ],
+      "engagement": [
+        "893 pts",
+        "441 comments"
+      ],
+      "engagement_weight": 1825,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-4",
+      "item_id": "rss:www.techmeme.com_feed.xml:6b4e4c5f0e51cfe1",
+      "rank": 4,
+      "group_index": 4,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Soket AI Launches Eka-1 Model and Secures $27M Seed Funding",
+      "summary": "Soket AI has launched Eka-1, a 26.3 billion parameter open AI model optimized for 22 Indian languages. The company raised $27 million in seed funding, primarily led by the Indian government, highlighting a significant investment in local AI development.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The release of a 26.3B-parameter open AI model optimized for 22 Indian languages represents a significant development in the AI field, particularly in the context of increasing efforts by countries to develop their own technologies. The substantial seed funding led by the Indian government further underscores its importance.",
+      "url": "https://www.techmeme.com/261201/p15#a261201p15",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI News",
+      "published_at": "2026-12-01T11:05:43+00:00",
+      "time_display": "Dec 1 · 11:05",
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "Open Source",
+        "Funding",
+        "Indian Technology"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Funding and Model Release",
+          "content": "Soket AI has launched Eka-1, a 26.3 billion parameter open AI model optimized for 22 Indian languages. The company raised $27 million in seed funding, primarily led by the Indian government, highlighting a significant investment in local AI development.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on Soket AI's Model Release",
+          "content": "Soket AI recently launched Eka-1, a 26.3 billion parameter AI model optimized for 22 Indian languages, which was trained on approximately 7.5 trillion tokens. This model aims to address the linguistic diversity of India and is part of a broader initiative to develop sovereign AI technologies within the country. The Indian government has significantly supported this effort, leading to a $27 million seed funding round for Soket AI.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on Soket AI's Model Release",
+          "content": "Soket AI recently launched Eka-1, a 26.3 billion parameter AI model optimized for 22 Indian languages, which was trained on approximately 7.5 trillion tokens. This model aims to address the linguistic diversity of India and is part of a broader initiative to develop sovereign AI technologies within the country. The Indian government has significantly supported this effort, leading to a $27 million seed funding round for Soket AI.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Soket Labs and ZenteiQ release Indian AI models that run offline",
+          "url": "https://unicornapi.net/blog/soket-labs-zenteiq-release-indian-ai-models-run-offline",
+          "domain": "unicornapi.net"
+        },
+        {
+          "id": "tool-1-2",
+          "title": "India leads Soket 's $27M round after VCs balked at its AI model ...",
+          "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+          "domain": "techcrunch.com"
+        }
+      ],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-5",
+      "item_id": "rss:www.techmeme.com_feed.xml:2d8166faf75e0adb",
+      "rank": 5,
+      "group_index": 5,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Nvidia Launches Nemotron 4 and New Open-Weight AI Models",
+      "summary": "Nvidia has unveiled the Nemotron 4, a new frontier AI model, along with its upcoming variants: Super, Ultra, and Lightning. The Nemotron 4 Super is set to launch in early 2027, marking a significant advancement in open-weight AI technology aimed at coding and decision-making applications.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The announcement of Nvidia's Nemotron 4 and its new open-weight models represents a significant development in AI technology, particularly in coding and decision-making applications, warranting prompt attention from the software engineering and AI community.",
+      "url": "https://www.techmeme.com/261201/p14#a261201p14",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI News",
+      "published_at": "2026-12-01T11:01:20+00:00",
+      "time_display": "Dec 1 · 11:01",
+      "tags": [
+        "Nvidia",
+        "AI",
+        "Machine Learning",
+        "Software Engineering",
+        "Open Source"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary of Nvidia's Announcement",
+          "content": "Nvidia has unveiled the Nemotron 4, a new frontier AI model, along with its upcoming variants: Super, Ultra, and Lightning. The Nemotron 4 Super is set to launch in early 2027, marking a significant advancement in open-weight AI technology aimed at coding and decision-making applications.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on Nemotron Models",
+          "content": "The Nemotron 4 is part of Nvidia's ongoing development of open-weight AI models, which began with earlier versions like Nemotron 3.5. These models are designed for various applications, including coding and decision-making, and aim to provide significant advancements in AI capabilities, particularly in open-source environments.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on Nemotron Models",
+          "content": "The Nemotron 4 is part of Nvidia's ongoing development of open-weight AI models, which began with earlier versions like Nemotron 3.5. These models are designed for various applications, including coding and decision-making, and aim to provide significant advancements in AI capabilities, particularly in open-source environments.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Nemotron 4 340B - a nvidia Collection",
+          "url": "https://huggingface.co/collections/nvidia/nemotron-4-340b",
+          "domain": "huggingface.co"
+        },
+        {
+          "id": "tool-1-2",
+          "title": "Nemotron 4 leak: NVIDIA 's 1T-parameter open model , unpacked",
+          "url": "https://www.orcarouter.ai/blog/nemotron-4-leak",
+          "domain": "orcarouter.ai"
+        }
+      ],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-6",
+      "item_id": "rss:www.techmeme.com_feed.xml:b7074aa467ace602",
+      "rank": 6,
+      "group_index": 6,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Nvidia Launches Kyber Galaxy AI System for Space with 72 GPUs",
+      "summary": "Nvidia has unveiled the Kyber Galaxy, an AI system specifically designed for space applications, which incorporates 72 Rubin GPUs and 36 Vera CPUs in a compact form factor. This system is scheduled to launch via SpaceX in 2027.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The announcement of Nvidia's Kyber Galaxy, an AI system specifically designed for space with advanced hardware specifications, represents a significant development in both AI and aerospace technology, warranting prompt attention from the tech community.",
+      "url": "https://www.techmeme.com/261201/p10#a261201p10",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI News",
+      "published_at": "2026-12-01T10:15:02+00:00",
+      "time_display": "Dec 1 · 10:15",
+      "tags": [
+        "AI",
+        "hardware",
+        "space technology",
+        "Nvidia",
+        "SpaceX"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Nvidia has unveiled the Kyber Galaxy, an AI system specifically designed for space applications, which incorporates 72 Rubin GPUs and 36 Vera CPUs in a compact form factor. This system is scheduled to launch via SpaceX in 2027.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The Kyber Galaxy represents Nvidia's latest advancement in AI technology, tailored for the unique challenges of space environments. This follows a trend of increasing collaboration between AI and aerospace sectors to enhance capabilities in space exploration.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The Kyber Galaxy represents Nvidia's latest advancement in AI technology, tailored for the unique challenges of space environments. This follows a trend of increasing collaboration between AI and aerospace sectors to enhance capabilities in space exploration.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-7",
+      "item_id": "rss:www.techmeme.com_feed.xml:99a0e7027cf63cd5",
+      "rank": 7,
+      "group_index": 7,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Nvidia Unveils AI Servers for Space and Foxconn Partnership at GTC",
+      "summary": "At the GTC event in Washington, DC, Nvidia announced new AI servers specifically designed for space applications and revealed a partnership with Foxconn to manufacture some of these systems in Houston. This initiative aims to enhance AI hardware capabilities for space exploration and bolster domestic production.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The announcement of Nvidia's new AI servers designed for space and the collaboration with Foxconn for US production represents significant developments in AI hardware and manufacturing, which are relevant to the technology industry.",
+      "url": "https://www.techmeme.com/261201/p9#a261201p9",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI News",
+      "published_at": "2026-12-01T10:10:02+00:00",
+      "time_display": "Dec 1 · 10:10",
+      "tags": [
+        "AI",
+        "hardware",
+        "Nvidia",
+        "space technology",
+        "manufacturing"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "At the GTC event in Washington, DC, Nvidia announced new AI servers specifically designed for space applications and revealed a partnership with Foxconn to manufacture some of these systems in Houston. This initiative aims to enhance AI hardware capabilities for space exploration and bolster domestic production.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Nvidia's AI Hardware Developments",
+          "content": "Nvidia's announcement follows its ongoing efforts to enhance AI infrastructure, particularly in specialized environments like space. The collaboration with Foxconn aims to bolster US manufacturing capabilities for AI servers, aligning with broader trends in domestic production and technological advancement.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Nvidia's AI Hardware Developments",
+          "content": "Nvidia's announcement follows its ongoing efforts to enhance AI infrastructure, particularly in specialized environments like space. The collaboration with Foxconn aims to bolster US manufacturing capabilities for AI servers, aligning with broader trends in domestic production and technological advancement.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-8",
+      "item_id": "rss:www.techmeme.com_feed.xml:a2d42939231c84d7",
+      "rank": 8,
+      "group_index": 8,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Quandela Raises €130M to Expand Quantum Chip Production",
+      "summary": "France-based Quandela has raised €130 million (approximately $143 million) to enhance its production of quantum chips. The funding round was led by ALC Capital, Firgun, and Equans, marking a significant advancement in the quantum computing sector.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The funding raised by Quandela for expanding quantum chip production represents a significant development in the quantum computing sector, which is of high relevance to software engineering and AI systems.",
+      "url": "https://www.techmeme.com/261201/p7#a261201p7",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI News",
+      "published_at": "2026-12-01T09:01:39+00:00",
+      "time_display": "Dec 1 · 09:01",
+      "tags": [
+        "quantum computing",
+        "funding",
+        "technology industry",
+        "Semiconductors",
+        "AI"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Funding Announcement",
+          "content": "France-based Quandela has raised €130 million (approximately $143 million) to enhance its production of quantum chips. The funding round was led by ALC Capital, Firgun, and Equans, marking a significant advancement in the quantum computing sector.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Quantum Computing Context",
+          "content": "Quandela specializes in building quantum computers that utilize particles of light to encode information. This funding aims to bolster their semiconductor component production, which is crucial for advancing quantum technology.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Quantum Computing Context",
+          "content": "Quandela specializes in building quantum computers that utilize particles of light to encode information. This funding aims to bolster their semiconductor component production, which is crucial for advancing quantum technology.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-9",
+      "item_id": "hackernews:story:50707834",
+      "rank": 9,
+      "group_index": 9,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Anthropic's Findings on Lattice Cryptography and Quantum Resilience",
+      "summary": "Anthropic's recent assessment of lattice cryptography reveals that certain systems demonstrate resilience against quantum attacks, which is crucial for the future of post-quantum cryptography. The findings indicate no improvements in classical attacks on mainstream lattice cryptosystems and reinforce the security of unstructured lattice systems against quantum threats. This analysis has generated significant discussion within the cryptography community.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The findings from Anthropic regarding lattice cryptography present important insights into the security landscape of post-quantum cryptography, particularly in relation to quantum attacks. The community discussion indicates a significant level of engagement and analysis, suggesting that the topic is of high relevance and interest to those in the field.",
+      "url": "https://cirg.org/statements/1/",
+      "domain": "cirg.org",
+      "discussion_url": "https://news.ycombinator.com/item?id=50707834",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "nwcs",
+      "author": "nwcs",
+      "category": "AI News",
+      "published_at": "2026-11-30T22:55:32+00:00",
+      "time_display": "Nov 30 · 22:55",
+      "tags": [
+        "lattice cryptography",
+        "quantum computing",
+        "post-quantum cryptography",
+        "security analysis"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary of Findings",
+          "content": "Anthropic's recent assessment of lattice cryptography reveals that certain systems demonstrate resilience against quantum attacks, which is crucial for the future of post-quantum cryptography. The findings indicate no improvements in classical attacks on mainstream lattice cryptosystems and reinforce the security of unstructured lattice systems against quantum threats. This analysis has generated significant discussion within the cryptography community.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Context on Lattice Cryptography and Quantum Security",
+          "content": "Lattice cryptography is a mathematical framework that underpins encryption standards designed to be secure against quantum computing threats. Recent developments in this field, particularly from Anthropic, have focused on assessing the resilience of lattice-based systems against potential quantum attacks, which is crucial as quantum computing technology evolves.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact on Cryptography Community",
+          "content": "The findings suggest that while some theoretical vulnerabilities exist, mainstream lattice cryptosystems remain secure against current quantum attack models, allowing developers to continue using these systems without immediate concern for quantum threats.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Reactions",
+          "content": "Community members expressed relief that the findings were not as alarming as initially feared, with some noting that no NIST security targets were broken and that alternative post-quantum algorithms remain viable. Discussions highlighted the importance of understanding the implications of these findings for future cryptographic practices.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Context on Lattice Cryptography and Quantum Security",
+          "content": "Lattice cryptography is a mathematical framework that underpins encryption standards designed to be secure against quantum computing threats. Recent developments in this field, particularly from Anthropic, have focused on assessing the resilience of lattice-based systems against potential quantum attacks, which is crucial as quantum computing technology evolves.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact on Cryptography Community",
+          "content": "The findings suggest that while some theoretical vulnerabilities exist, mainstream lattice cryptosystems remain secure against current quantum attack models, allowing developers to continue using these systems without immediate concern for quantum threats.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Reactions",
+          "content": "Community members expressed relief that the findings were not as alarming as initially feared, with some noting that no NIST security targets were broken and that alternative post-quantum algorithms remain viable. Discussions highlighted the importance of understanding the implications of these findings for future cryptographic practices.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Anthropic releases lattice cryptography papers, says quantum ...",
+          "url": "https://cryptobriefing.com/anthropic-lattice-cryptography-quantum/",
+          "domain": "cryptobriefing.com"
+        },
+        {
+          "id": "tool-1-2",
+          "title": "Anthropic's lattice findings: What they mean for your online ...",
+          "url": "https://www.notebookcheck.net/Anthropic-s-lattice-findings-What-they-mean-for-your-online-banking.1464208.0.html",
+          "domain": "notebookcheck.net"
+        },
+        {
+          "id": "tool-1-3",
+          "title": "Anthropic says its AI models found a way to crack encryption ...",
+          "url": "https://apnews.com/article/anthropic-encryption-cryptography-lattice-88c9148acb39fb23fc344f0f53cd1596",
+          "domain": "apnews.com"
+        }
+      ],
+      "engagement": [
+        "681 pts",
+        "339 comments"
+      ],
+      "engagement_weight": 1409,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-10",
+      "item_id": "arxiv:paper:2611.41910v1",
+      "rank": 10,
+      "group_index": 1,
+      "profile_id": "tech-blog",
+      "profile_name": "Technology Blog",
+      "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+      "summary": "The paper presents SelfGuard, a self-supervised framework for detecting multi-modal jailbreak attacks by modeling benign data deviations.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article provides substantial technical depth in addressing the challenge of multi-modal jailbreak detection through a novel self-supervised framework. It offers concrete implementation details and insights into the methodology, making it valuable for practitioners in the field.",
+      "url": "https://arxiv.org/abs/2611.41910v1",
+      "domain": "arxiv.org",
+      "discussion_url": null,
+      "source_type": "arxiv",
+      "source_label": "arXiv",
+      "sub_source": "arXiv (cs.AI)",
+      "author": "Chenchen Jing, Hongli Guo, Huarong Jia et al.",
+      "category": "AI Research",
+      "published_at": "2026-11-30T18:59:51+00:00",
+      "time_display": "Nov 30 · 18:59",
+      "tags": [
+        "multi-modal",
+        "self-supervised learning",
+        "jailbreak detection",
+        "machine learning",
+        "security"
+      ],
+      "blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Multi-modal large language models (MLLMs) are increasingly used for vision-language tasks but are susceptible to jailbreak attacks that exploit subtle cues across different modalities. The challenge in detecting these attacks lies in the scarcity and rapid evolution of harmful data, which makes traditional detection methods, reliant on known patterns, ineffective.",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "Solution",
+          "content": "The authors introduce SelfGuard, a self-supervised framework designed to detect multi-modal jailbreak attacks by modeling deviations from benign data. SelfGuard synthesizes pseudo-harmful samples through controlled transformations that focus on three key cues: cross-modal semantic inconsistency, format manipulation, and semantic toxicity. It employs multi-task self-supervised learning to derive complementary deviation statistics, including misalignment discrimination, reconstruction-based toxicity modeling, and contrastive format modeling. During inference, SelfGuard aggregates task-specific deviation scores to estimate deviations from established benign multi-modal regularities. Extensive experiments demonstrate the framework's effectiveness across various benchmarks, and the implementation code is publicly available.",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "Takeaway",
+          "content": "SelfGuard represents a significant advancement in the detection of multi-modal jailbreak attacks by leveraging self-supervised learning to model benign data deviations, thus enhancing the robustness of MLLMs against evolving threats. This approach highlights the potential of self-supervised frameworks in security applications.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Multi-modal large language models (MLLMs) are increasingly used for vision-language tasks but are susceptible to jailbreak attacks that exploit subtle cues across different modalities. The challenge in detecting these attacks lies in the scarcity and rapid evolution of harmful data, which makes traditional detection methods, reliant on known patterns, ineffective.",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "Solution",
+          "content": "The authors introduce SelfGuard, a self-supervised framework designed to detect multi-modal jailbreak attacks by modeling deviations from benign data. SelfGuard synthesizes pseudo-harmful samples through controlled transformations that focus on three key cues: cross-modal semantic inconsistency, format manipulation, and semantic toxicity. It employs multi-task self-supervised learning to derive complementary deviation statistics, including misalignment discrimination, reconstruction-based toxicity modeling, and contrastive format modeling. During inference, SelfGuard aggregates task-specific deviation scores to estimate deviations from established benign multi-modal regularities. Extensive experiments demonstrate the framework's effectiveness across various benchmarks, and the implementation code is publicly available.",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "Takeaway",
+          "content": "SelfGuard represents a significant advancement in the detection of multi-modal jailbreak attacks by leveraging self-supervised learning to model benign data deviations, thus enhancing the robustness of MLLMs against evolving threats. This approach highlights the potential of self-supervised frameworks in security applications.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-11",
+      "item_id": "arxiv:paper:2611.41901v1",
+      "rank": 11,
+      "group_index": 2,
+      "profile_id": "tech-blog",
+      "profile_name": "Technology Blog",
+      "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+      "summary": "The article introduces a framework for closed-loop environment optimization in agent training, addressing challenges in data-centric recursive self-improvement with substantial experimental support.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article presents a substantial technical framework for improving agent training through closed-loop environment optimization, supported by extensive experiments. It offers insights that can be applied beyond the specific implementation, although some aspects may be complex for less experienced readers.",
+      "url": "https://arxiv.org/abs/2611.41901v1",
+      "domain": "arxiv.org",
+      "discussion_url": null,
+      "source_type": "arxiv",
+      "source_label": "arXiv",
+      "sub_source": "arXiv (cs.AI)",
+      "author": "Zisu Huang, Zicong Zhang, Jingwen Xu et al.",
+      "category": "AI Research",
+      "published_at": "2026-11-30T18:59:23+00:00",
+      "time_display": "Nov 30 · 18:59",
+      "tags": [
+        "machine learning",
+        "agent training",
+        "environment optimization",
+        "data-centric AI"
+      ],
+      "blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Data-centric recursive self-improvement (RSI) aims to enhance model performance by generating new training data from the model's evolving behavior. However, for tool-using agents, maintaining a coherent link between observed behavior and training intent is challenging, as the environments must be executable. This often leads to issues such as incomplete understanding of model behavior and ineffective feedback utilization across iterations.",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "Solution",
+          "content": "To tackle these challenges, the authors propose a framework called EnvOpt, which organizes environment evolution around traceable training targets. This framework integrates a traceable behavioral map to identify recurring patterns, iterative environment construction to ensure that training targets are accurately represented as executable environments, and target-conditioned context refinement to enhance the use of accumulated feedback. By transforming environment generation into a closed-loop data improvement process, EnvOpt adapts dynamically as the target model evolves. Experimental results on benchmarks like τ²-Bench, BFCL-v4, and AppWorld demonstrate that EnvOpt significantly enhances the performance of the target model, while a baseline agent shows no consistent improvement.",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "Takeaway",
+          "content": "The EnvOpt framework represents a significant advancement in closed-loop environment optimization for agent training, enabling more effective data-centric recursive self-improvement. Its ability to adapt environments based on evolving model behavior highlights its potential for broader applications in machine learning.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Data-centric recursive self-improvement (RSI) aims to enhance model performance by generating new training data from the model's evolving behavior. However, for tool-using agents, maintaining a coherent link between observed behavior and training intent is challenging, as the environments must be executable. This often leads to issues such as incomplete understanding of model behavior and ineffective feedback utilization across iterations.",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "Solution",
+          "content": "To tackle these challenges, the authors propose a framework called EnvOpt, which organizes environment evolution around traceable training targets. This framework integrates a traceable behavioral map to identify recurring patterns, iterative environment construction to ensure that training targets are accurately represented as executable environments, and target-conditioned context refinement to enhance the use of accumulated feedback. By transforming environment generation into a closed-loop data improvement process, EnvOpt adapts dynamically as the target model evolves. Experimental results on benchmarks like τ²-Bench, BFCL-v4, and AppWorld demonstrate that EnvOpt significantly enhances the performance of the target model, while a baseline agent shows no consistent improvement.",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "Takeaway",
+          "content": "The EnvOpt framework represents a significant advancement in closed-loop environment optimization for agent training, enabling more effective data-centric recursive self-improvement. Its ability to adapt environments based on evolving model behavior highlights its potential for broader applications in machine learning.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-12",
+      "item_id": "arxiv:paper:2611.41893v1",
+      "rank": 12,
+      "group_index": 3,
+      "profile_id": "tech-blog",
+      "profile_name": "Technology Blog",
+      "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
+      "summary": "The article presents FlowSplat, a novel model for 3D scene reconstruction that improves primitive allocation using normalizing flows, achieving high-quality results with fewer primitives.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article provides substantial technical depth on the FlowSplat model, detailing its innovative approach to global Gaussian allocation for sparse-view reconstruction and its advantages over previous methods. It explains the use of normalizing flows and the implications of decoupling primitive count from model architecture, offering insights that can be applied to similar problems in 3D scene representation.",
+      "url": "https://arxiv.org/abs/2611.41893v1",
+      "domain": "arxiv.org",
+      "discussion_url": null,
+      "source_type": "arxiv",
+      "source_label": "arXiv",
+      "sub_source": "arXiv (cs.CV)",
+      "author": "Guy Levy, Dana Cohen-Bar, Dor Verbin et al.",
+      "category": "AI Research",
+      "published_at": "2026-11-30T18:55:21+00:00",
+      "time_display": "Nov 30 · 18:55",
+      "tags": [
+        "3D Reconstruction",
+        "Normalizing Flows",
+        "Computer Vision",
+        "Machine Learning"
+      ],
+      "blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Gaussian Splatting has emerged as a popular method for 3D scene representation, balancing high visual quality with efficient rendering. However, the challenge lies in the global optimization of allocating a limited number of primitives across an entire scene, as traditional per-scene optimization techniques often rely on heuristics that are not effective in feed-forward reconstruction scenarios.",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "Solution",
+          "content": "The authors introduce FlowSplat, a novel model that utilizes normalizing flows to predict a global primitive allocation for 3D scene reconstruction. By modeling a scene-conditioned continuous distribution over 3D space, FlowSplat allows for the sampling of primitive positions without the constraints of fixed budgets typically seen in pixel-aligned predictions. This decoupling of primitive count from the model architecture enables FlowSplat to adapt to various inference-time sampling budgets while maintaining high reconstruction quality. The model is trained end-to-end using rendering losses, achieving state-of-the-art results with fewer primitives compared to previous methods. Additionally, it demonstrates improved performance with larger primitive counts during inference without requiring further training.",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "Takeaway",
+          "content": "FlowSplat represents a significant advancement in 3D scene reconstruction by leveraging normalizing flows for global primitive allocation, achieving superior results with fewer resources. This approach not only enhances reconstruction quality but also offers flexibility in model application across different sampling budgets.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Gaussian Splatting has emerged as a popular method for 3D scene representation, balancing high visual quality with efficient rendering. However, the challenge lies in the global optimization of allocating a limited number of primitives across an entire scene, as traditional per-scene optimization techniques often rely on heuristics that are not effective in feed-forward reconstruction scenarios.",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "Solution",
+          "content": "The authors introduce FlowSplat, a novel model that utilizes normalizing flows to predict a global primitive allocation for 3D scene reconstruction. By modeling a scene-conditioned continuous distribution over 3D space, FlowSplat allows for the sampling of primitive positions without the constraints of fixed budgets typically seen in pixel-aligned predictions. This decoupling of primitive count from the model architecture enables FlowSplat to adapt to various inference-time sampling budgets while maintaining high reconstruction quality. The model is trained end-to-end using rendering losses, achieving state-of-the-art results with fewer primitives compared to previous methods. Additionally, it demonstrates improved performance with larger primitive counts during inference without requiring further training.",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "Takeaway",
+          "content": "FlowSplat represents a significant advancement in 3D scene reconstruction by leveraging normalizing flows for global primitive allocation, achieving superior results with fewer resources. This approach not only enhances reconstruction quality but also offers flexibility in model application across different sampling budgets.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-13",
+      "item_id": "arxiv:paper:2611.41884v1",
+      "rank": 13,
+      "group_index": 4,
+      "profile_id": "tech-blog",
+      "profile_name": "Technology Blog",
+      "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
+      "summary": "The article presents QFrBLiMa, a benchmark for evaluating regional linguistic markers in Quebec French, supported by empirical analysis of classification strategies using large language models.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article provides substantial technical depth and concrete implementation experience regarding the evaluation of regional linguistic markers in Quebec French, supported by empirical results from experiments with various models. It offers insights that can be applied to similar linguistic technology challenges.",
+      "url": "https://arxiv.org/abs/2611.41884v1",
+      "domain": "arxiv.org",
+      "discussion_url": null,
+      "source_type": "arxiv",
+      "source_label": "arXiv",
+      "sub_source": "arXiv (cs.CL)",
+      "author": "Nasma Chaoui, Richard Khoury",
+      "category": "AI Research",
+      "published_at": "2026-11-30T18:52:48+00:00",
+      "time_display": "Nov 30 · 18:52",
+      "tags": [
+        "linguistics",
+        "language technology",
+        "benchmarking",
+        "machine learning",
+        "regional variation"
+      ],
+      "blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Recognizing regional linguistic variation is crucial for developing effective language technologies that reflect the diversity of language use. The article introduces QFrBLiMa, a benchmark designed to evaluate the recognition of regional linguistic markers in Quebec French compared to Metropolitan French, based on the Grand dictionnaire terminologique.",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "Solution",
+          "content": "QFrBLiMa consists of 1,205 sentence pairs that cover 241 linguistic markers across 12 thematic categories. The authors evaluate two classification strategies: zero-shot prompting of large language models (LLMs) and supervised fine-tuning of BERT-family classifiers. Their experiments involve eight LLMs and five encoders fine-tuned on a corpus of 938,484 labeled text samples. The results show that Gemini achieves the highest order-robust accuracy at 93.53%, while CamemBERT reaches the highest strict pairwise accuracy at 72.45%. The study reveals that the two strategies exhibit complementary recognition patterns, and factors such as candidate order and the nature of source-based classification significantly impact regional lexical recognition. The findings emphasize the need for dedicated evaluation of regional linguistic knowledge, suggesting that the methodology can be adapted for other linguistic varieties. The benchmark, code, and experimental results are publicly accessible on GitHub, with fine-tuned classifiers available on Hugging Face.",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "Takeaway",
+          "content": "The QFrBLiMa benchmark highlights the importance of tailored evaluation methods for regional linguistic markers, demonstrating that general multilingual capabilities may not suffice for accurate regional attribution. This work provides a foundation for future research in linguistic technology and regional language variation.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Recognizing regional linguistic variation is crucial for developing effective language technologies that reflect the diversity of language use. The article introduces QFrBLiMa, a benchmark designed to evaluate the recognition of regional linguistic markers in Quebec French compared to Metropolitan French, based on the Grand dictionnaire terminologique.",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "Solution",
+          "content": "QFrBLiMa consists of 1,205 sentence pairs that cover 241 linguistic markers across 12 thematic categories. The authors evaluate two classification strategies: zero-shot prompting of large language models (LLMs) and supervised fine-tuning of BERT-family classifiers. Their experiments involve eight LLMs and five encoders fine-tuned on a corpus of 938,484 labeled text samples. The results show that Gemini achieves the highest order-robust accuracy at 93.53%, while CamemBERT reaches the highest strict pairwise accuracy at 72.45%. The study reveals that the two strategies exhibit complementary recognition patterns, and factors such as candidate order and the nature of source-based classification significantly impact regional lexical recognition. The findings emphasize the need for dedicated evaluation of regional linguistic knowledge, suggesting that the methodology can be adapted for other linguistic varieties. The benchmark, code, and experimental results are publicly accessible on GitHub, with fine-tuned classifiers available on Hugging Face.",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "Takeaway",
+          "content": "The QFrBLiMa benchmark highlights the importance of tailored evaluation methods for regional linguistic markers, demonstrating that general multilingual capabilities may not suffice for accurate regional attribution. This work provides a foundation for future research in linguistic technology and regional language variation.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-14",
+      "item_id": "arxiv:paper:2611.41874v1",
+      "rank": 14,
+      "group_index": 5,
+      "profile_id": "tech-blog",
+      "profile_name": "Technology Blog",
+      "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones",
+      "summary": "The article discusses the implementation of Millie 2, a large language model capable of running on phones, highlighting innovative techniques for managing memory and processing efficiency.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article provides substantial technical depth on the implementation of a large language model on mobile devices, detailing innovative methods like Residency-Biased Attention and expert selection, which are applicable beyond the specific technology discussed.",
+      "url": "https://arxiv.org/abs/2611.41874v1",
+      "domain": "arxiv.org",
+      "discussion_url": null,
+      "source_type": "arxiv",
+      "source_label": "arXiv",
+      "sub_source": "arXiv (cs.CL)",
+      "author": "Ben Krause",
+      "category": "AI Research",
+      "published_at": "2026-11-30T18:49:24+00:00",
+      "time_display": "Nov 30 · 18:49",
+      "tags": [
+        "language model",
+        "mobile computing",
+        "machine learning",
+        "attention mechanisms"
+      ],
+      "blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Millie 2 addresses the challenge of running a massive 177-billion-parameter language model on mobile devices, specifically targeting phones with limited RAM. Traditional models struggle with memory constraints, especially when handling extensive context lengths, making it difficult to deploy advanced AI capabilities on consumer devices.",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "Solution",
+          "content": "The implementation of Millie 2 leverages innovative techniques such as Residency-Biased Attention (RBA) and expert selection to optimize memory usage and processing efficiency. By predicting which experts will be utilized in each layer and prioritizing those already loaded in RAM, the model effectively manages its 69.5 GB of compressed weights and attention data. RBA enhances streaming by scoring a compact index of the full history based on earlier layer states, favoring blocks whose keys and values are already in memory. This allows the model to fetch necessary data while continuing computations, maintaining performance even with a million-token context. The model's quality is preserved by training shared scales under expert-selection constraints, achieving performance close to its larger counterpart across various benchmarks.",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "Takeaway",
+          "content": "Millie 2 demonstrates that it is feasible to run large language models with extensive context on mobile devices by employing advanced memory management techniques, paving the way for more powerful AI applications on consumer technology. This approach not only enhances mobile computing but also sets a precedent for future developments in machine learning on constrained hardware.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Millie 2 addresses the challenge of running a massive 177-billion-parameter language model on mobile devices, specifically targeting phones with limited RAM. Traditional models struggle with memory constraints, especially when handling extensive context lengths, making it difficult to deploy advanced AI capabilities on consumer devices.",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "Solution",
+          "content": "The implementation of Millie 2 leverages innovative techniques such as Residency-Biased Attention (RBA) and expert selection to optimize memory usage and processing efficiency. By predicting which experts will be utilized in each layer and prioritizing those already loaded in RAM, the model effectively manages its 69.5 GB of compressed weights and attention data. RBA enhances streaming by scoring a compact index of the full history based on earlier layer states, favoring blocks whose keys and values are already in memory. This allows the model to fetch necessary data while continuing computations, maintaining performance even with a million-token context. The model's quality is preserved by training shared scales under expert-selection constraints, achieving performance close to its larger counterpart across various benchmarks.",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "Takeaway",
+          "content": "Millie 2 demonstrates that it is feasible to run large language models with extensive context on mobile devices by employing advanced memory management techniques, paving the way for more powerful AI applications on consumer technology. This approach not only enhances mobile computing but also sets a precedent for future developments in machine learning on constrained hardware.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-15",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:09ddfcdf48cbd22b",
+      "rank": 15,
+      "group_index": 1,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "China Tightens Regulations on Outbound Investment",
+      "summary": "China has enforced stricter regulations on outbound investments, requiring companies to report such investments 10 working days in advance, eliminating the previous $300 million threshold. This change aims to enhance government oversight amid rising geopolitical tensions.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses significant regulatory changes affecting outbound investment from China, which have broad implications for Chinese companies and the global economy, particularly in technology sectors. The enforcement of stricter rules reflects a material shift in policy that could impact investment flows and economic strategies.",
+      "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "Tech Markets",
+      "published_at": "2026-12-01T05:07:54+00:00",
+      "time_display": "Dec 1 · 05:07",
+      "tags": [
+        "China",
+        "outbound investment",
+        "regulation",
+        "geopolitics",
+        "technology"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "China has enforced stricter regulations on outbound investments, requiring companies to report such investments 10 working days in advance, eliminating the previous $300 million threshold. This change aims to enhance government oversight amid rising geopolitical tensions.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The new rules, issued by the National Development and Reform Commission, reflect Beijing's efforts to control the outflow of technology and talent critical to its strategic priorities, particularly in sectors like artificial intelligence and semiconductors.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "These regulations are expected to complicate and slow down overseas investments for Chinese companies, as they must now navigate both domestic compliance and foreign government requirements.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The new rules, issued by the National Development and Reform Commission, reflect Beijing's efforts to control the outflow of technology and talent critical to its strategic priorities, particularly in sectors like artificial intelligence and semiconductors.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "These regulations are expected to complicate and slow down overseas investments for Chinese companies, as they must now navigate both domestic compliance and foreign government requirements.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-16",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=10000664:7e851e7c4c556dd6",
+      "rank": 16,
+      "group_index": 2,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "China to Restrict Exports of Humanoid Robots and Technology",
+      "summary": "China will impose export restrictions on humanoid robots and related technology starting December 29, citing national security concerns.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The announcement of China's export restrictions on humanoid robots and related technology is significant for the robotics industry and has implications for international trade and national security, affecting companies and markets broadly.",
+      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "CNBC Finance",
+      "author": "CNBC Finance",
+      "category": "Finance",
+      "published_at": "2026-12-01T02:56:04+00:00",
+      "time_display": "Dec 1 · 02:56",
+      "tags": [
+        "China",
+        "robotics",
+        "export controls",
+        "national security",
+        "technology"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "China will impose export restrictions on humanoid robots and related technology starting December 29, citing national security concerns.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The restrictions apply to humanoid robots weighing at least 80 kilograms (about 177 pounds) and include related software and technology, following earlier rules that restrict individuals from leaving China if they violate tech export controls.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The new export controls may affect companies in the robotics industry, particularly those relying on Chinese suppliers for humanoid robot hardware, as seen by stock declines for companies like Unitree and UBTech Robotics.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The restrictions apply to humanoid robots weighing at least 80 kilograms (about 177 pounds) and include related software and technology, following earlier rules that restrict individuals from leaving China if they violate tech export controls.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The new export controls may affect companies in the robotics industry, particularly those relying on Chinese suppliers for humanoid robot hardware, as seen by stock declines for companies like Unitree and UBTech Robotics.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-17",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:3422826aee7255ef",
+      "rank": 17,
+      "group_index": 3,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "Nvidia to Launch AI System in Space with SpaceX",
+      "summary": "Nvidia has developed the Kyber Galaxy AI system, which includes 72 GPUs and 32 CPUs, set to launch into space with SpaceX next year.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The announcement of Nvidia's Kyber Galaxy system for space represents significant technological advancement and a strategic partnership with SpaceX, which could have material implications for the AI and space industries. However, while it is important, it does not indicate a major policy shift or severe market disruption.",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "Tech Markets",
+      "published_at": "2026-12-01T10:00:01+00:00",
+      "time_display": "Dec 1 · 10:00",
+      "tags": [
+        "Nvidia",
+        "SpaceX",
+        "AI technology",
+        "data centers",
+        "partnership"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Nvidia has developed the Kyber Galaxy AI system, which includes 72 GPUs and 32 CPUs, set to launch into space with SpaceX next year.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "This partnership underscores the growing relationship between Nvidia and SpaceX, with SpaceX relying heavily on Nvidia technology for its AI models.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "This partnership underscores the growing relationship between Nvidia and SpaceX, with SpaceX relying heavily on Nvidia technology for its AI models.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-18",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:6193ad60ca030fc5",
+      "rank": 18,
+      "group_index": 4,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "Nvidia Launches Nemotron 4 and Advocates for Open-Weight AI Models",
+      "summary": "Nvidia announced the launch of Nemotron 4, its latest open-weight artificial intelligence model, emphasizing its commitment to open models amid regulatory scrutiny. The company plans to release the Super version of Nemotron 4 in early 2027.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The announcement of Nvidia's Nemotron 4 and its commitment to open-weight AI models is significant for the tech industry, particularly in the context of AI development and regulatory discussions. It highlights Nvidia's strategic positioning and potential impacts on competition and innovation in AI, though it lacks immediate broad economic implications.",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "Tech Markets",
+      "published_at": "2026-12-01T10:00:01+00:00",
+      "time_display": "Dec 1 · 10:00",
+      "tags": [
+        "Nvidia",
+        "AI Models",
+        "Open Source",
+        "Technology",
+        "Regulation"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Nvidia announced the launch of Nemotron 4, its latest open-weight artificial intelligence model, emphasizing its commitment to open models amid regulatory scrutiny. The company plans to release the Super version of Nemotron 4 in early 2027.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Nvidia has been a major supporter of open-weight AI models, which are generally less expensive and customizable compared to closed models from competitors like OpenAI. CEO Jensen Huang, who recently returned to his position after a brief resignation, has been a vocal advocate for these models in the face of regulatory challenges.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Nvidia has been a major supporter of open-weight AI models, which are generally less expensive and customizable compared to closed models from competitors like OpenAI. CEO Jensen Huang, who recently returned to his position after a brief resignation, has been a vocal advocate for these models in the face of regulatory challenges.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-19",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:b2081b0e6d79c2b4",
+      "rank": 19,
+      "group_index": 5,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "Xpeng Develops Own Chip for All Vehicles and Plans to Sell to Rivals",
+      "summary": "Xpeng has transitioned to using its own Turing chip in all its vehicles and is exploring sales to other companies, signaling a strategic shift in the EV and robotics sectors.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses Xpeng's strategic shift to develop and utilize its own chips for electric vehicles, which has significant implications for the company's operations and potential revenue streams. The information is timely and relevant to the EV market, highlighting a competitive move that could affect industry dynamics.",
+      "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "Tech Markets",
+      "published_at": "2026-12-01T06:00:01+00:00",
+      "time_display": "Dec 1 · 06:00",
+      "tags": [
+        "Xpeng",
+        "electric vehicles",
+        "Semiconductors",
+        "autonomous driving",
+        "technology"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Xpeng has transitioned to using its own Turing chip in all its vehicles and is exploring sales to other companies, signaling a strategic shift in the EV and robotics sectors.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Xpeng began developing its own chips in 2020 to gain greater control over its technology and differentiate its products from competitors, moving away from Nvidia semiconductors.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "This move may enhance Xpeng's competitive position in the EV market and create new revenue opportunities by selling chips to other automotive and robotics companies.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Xpeng began developing its own chips in 2020 to gain greater control over its technology and differentiate its products from competitors, moving away from Nvidia semiconductors.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "This move may enhance Xpeng's competitive position in the EV market and create new revenue opportunities by selling chips to other automotive and robotics companies.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    }
+  ],
+  "editorial": {
+    "headline": "The Dual Edge of Innovation: Quantum Advances vs. Security Vulnerabilities",
+    "body": "The recent advancements in quantum algorithms and the burgeoning quantum chip production signal a promising leap forward in technology and cryptography. However, this progress is juxtaposed against the alarming discovery of a critical Linux security exploit that allows for undetected root access via USB devices. This dual narrative illustrates a pressing tension in the tech landscape: as we innovate and push boundaries in quantum computing, we simultaneously expose ourselves to new vulnerabilities that can undermine these very advancements. The community's excitement over groundbreaking quantum algorithms must be tempered with a proactive approach to security, emphasizing the need for robust defenses that can keep pace with rapid technological evolution. The question remains: can we secure our innovations effectively, or will the pursuit of progress continue to outstrip our ability to protect against emerging threats?",
+    "story_ids": [
+      "story-1",
+      "story-2",
+      "story-8"
+    ]
+  }
+}
