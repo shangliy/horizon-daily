@@ -1,0 +1,1389 @@
+{
+  "meta": {
+    "title": "地平线每日快报",
+    "overline": "地平线 · 每日数字大报",
+    "subtitle": "你只需享受新闻，剩下交给地平线 — 多源聚合、AI 研判与深度背景每日速递。",
+    "edition_label": "地平线 · 全球科技与产业快报",
+    "date": "2026-12-02",
+    "date_display": "2026年12月2日 星期三",
+    "updated_at": "17:59 UTC",
+    "language": "zh",
+    "lang_key": "zh",
+    "total_fetched": 100,
+    "selected_count": 15,
+    "avg_score": 7.9,
+    "top_score": 9.0,
+    "drop_rate": 85,
+    "source_count": 4,
+    "profile_count": 3,
+    "wire_code": "A5",
+    "index_code": "A6"
+  },
+  "ticker": [
+    {
+      "kind": "tag",
+      "label": "#AI",
+      "tag": "AI",
+      "metric": "7 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#technology",
+      "tag": "technology",
+      "metric": "3 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#machine learning",
+      "tag": "machine learning",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Software Engineering",
+      "tag": "Software Engineering",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#infrastructure",
+      "tag": "infrastructure",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#cryptography",
+      "tag": "cryptography",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#quantum computing",
+      "tag": "quantum computing",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#cybersecurity",
+      "tag": "cybersecurity",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#NSA",
+      "tag": "NSA",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#technology policy",
+      "tag": "technology policy",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-11",
+      "label": "沃伦·巴菲特，投资界的亿万富翁智者，享年 96 岁去世",
+      "metric": "▲ 9.0",
+      "delta": "hot"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-1",
+      "label": "NSA 建议立即过渡到后量子密码学",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-2",
+      "label": "CellGemma – 加速新癌症疗法发现的模型",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-3",
+      "label": "谷歌推出 Gemini 4 Live，速度比 Gemi…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-4",
+      "label": "AWS 与 Anthropic 宣布企业客户首次可在本…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-5",
+      "label": "Jeff Dean 的 Discovery Loop…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    }
+  ],
+  "front_page": {
+    "lead_id": "story-11",
+    "left_ids": [
+      "story-12",
+      "story-13",
+      "story-14"
+    ],
+    "right_ids": [
+      "story-1",
+      "story-2"
+    ],
+    "spotlight_left_ids": [
+      "story-10",
+      "story-1",
+      "story-2",
+      "story-3"
+    ],
+    "spotlight_right_ids": [
+      "story-1",
+      "story-9",
+      "story-2",
+      "story-3"
+    ]
+  },
+  "sections": [
+    {
+      "code": "A2",
+      "dom_id": "sec-tech-news",
+      "profile_id": "tech-news",
+      "name": "科技新闻",
+      "item_ids": [
+        "story-1",
+        "story-2",
+        "story-3",
+        "story-4",
+        "story-5",
+        "story-6",
+        "story-7",
+        "story-8",
+        "story-9"
+      ]
+    },
+    {
+      "code": "A3",
+      "dom_id": "sec-tech-blog",
+      "profile_id": "tech-blog",
+      "name": "科技博客",
+      "item_ids": [
+        "story-10"
+      ]
+    },
+    {
+      "code": "A4",
+      "dom_id": "sec-finance-news",
+      "profile_id": "finance-news",
+      "name": "财经新闻",
+      "item_ids": [
+        "story-11",
+        "story-12",
+        "story-13",
+        "story-14",
+        "story-15"
+      ]
+    }
+  ],
+  "wire": [
+    {
+      "id": "wire-community",
+      "title": "社区热榜 · HN / Reddit",
+      "style": "numbered",
+      "item_ids": [
+        "story-1",
+        "story-2",
+        "story-9"
+      ]
+    },
+    {
+      "id": "wire-builders",
+      "title": "开源与社交 · GitHub / Bluesky / X",
+      "style": "badged",
+      "item_ids": []
+    },
+    {
+      "id": "wire-editorial",
+      "title": "论文、媒体与预测 · RSS / arXiv / Polymarket",
+      "style": "kicker",
+      "item_ids": [
+        "story-3",
+        "story-4",
+        "story-5",
+        "story-6",
+        "story-7",
+        "story-8",
+        "story-10",
+        "story-11"
+      ]
+    }
+  ],
+  "source_breakdown": [
+    {
+      "source_type": "rss",
+      "label": "RSS 订阅",
+      "count": 10,
+      "pct": 67
+    },
+    {
+      "source_type": "hackernews",
+      "label": "Hacker News",
+      "count": 3,
+      "pct": 20
+    },
+    {
+      "source_type": "telegram",
+      "label": "Telegram",
+      "count": 1,
+      "pct": 7
+    },
+    {
+      "source_type": "arxiv",
+      "label": "arXiv 论文",
+      "count": 1,
+      "pct": 7
+    }
+  ],
+  "top_tags": [
+    {
+      "tag": "AI",
+      "count": 7
+    },
+    {
+      "tag": "technology",
+      "count": 3
+    },
+    {
+      "tag": "machine learning",
+      "count": 2
+    },
+    {
+      "tag": "Software Engineering",
+      "count": 2
+    },
+    {
+      "tag": "infrastructure",
+      "count": 2
+    },
+    {
+      "tag": "cryptography",
+      "count": 1
+    },
+    {
+      "tag": "quantum computing",
+      "count": 1
+    },
+    {
+      "tag": "cybersecurity",
+      "count": 1
+    },
+    {
+      "tag": "NSA",
+      "count": 1
+    },
+    {
+      "tag": "technology policy",
+      "count": 1
+    },
+    {
+      "tag": "cancer therapy",
+      "count": 1
+    },
+    {
+      "tag": "research",
+      "count": 1
+    },
+    {
+      "tag": "healthcare",
+      "count": 1
+    },
+    {
+      "tag": "Machine Learning",
+      "count": 1
+    },
+    {
+      "tag": "Technology News",
+      "count": 1
+    },
+    {
+      "tag": "AWS",
+      "count": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "story-1",
+      "item_id": "hackernews:story:50730738",
+      "rank": 1,
+      "group_index": 1,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "NSA 建议立即过渡到后量子密码学",
+      "summary": "美国国家安全局（NSA）发布了建议，要求立即过渡到后量子密码学，以保护国家免受未来量子计算威胁。这一建议强调了适应潜在未来威胁的紧迫性，尤其是在网络安全领域。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The NSA's advisory on transitioning to post-quantum cryptography is a significant development in cybersecurity, reflecting the urgency of adapting to potential future threats posed by quantum computing. This topic is highly relevant to software engineering and cryptography, and the community discussion indicates a substantive engagement with the implications of this shift.",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "domain": "nsa.gov",
+      "discussion_url": "https://news.ycombinator.com/item?id=50730738",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "intunderflow",
+      "author": "intunderflow",
+      "category": "AI 资讯",
+      "published_at": "2026-12-02T15:52:27+00:00",
+      "time_display": "12月2日 15:52",
+      "tags": [
+        "cryptography",
+        "quantum computing",
+        "cybersecurity",
+        "NSA",
+        "technology policy"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "美国国家安全局（NSA）发布了建议，要求立即过渡到后量子密码学，以保护国家免受未来量子计算威胁。这一建议强调了适应潜在未来威胁的紧迫性，尤其是在网络安全领域。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "美国国家安全局（NSA）最近发布了关于过渡到后量子密码学的建议，旨在保护国家免受未来量子计算威胁的影响。后量子密码学是指开发和构建能够抵御量子计算机攻击的安全能力，这一概念在网络安全领域越来越受到重视。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一建议可能促使企业和政府加快实施后量子密码学，以增强其数字基础设施和网络安全能力，尤其是在面对量子计算技术快速发展的背景下。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些评论者指出，NSA 的建议虽然强调了过渡的重要性，但并未明确表示当前的加密算法存在立即的破坏风险。这引发了对量子计算威胁的不同看法，部分人认为应当加快采用后量子密码学以应对未来的挑战。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "美国国家安全局（NSA）最近发布了关于过渡到后量子密码学的建议，旨在保护国家免受未来量子计算威胁的影响。后量子密码学是指开发和构建能够抵御量子计算机攻击的安全能力，这一概念在网络安全领域越来越受到重视。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一建议可能促使企业和政府加快实施后量子密码学，以增强其数字基础设施和网络安全能力，尤其是在面对量子计算技术快速发展的背景下。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些评论者指出，NSA 的建议虽然强调了过渡的重要性，但并未明确表示当前的加密算法存在立即的破坏风险。这引发了对量子计算威胁的不同看法，部分人认为应当加快采用后量子密码学以应对未来的挑战。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "NSA releases Post - Quantum Cryptography recommendations",
+          "url": "https://intelligencecommunitynews.com/nsa-releases-post-quantum-cryptography-recommendations/",
+          "domain": "intelligencecommunitynews.com"
+        }
+      ],
+      "engagement": [
+        "557 热度",
+        "347 评论"
+      ],
+      "engagement_weight": 1301,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-2",
+      "item_id": "hackernews:story:50726701",
+      "rank": 2,
+      "group_index": 2,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "CellGemma – 加速新癌症疗法发现的模型",
+      "summary": "CellGemma 是一个旨在加速新癌症疗法发现的人工智能模型。该模型的开发标志着在癌症治疗发现领域应用人工智能的重要进展，社区讨论强调了其潜力和局限性。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The development of CellGemma represents a significant advancement in the application of AI for cancer therapy discovery, with community discussions highlighting both its potential and limitations, indicating a valuable contribution to the field.",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "domain": "deepmind.google",
+      "discussion_url": "https://news.ycombinator.com/item?id=50726701",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "estebandalelr",
+      "author": "estebandalelr",
+      "category": "AI 资讯",
+      "published_at": "2026-12-02T08:41:23+00:00",
+      "time_display": "12月2日 08:41",
+      "tags": [
+        "AI",
+        "cancer therapy",
+        "machine learning",
+        "research",
+        "healthcare"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "CellGemma 是一个旨在加速新癌症疗法发现的人工智能模型。该模型的开发标志着在癌症治疗发现领域应用人工智能的重要进展，社区讨论强调了其潜力和局限性。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "CellGemma 的推出反映了人工智能在医疗研究中的不断进步，尤其是在癌症治疗的开发过程中。该模型的设计旨在通过分析细胞表达数据来提高疗法发现的效率。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "尽管 CellGemma 可能在癌症疗法发现中提供新的视角，但社区评论指出，许多其他模型未能超越基线表现，这可能影响其实际应用效果和可信度。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些评论者对 CellGemma 的有效性表示怀疑，认为其高层次的预测方法可能无法准确反映细胞内的复杂交互作用。其他人则对 DeepMind 在该领域的持续进展表示乐观。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "CellGemma 的推出反映了人工智能在医疗研究中的不断进步，尤其是在癌症治疗的开发过程中。该模型的设计旨在通过分析细胞表达数据来提高疗法发现的效率。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "尽管 CellGemma 可能在癌症疗法发现中提供新的视角，但社区评论指出，许多其他模型未能超越基线表现，这可能影响其实际应用效果和可信度。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些评论者对 CellGemma 的有效性表示怀疑，认为其高层次的预测方法可能无法准确反映细胞内的复杂交互作用。其他人则对 DeepMind 在该领域的持续进展表示乐观。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [
+        "490 热度",
+        "103 评论"
+      ],
+      "engagement_weight": 746,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-3",
+      "item_id": "rss:www.techmeme.com_feed.xml:028685aad2b50ea3",
+      "rank": 3,
+      "group_index": 3,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "谷歌推出 Gemini 4 Live，速度比 Gemini 3.8 Live 快 3 倍以上",
+      "summary": "谷歌推出了 Gemini 4 Live，声称其速度比 Gemini 3.8 Live 快 3 倍以上，同时推出了 Gemini 4 Live Translate，初始翻译延迟几乎减少了一半。这一新版本的发布将为实时应用提供更快、更高质量的音频体验。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The launch of Google Gemini 4 Live represents a significant advancement in AI model performance, particularly with claims of over three times the speed compared to its predecessor and substantial improvements in translation latency, which are crucial for real-time applications.",
+      "url": "https://www.techmeme.com/261202/p30#a261202p30",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI 资讯",
+      "published_at": "2026-12-02T17:25:01+00:00",
+      "time_display": "12月2日 17:25",
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "Software Engineering",
+        "Technology News"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "谷歌推出了 Gemini 4 Live，声称其速度比 Gemini 3.8 Live 快 3 倍以上，同时推出了 Gemini 4 Live Translate，初始翻译延迟几乎减少了一半。这一新版本的发布将为实时应用提供更快、更高质量的音频体验。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Gemini 3.8 Live 是 Google 之前发布的 AI 模型，提供了实时音频处理和翻译功能。Gemini 4 Live 的推出标志着在性能和效率方面的显著提升，尤其是在速度和翻译延迟方面。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "Gemini 4 Live 的推出将显著提升用户在实时翻译和音频处理方面的体验，尤其是在需要快速响应的场景中，用户将受益于更低的延迟和更高的处理速度。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Gemini 3.8 Live 是 Google 之前发布的 AI 模型，提供了实时音频处理和翻译功能。Gemini 4 Live 的推出标志着在性能和效率方面的显著提升，尤其是在速度和翻译延迟方面。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "Gemini 4 Live 的推出将显著提升用户在实时翻译和音频处理方面的体验，尤其是在需要快速响应的场景中，用户将受益于更低的延迟和更高的处理速度。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-4",
+      "item_id": "rss:www.techmeme.com_feed.xml:b105dca96d05d157",
+      "rank": 4,
+      "group_index": 4,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "AWS 与 Anthropic 宣布企业客户首次可在本地运行 Claude",
+      "summary": "AWS 与 Anthropic 的合作使企业客户首次能够在自己的数据中心运行 Claude，这标志着企业在 AI 可访问性方面的显著变化。此功能通过 AWS 的 AI 工厂和 Bedrock 提供，允许企业在保持对数据基础设施控制的同时，利用 AI 能力。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The announcement of AWS enabling enterprise customers to run Anthropic's Claude in their own data centers represents a significant development in the AI landscape, particularly for businesses looking to leverage AI capabilities while maintaining control over their data infrastructure.",
+      "url": "https://www.techmeme.com/261202/p26#a261202p26",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI 资讯",
+      "published_at": "2026-12-02T16:15:00+00:00",
+      "time_display": "12月2日 16:15",
+      "tags": [
+        "AWS",
+        "Anthropic",
+        "AI",
+        "Enterprise",
+        "Cloud Computing"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "AWS 与 Anthropic 的合作使企业客户首次能够在自己的数据中心运行 Claude，这标志着企业在 AI 可访问性方面的显著变化。此功能通过 AWS 的 AI 工厂和 Bedrock 提供，允许企业在保持对数据基础设施控制的同时，利用 AI 能力。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "此前，企业客户通常只能通过云服务访问 AI 模型，而无法在本地部署。此次 AWS 与 Anthropic 的合作改变了这一局面，使企业能够在自己的环境中运行 Claude。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "此前，企业客户通常只能通过云服务访问 AI 模型，而无法在本地部署。此次 AWS 与 Anthropic 的合作改变了这一局面，使企业能够在自己的环境中运行 Claude。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-5",
+      "item_id": "rss:www.techmeme.com_feed.xml:8d18eac6a48ad402",
+      "rank": 5,
+      "group_index": 5,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "Jeff Dean 的 Discovery Loop 获得 12 亿美元种子轮融资",
+      "summary": "Jeff Dean 的 Discovery Loop（又称 Disco Loop）获得了由 Radical 领投的 12 亿美元种子轮融资，旨在利用人工智能加速科学进步。同时，该初创公司还招聘了 43 名员工，显示出其在创新领域的强烈承诺。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The funding of $1.2 billion for Jeff Dean's Discovery Loop, aimed at accelerating scientific progress through AI, represents a significant development in the tech industry, particularly in the context of AI applications in research. The involvement of notable investors and the hiring of a substantial workforce indicate a strong commitment to innovation in this area.",
+      "url": "https://www.techmeme.com/261202/p24#a261202p24",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI 资讯",
+      "published_at": "2026-12-02T15:28:55+00:00",
+      "time_display": "12月2日 15:28",
+      "tags": [
+        "AI",
+        "Funding",
+        "Startup",
+        "Scientific Progress",
+        "Technology"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "融资与团队扩展",
+          "content": "Jeff Dean 的 Discovery Loop（又称 Disco Loop）获得了由 Radical 领投的 12 亿美元种子轮融资，旨在利用人工智能加速科学进步。同时，该初创公司还招聘了 43 名员工，显示出其在创新领域的强烈承诺。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景信息",
+          "content": "Discovery Loop 是一家专注于利用人工智能推动科学研究的初创公司。此次融资标志着在科技行业中，尤其是在研究领域应用人工智能方面的重要进展。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景信息",
+          "content": "Discovery Loop 是一家专注于利用人工智能推动科学研究的初创公司。此次融资标志着在科技行业中，尤其是在研究领域应用人工智能方面的重要进展。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-6",
+      "item_id": "rss:www.techmeme.com_feed.xml:bf21641b041f6f00",
+      "rank": 6,
+      "group_index": 6,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "Ora 获得 7500 万美元融资，优化网站基础设施以支持 AI 代理",
+      "summary": "Ora 公司在隐秘阶段后获得 7500 万美元的种子轮和 A 轮融资，融资后估值为 4.35 亿美元。该公司致力于优化网站基础设施，以支持 AI 代理的功能，反映出技术需求的重大变化。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The emergence of Ora with significant funding to optimize web infrastructure for AI agents represents an important development in the technology sector, particularly as it addresses the growing need for websites to support advanced AI functionalities.",
+      "url": "https://www.techmeme.com/261202/p18#a261202p18",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI 资讯",
+      "published_at": "2026-12-02T13:50:02+00:00",
+      "time_display": "12月2日 13:50",
+      "tags": [
+        "AI",
+        "infrastructure",
+        "funding",
+        "technology",
+        "web development"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "融资与估值",
+          "content": "Ora 公司在隐秘阶段后获得 7500 万美元的种子轮和 A 轮融资，融资后估值为 4.35 亿美元。该公司致力于优化网站基础设施，以支持 AI 代理的功能，反映出技术需求的重大变化。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "技术背景",
+          "content": "随着 AI 代理的能力不断增强，网站需要适应这些技术，以便能够代表用户完成任务。Ora 的出现正是为了满足这一日益增长的需求。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "技术背景",
+          "content": "随着 AI 代理的能力不断增强，网站需要适应这些技术，以便能够代表用户完成任务。Ora 的出现正是为了满足这一日益增长的需求。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-7",
+      "item_id": "rss:simonwillison.net_atom_everything_:3e0f5d5d0d5d64ac",
+      "rank": 7,
+      "group_index": 7,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "Astral 发布 ty 1.0 类型检查器，推荐用于生产环境",
+      "summary": "Astral 的快速类型检查器 ty 1.0 现已发布，并被推荐用于生产环境。该版本在 OpenAI 的使用中实现了中位数 24 倍的速度提升和 73% 的峰值内存使用减少，覆盖了数百万行关键 Python 代码。此外，ty 1.0 还内置支持 Django，只需安装 django-types 包即可。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The release of ty 1.0 as a fast type checker for Python, especially with its endorsement for production use and significant performance improvements at OpenAI, represents an important development in the Python ecosystem.",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "domain": "simonwillison.net",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Simon Willison",
+      "author": "Simon Willison",
+      "category": "AI 工具",
+      "published_at": "2026-12-01T21:53:09+00:00",
+      "time_display": "12月1日 21:53",
+      "tags": [
+        "Python",
+        "Type Checking",
+        "OpenAI",
+        "Django",
+        "Software Engineering"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "更新概述",
+          "content": "Astral 的快速类型检查器 ty 1.0 现已发布，并被推荐用于生产环境。该版本在 OpenAI 的使用中实现了中位数 24 倍的速度提升和 73% 的峰值内存使用减少，覆盖了数百万行关键 Python 代码。此外，ty 1.0 还内置支持 Django，只需安装 django-types 包即可。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景信息",
+          "content": "ty 是 Astral 开发的一款类型检查器，旨在提高 Python 代码的类型安全性和性能。之前的版本未获得生产环境的推荐，而此次 1.0 版本的发布标志着其在性能和稳定性上的显著提升。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "对于使用 Python 的开发者和组织来说，ty 1.0 的发布意味着可以在生产环境中更安全地进行类型检查，同时享受显著的性能提升，这可能会改善开发效率和应用程序的运行性能。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景信息",
+          "content": "ty 是 Astral 开发的一款类型检查器，旨在提高 Python 代码的类型安全性和性能。之前的版本未获得生产环境的推荐，而此次 1.0 版本的发布标志着其在性能和稳定性上的显著提升。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "对于使用 Python 的开发者和组织来说，ty 1.0 的发布意味着可以在生产环境中更安全地进行类型检查，同时享受显著的性能提升，这可能会改善开发效率和应用程序的运行性能。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-8",
+      "item_id": "telegram:zaihuapd:45512",
+      "rank": 8,
+      "group_index": 8,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "中科院实现国内最高速率激光通信实验，最高下行 1 Tbps",
+      "summary": "中国科学院空天信息创新研究院与多家单位合作，在中国遥感卫星地面站密云站完成了激光通信实验，最高下行速率达到 1 Tbps，刷新了国内激光通信速率纪录。该实验在大气湍流较强的条件下进行，实现了小时级稳定零误码通信，传输效率稳定在 95%以上。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article reports on a significant advancement in laser communication technology, achieving a record downlink speed of 1 Tbps under challenging atmospheric conditions, which could impact satellite communications and 6G networks.",
+      "url": "https://www.ithome.com/1/035/627.htm",
+      "domain": "ithome.com",
+      "discussion_url": null,
+      "source_type": "telegram",
+      "source_label": "Telegram",
+      "sub_source": "zaihuapd",
+      "author": "zaihuapd",
+      "category": "科技快讯",
+      "published_at": "2026-12-02T10:40:09+00:00",
+      "time_display": "12月2日 10:40",
+      "tags": [
+        "laser communication",
+        "satellite technology",
+        "6G",
+        "high-speed data transmission"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "中国科学院空天信息创新研究院与多家单位合作，在中国遥感卫星地面站密云站完成了激光通信实验，最高下行速率达到 1 Tbps，刷新了国内激光通信速率纪录。该实验在大气湍流较强的条件下进行，实现了小时级稳定零误码通信，传输效率稳定在 95%以上。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "激光通信技术背景",
+          "content": "激光通信是一种利用激光光束进行数据传输的技术，近年来在高速数据传输领域取得了显著进展。中国科学院空天信息创新研究院的最新实验实现了 1 Tbps 的下行速率，标志着在大气条件下进行高效激光通信的可行性，为未来的遥感卫星和 6G 网络提供了技术基础。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一技术进展可能为遥感卫星和 6G 卫星网络提供 Tbps 级高速通信解决方案，显著提升未来卫星通信的能力和效率。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "激光通信技术背景",
+          "content": "激光通信是一种利用激光光束进行数据传输的技术，近年来在高速数据传输领域取得了显著进展。中国科学院空天信息创新研究院的最新实验实现了 1 Tbps 的下行速率，标志着在大气条件下进行高效激光通信的可行性，为未来的遥感卫星和 6G 网络提供了技术基础。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一技术进展可能为遥感卫星和 6G 卫星网络提供 Tbps 级高速通信解决方案，显著提升未来卫星通信的能力和效率。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "China Reaches 1 Tbps Milestone in Satellite Laser Communication",
+          "url": "https://onebn.club/en/article/china-reaches-1-tbps-milestone-in-satellite-laser-communication",
+          "domain": "onebn.club"
+        }
+      ],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-9",
+      "item_id": "hackernews:story:50724017",
+      "rank": 9,
+      "group_index": 9,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "代码驱动的 AI 插图比传统图像模型更有用",
+      "summary": "文章讨论了代码驱动的 AI 插图相较于传统图像模型的优势，引发了社区对这一主题的有价值辩论。作者指出，代码驱动的插图在可编辑性和设计灵活性方面表现更佳，尤其在软件工程和 AI 系统的应用中具有重要意义。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The discussion presents a significant debate on the utility of code-driven AI illustrations versus traditional image models, highlighting novel approaches and insights into AI's role in design and editing, which is relevant to software engineering and AI systems.",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "domain": "simonwillison.net",
+      "discussion_url": "https://news.ycombinator.com/item?id=50724017",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "gmays",
+      "author": "gmays",
+      "category": "AI 资讯",
+      "published_at": "2026-12-02T01:56:11+00:00",
+      "time_display": "12月2日 01:56",
+      "tags": [
+        "AI",
+        "software engineering",
+        "image processing",
+        "design tools"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "文章讨论了代码驱动的 AI 插图相较于传统图像模型的优势，引发了社区对这一主题的有价值辩论。作者指出，代码驱动的插图在可编辑性和设计灵活性方面表现更佳，尤其在软件工程和 AI 系统的应用中具有重要意义。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "随着 AI 技术的发展，图像生成模型逐渐被应用于设计和编辑领域。代码驱动的插图方法通过编程实现更高的可控性和可编辑性，成为一种新兴的设计工具。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "社区成员对代码驱动的插图的有效性存在分歧。一些人认为，尽管最终结果可编辑，但其质量可能不尽如人意；而另一些人则强调 AI 在图像编辑中的潜力，认为其能够提供更合理的编辑建议和设计方案。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "随着 AI 技术的发展，图像生成模型逐渐被应用于设计和编辑领域。代码驱动的插图方法通过编程实现更高的可控性和可编辑性，成为一种新兴的设计工具。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "社区成员对代码驱动的插图的有效性存在分歧。一些人认为，尽管最终结果可编辑，但其质量可能不尽如人意；而另一些人则强调 AI 在图像编辑中的潜力，认为其能够提供更合理的编辑建议和设计方案。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [
+        "415 热度",
+        "187 评论"
+      ],
+      "engagement_weight": 839,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-10",
+      "item_id": "arxiv:paper:2612.02447v1",
+      "rank": 10,
+      "group_index": 1,
+      "profile_id": "tech-blog",
+      "profile_name": "科技博客",
+      "title": "SpatialPaw: 快速轻量级无训练代理的空间推理委托",
+      "summary": "SpatialPaw introduces a training-free framework for efficient spatial reasoning in agents, demonstrating significant performance improvements over existing models.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article presents a novel framework, SpatialPaw, that addresses significant challenges in spatial reasoning for lightweight agents, providing substantial technical depth and evidence of its performance across benchmarks. It offers insights into optimizing multi-turn decoding and tool latency, which can be valuable for practitioners in the field.",
+      "url": "https://arxiv.org/abs/2612.02447v1",
+      "domain": "arxiv.org",
+      "discussion_url": null,
+      "source_type": "arxiv",
+      "source_label": "arXiv 论文",
+      "sub_source": "arXiv (cs.CV)",
+      "author": "Minkyeong Jeon, Seokju Cho, Eunju Yang et al.",
+      "category": "前沿论文",
+      "published_at": "2026-12-01T18:59:27+00:00",
+      "time_display": "12月1日 18:59",
+      "tags": [
+        "spatial reasoning",
+        "machine learning",
+        "computer vision",
+        "AI agents"
+      ],
+      "blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "多步骤空间代理在 3D/4D 推理中表现出色，但在轻量级视觉语言模型（VLM）上面临挑战，主要由于代码错误、重复感知调用和视觉输出误读等问题。这些问题导致了多轮解码和工具延迟的增加，影响了模型的效率。现有方法在处理这些问题时往往需要大量的训练和计算资源。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "SpatialPaw 提出了一种无训练的代理框架，通过将 3D 空间计算从 VLM 委托给外部模块，简化了多轮代码生成的过程。该框架在接收到问题后，VLM 选择相关对象、关键帧和视角，并计算其 3D 位置和运动，最终以紧凑的文本图形式总结。VLM 仅需一次预填充视频、问题和文本图，并重用生成的 KV 缓存以并行生成多个答案进行多数投票，从而显著减少冗余计算和推理延迟。SpatialPaw 在不同模型和骨干网络上均表现出良好的泛化能力，使用 4B 骨干网络在七个基准测试中排名第一，超越了空间微调模型和基于训练的代理，运行速度比无训练代理快 2.7 到 7.1 倍，而在 125B 模型下，其准确性与最新的多步骤代理相当，同时运行速度提高至 10.6 倍。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "SpatialPaw 展示了一种高效的空间推理方法，能够在不进行训练的情况下显著提升轻量级代理的性能。这一框架为优化多轮解码和工具延迟提供了新的思路，具有广泛的应用潜力。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "多步骤空间代理在 3D/4D 推理中表现出色，但在轻量级视觉语言模型（VLM）上面临挑战，主要由于代码错误、重复感知调用和视觉输出误读等问题。这些问题导致了多轮解码和工具延迟的增加，影响了模型的效率。现有方法在处理这些问题时往往需要大量的训练和计算资源。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "SpatialPaw 提出了一种无训练的代理框架，通过将 3D 空间计算从 VLM 委托给外部模块，简化了多轮代码生成的过程。该框架在接收到问题后，VLM 选择相关对象、关键帧和视角，并计算其 3D 位置和运动，最终以紧凑的文本图形式总结。VLM 仅需一次预填充视频、问题和文本图，并重用生成的 KV 缓存以并行生成多个答案进行多数投票，从而显著减少冗余计算和推理延迟。SpatialPaw 在不同模型和骨干网络上均表现出良好的泛化能力，使用 4B 骨干网络在七个基准测试中排名第一，超越了空间微调模型和基于训练的代理，运行速度比无训练代理快 2.7 到 7.1 倍，而在 125B 模型下，其准确性与最新的多步骤代理相当，同时运行速度提高至 10.6 倍。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "SpatialPaw 展示了一种高效的空间推理方法，能够在不进行训练的情况下显著提升轻量级代理的性能。这一框架为优化多轮解码和工具延迟提供了新的思路，具有广泛的应用潜力。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-11",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=10000664:f3cd9ad0484f25bc",
+      "rank": 11,
+      "group_index": 1,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "沃伦·巴菲特，投资界的亿万富翁智者，享年 96 岁去世",
+      "summary": "著名投资者和慈善家沃伦·巴菲特于 2026 年 12 月 1 日去世，享年 96 岁。他的个人财富约为 1600 亿美元。",
+      "score": 9.0,
+      "score_display": "9.0",
+      "reason": "Warren Buffett's death marks a significant event in the financial world, impacting Berkshire Hathaway and the broader investment community. His legacy as a leading investor and philanthropist has far-reaching implications for markets and economic thought.",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Finance",
+      "author": "CNBC Finance",
+      "category": "财经要闻",
+      "published_at": "2026-12-02T01:10:27+00:00",
+      "time_display": "12月2日 01:10",
+      "tags": [
+        "Warren Buffett",
+        "Berkshire Hathaway",
+        "investment",
+        "philanthropy",
+        "financial news"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "事件概述",
+          "content": "著名投资者和慈善家沃伦·巴菲特于 2026 年 12 月 1 日去世，享年 96 岁。他的个人财富约为 1600 亿美元。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "巴菲特曾是伯克希尔·哈撒韦的董事长兼首席执行官，他在过去六十年中为公司创造了近 20%的年复合回报，几乎是标准普尔 500 指数的两倍。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "巴菲特曾是伯克希尔·哈撒韦的董事长兼首席执行官，他在过去六十年中为公司创造了近 20%的年复合回报，几乎是标准普尔 500 指数的两倍。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-12",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:6b7c70270d03ac34",
+      "rank": 12,
+      "group_index": 2,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "众议院通过 BAAJA 许可法案，能源和科技行业期待",
+      "summary": "众议院通过了 BAAJA 许可法案，该法案旨在改革国家环境许可法律，以加快能源基础设施建设，投票结果为 249 票赞成、176 票反对。该法案现已送交特朗普总统签署。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The passage of the BAAJA permitting bill represents a significant legislative change that could materially impact the energy and technology sectors, as well as broader economic conditions related to energy production and infrastructure development.",
+      "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "科技市场",
+      "published_at": "2026-12-01T23:04:20+00:00",
+      "time_display": "12月1日 23:04",
+      "tags": [
+        "legislation",
+        "energy",
+        "technology",
+        "infrastructure",
+        "environment"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "众议院通过了 BAAJA 许可法案，该法案旨在改革国家环境许可法律，以加快能源基础设施建设，投票结果为 249 票赞成、176 票反对。该法案现已送交特朗普总统签署。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "BAAJA 法案旨在简化复杂的环境许可流程，设定审查的法定截止日期，并限制对项目的诉讼，这些变化受到化石燃料行业和共和党的支持。该法案的通过可能会影响能源生产和基础设施的发展。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "该法案的通过可能会使能源生产商更快地增加能源产量，同时为科技行业提供所需的电力，以支持数据中心的运营，促进人工智能的发展。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "BAAJA 法案旨在简化复杂的环境许可流程，设定审查的法定截止日期，并限制对项目的诉讼，这些变化受到化石燃料行业和共和党的支持。该法案的通过可能会影响能源生产和基础设施的发展。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "该法案的通过可能会使能源生产商更快地增加能源产量，同时为科技行业提供所需的电力，以支持数据中心的运营，促进人工智能的发展。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-13",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:2b5a29a64418e7c2",
+      "rank": 13,
+      "group_index": 3,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "SpaceX 与 CoreWeave 利用结构性融资应对 AI 资金需求",
+      "summary": "SpaceX 和 CoreWeave 正在利用结构性融资交易来为其人工智能项目获取资金，表明科技行业的融资策略正在发生变化。SpaceX 计划通过特殊目的载体（SPV）发行 402 亿美元的证券，以支持其 GPU 租赁。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses significant developments in AI financing, particularly the innovative financing strategies of SpaceX and CoreWeave, which could impact investors and the broader tech industry. It provides concrete figures and insights into market trends, making it materially useful.",
+      "url": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "科技市场",
+      "published_at": "2026-12-01T18:37:32+00:00",
+      "time_display": "12月1日 18:37",
+      "tags": [
+        "AI Financing",
+        "SpaceX",
+        "CoreWeave",
+        "Debt Markets",
+        "Investment Strategies"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "SpaceX 和 CoreWeave 正在利用结构性融资交易来为其人工智能项目获取资金，表明科技行业的融资策略正在发生变化。SpaceX 计划通过特殊目的载体（SPV）发行 402 亿美元的证券，以支持其 GPU 租赁。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "随着人工智能融资的增加，许多公司开始寻求传统公司债券市场之外的资金来源。根据摩根大通的估计，2023 年全球高等级市场为人工智能资本支出发行了 3680 亿美元的债务，预计 2027 年将达到 4500 亿美元。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这种融资方式可能会影响投资者，尤其是在人工智能领域的公司，因为结构性融资可能会改变公司财务报表中的杠杆表现，尽管并未消除信用风险。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "随着人工智能融资的增加，许多公司开始寻求传统公司债券市场之外的资金来源。根据摩根大通的估计，2023 年全球高等级市场为人工智能资本支出发行了 3680 亿美元的债务，预计 2027 年将达到 4500 亿美元。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这种融资方式可能会影响投资者，尤其是在人工智能领域的公司，因为结构性融资可能会改变公司财务报表中的杠杆表现，尽管并未消除信用风险。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-14",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=10000664:7e851e7c4c556dd6",
+      "rank": 14,
+      "group_index": 4,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "中国限制人形机器人及相关技术出口",
+      "summary": "中国计划从 2026 年 12 月 29 日起限制出口重达至少 80 公斤的人形机器人及相关技术，理由是国家安全考虑。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses significant export restrictions imposed by China on humanoid robots and related technology, citing national security concerns. This policy change has implications for the robotics industry and international trade, making it relevant to a broad audience.",
+      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Finance",
+      "author": "CNBC Finance",
+      "category": "财经要闻",
+      "published_at": "2026-12-02T13:11:42+00:00",
+      "time_display": "12月2日 13:11",
+      "tags": [
+        "China",
+        "robotics",
+        "export controls",
+        "national security",
+        "technology"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "中国计划从 2026 年 12 月 29 日起限制出口重达至少 80 公斤的人形机器人及相关技术，理由是国家安全考虑。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "此次出口限制适用于可能被其他国家用于民用和军事的设备，涉及的机器人包括具有腿部或轮子移动能力的设备。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一政策可能导致中国人形机器人公司的合规成本上升，并促使供应链多样化。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "此次出口限制适用于可能被其他国家用于民用和军事的设备，涉及的机器人包括具有腿部或轮子移动能力的设备。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一政策可能导致中国人形机器人公司的合规成本上升，并促使供应链多样化。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-15",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=10000664:517ba79592f8a299",
+      "rank": 15,
+      "group_index": 5,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "黄仁勋重返英伟达凸显美中人工智能竞争中的人才重要性",
+      "summary": "黄仁勋重返英伟达担任首席执行官，强调了美国与中国人工智能竞争中技术人才的重要性。根据卡内基国际和平基金会的研究，中国在全球人工智能人才的份额上已在三年内超过美国。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses the implications of Jensen Huang's return to Nvidia in the context of the U.S.-China AI race, highlighting the importance of tech talent and the competitive landscape, which is relevant to the economy and technology sectors.",
+      "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Finance",
+      "author": "CNBC Finance",
+      "category": "财经要闻",
+      "published_at": "2026-12-02T13:21:54+00:00",
+      "time_display": "12月2日 13:21",
+      "tags": [
+        "AI",
+        "Nvidia",
+        "U.S.-China relations",
+        "tech talent",
+        "economy"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "事件摘要",
+          "content": "黄仁勋重返英伟达担任首席执行官，强调了美国与中国人工智能竞争中技术人才的重要性。根据卡内基国际和平基金会的研究，中国在全球人工智能人才的份额上已在三年内超过美国。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "黄仁勋于 11 月 12 日因与一名被美国情报机构认为与中国情报有关的女性的绯闻辞职，并于 11 月 23 日复职，复职消息使英伟达股价大幅上涨。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "随着中国公司在技术人才方面的竞争加剧，美国企业可能面临更高的人才招聘成本，尤其是在人工智能领域。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "黄仁勋于 11 月 12 日因与一名被美国情报机构认为与中国情报有关的女性的绯闻辞职，并于 11 月 23 日复职，复职消息使英伟达股价大幅上涨。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "随着中国公司在技术人才方面的竞争加剧，美国企业可能面临更高的人才招聘成本，尤其是在人工智能领域。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    }
+  ],
+  "editorial": {
+    "headline": "科技与安全的双重挑战",
+    "body": "在沃伦·巴菲特逝世的消息与美国国家安全局关于后量子密码学的紧急建议并列时，我们不得不思考科技进步与国家安全之间的微妙平衡。巴菲特的投资智慧为我们提供了对未来趋势的深刻洞察，而NSA的建议则提醒我们，科技的迅猛发展同样带来了前所未有的安全威胁。\n\n与此同时，科技行业在AI领域的不断创新，如CellGemma和AWS与Anthropic的合作，展现了技术的巨大潜力，但也引发了对数据安全和隐私保护的担忧。面对这些挑战，如何在推动技术进步的同时，确保国家与个人的安全，成为了亟待解决的重要议题。",
+    "story_ids": [
+      "story-11",
+      "story-1",
+      "story-4",
+      "story-12"
+    ]
+  }
+}

@@ -1,8 +1,27 @@
 {
-  "latest_date": "2026-12-01",
+  "latest_date": "2026-12-02",
   "default_language": "zh",
-  "updated_at": "2026-12-01T11:24:44Z",
+  "updated_at": "2026-12-02T17:59:14Z",
   "editions": [
+    {
+      "date": "2026-12-02",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "titles": {
+        "zh": "地平线每日快报",
+        "en": "Horizon Daily"
+      },
+      "selected_count": {
+        "zh": 15,
+        "en": 15
+      },
+      "top_headline": {
+        "zh": "沃伦·巴菲特，投资界的亿万富翁智者，享年 96 岁去世",
+        "en": "Warren Buffett, Renowned Investor, Dies at 96"
+      }
+    },
     {
       "date": "2026-12-01",
       "languages": [

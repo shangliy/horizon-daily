@@ -1,0 +1,1376 @@
+{
+  "meta": {
+    "title": "Horizon Daily",
+    "overline": "AI-CURATED BROADSHEET EDITION",
+    "subtitle": "Just enjoy the news — Horizon gathers, ranks, deduplicates, and enriches your daily signal.",
+    "edition_label": "HORIZON · GLOBAL TECH & SIGNAL",
+    "date": "2026-12-02",
+    "date_display": "Wednesday, December 2, 2026",
+    "updated_at": "17:59 UTC",
+    "language": "en",
+    "lang_key": "en",
+    "total_fetched": 100,
+    "selected_count": 15,
+    "avg_score": 7.9,
+    "top_score": 9.0,
+    "drop_rate": 85,
+    "source_count": 4,
+    "profile_count": 3,
+    "wire_code": "A5",
+    "index_code": "A6"
+  },
+  "ticker": [
+    {
+      "kind": "tag",
+      "label": "#AI",
+      "tag": "AI",
+      "metric": "7 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#technology",
+      "tag": "technology",
+      "metric": "3 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#machine learning",
+      "tag": "machine learning",
+      "metric": "2 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Software Engineering",
+      "tag": "Software Engineering",
+      "metric": "2 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#infrastructure",
+      "tag": "infrastructure",
+      "metric": "2 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#cryptography",
+      "tag": "cryptography",
+      "metric": "1 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#quantum computing",
+      "tag": "quantum computing",
+      "metric": "1 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#cybersecurity",
+      "tag": "cybersecurity",
+      "metric": "1 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#NSA",
+      "tag": "NSA",
+      "metric": "1 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#technology policy",
+      "tag": "technology policy",
+      "metric": "1 items",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-11",
+      "label": "Warren Buffett, Renowned Investor, Dies a…",
+      "metric": "▲ 9.0",
+      "delta": "hot"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-1",
+      "label": "NSA Advises Immediate Transition to Post-…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-2",
+      "label": "CellGemma – AI Model for Accelerating Can…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-3",
+      "label": "Google Launches Gemini 4 Live with Enhanc…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-4",
+      "label": "AWS Enables On-Premises Deployment of Ant…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-5",
+      "label": "Discovery Loop Secures $1.2B Funding to A…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    }
+  ],
+  "front_page": {
+    "lead_id": "story-11",
+    "left_ids": [
+      "story-12",
+      "story-13",
+      "story-14"
+    ],
+    "right_ids": [
+      "story-1",
+      "story-2"
+    ],
+    "spotlight_left_ids": [
+      "story-10",
+      "story-1",
+      "story-2",
+      "story-9"
+    ],
+    "spotlight_right_ids": [
+      "story-1",
+      "story-9",
+      "story-2",
+      "story-3"
+    ]
+  },
+  "sections": [
+    {
+      "code": "A2",
+      "dom_id": "sec-tech-news",
+      "profile_id": "tech-news",
+      "name": "Technology News",
+      "item_ids": [
+        "story-1",
+        "story-2",
+        "story-3",
+        "story-4",
+        "story-5",
+        "story-6",
+        "story-7",
+        "story-8",
+        "story-9"
+      ]
+    },
+    {
+      "code": "A3",
+      "dom_id": "sec-tech-blog",
+      "profile_id": "tech-blog",
+      "name": "Technology Blog",
+      "item_ids": [
+        "story-10"
+      ]
+    },
+    {
+      "code": "A4",
+      "dom_id": "sec-finance-news",
+      "profile_id": "finance-news",
+      "name": "Financial News",
+      "item_ids": [
+        "story-11",
+        "story-12",
+        "story-13",
+        "story-14",
+        "story-15"
+      ]
+    }
+  ],
+  "wire": [
+    {
+      "id": "wire-community",
+      "title": "COMMUNITY · HN & REDDIT",
+      "style": "numbered",
+      "item_ids": [
+        "story-1",
+        "story-2",
+        "story-9"
+      ]
+    },
+    {
+      "id": "wire-builders",
+      "title": "OPEN SOURCE, BLUESKY & X",
+      "style": "badged",
+      "item_ids": []
+    },
+    {
+      "id": "wire-editorial",
+      "title": "PAPERS, MEDIA & POLYMARKET",
+      "style": "kicker",
+      "item_ids": [
+        "story-3",
+        "story-4",
+        "story-5",
+        "story-6",
+        "story-7",
+        "story-8",
+        "story-10",
+        "story-11"
+      ]
+    }
+  ],
+  "source_breakdown": [
+    {
+      "source_type": "rss",
+      "label": "RSS Feed",
+      "count": 10,
+      "pct": 67
+    },
+    {
+      "source_type": "hackernews",
+      "label": "Hacker News",
+      "count": 3,
+      "pct": 20
+    },
+    {
+      "source_type": "telegram",
+      "label": "Telegram",
+      "count": 1,
+      "pct": 7
+    },
+    {
+      "source_type": "arxiv",
+      "label": "arXiv",
+      "count": 1,
+      "pct": 7
+    }
+  ],
+  "top_tags": [
+    {
+      "tag": "AI",
+      "count": 7
+    },
+    {
+      "tag": "technology",
+      "count": 3
+    },
+    {
+      "tag": "machine learning",
+      "count": 2
+    },
+    {
+      "tag": "Software Engineering",
+      "count": 2
+    },
+    {
+      "tag": "infrastructure",
+      "count": 2
+    },
+    {
+      "tag": "cryptography",
+      "count": 1
+    },
+    {
+      "tag": "quantum computing",
+      "count": 1
+    },
+    {
+      "tag": "cybersecurity",
+      "count": 1
+    },
+    {
+      "tag": "NSA",
+      "count": 1
+    },
+    {
+      "tag": "technology policy",
+      "count": 1
+    },
+    {
+      "tag": "cancer therapy",
+      "count": 1
+    },
+    {
+      "tag": "research",
+      "count": 1
+    },
+    {
+      "tag": "healthcare",
+      "count": 1
+    },
+    {
+      "tag": "Machine Learning",
+      "count": 1
+    },
+    {
+      "tag": "Technology News",
+      "count": 1
+    },
+    {
+      "tag": "AWS",
+      "count": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "story-1",
+      "item_id": "hackernews:story:50730738",
+      "rank": 1,
+      "group_index": 1,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+      "summary": "The NSA has recommended an immediate transition to post-quantum cryptography to protect against potential future threats from quantum computing. This advisory emphasizes the urgency for organizations to upgrade their cryptographic systems to ensure security in the face of evolving technological capabilities.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The NSA's advisory on transitioning to post-quantum cryptography is a significant development in cybersecurity, reflecting the urgency of adapting to potential future threats posed by quantum computing. This topic is highly relevant to software engineering and cryptography, and the community discussion indicates a substantive engagement with the implications of this shift.",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "domain": "nsa.gov",
+      "discussion_url": "https://news.ycombinator.com/item?id=50730738",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "intunderflow",
+      "author": "intunderflow",
+      "category": "AI News",
+      "published_at": "2026-12-02T15:52:27+00:00",
+      "time_display": "Dec 2 · 15:52",
+      "tags": [
+        "cryptography",
+        "quantum computing",
+        "cybersecurity",
+        "NSA",
+        "technology policy"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "The NSA has recommended an immediate transition to post-quantum cryptography to protect against potential future threats from quantum computing. This advisory emphasizes the urgency for organizations to upgrade their cryptographic systems to ensure security in the face of evolving technological capabilities.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on Post-Quantum Cryptography",
+          "content": "The NSA's recommendation for transitioning to post-quantum cryptography is part of a broader initiative to secure critical information against potential threats from quantum computing. This follows earlier discussions on the importance of post-quantum cryptography, which is designed to protect systems from being compromised by quantum computers, as highlighted by NSA Cybersecurity Director Rob Joyce.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "Organizations and developers must prioritize the implementation of post-quantum cryptographic algorithms to safeguard sensitive information, as adversaries may be collecting encrypted data now to decrypt later when quantum capabilities become available.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Discussion",
+          "content": "Some community members express skepticism about the immediate threat level, noting that while the NSA's language suggests urgency, it does not indicate that current cryptographic methods are immediately compromised. Others highlight the importance of transitioning to post-quantum cryptography to enhance security against future threats.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on Post-Quantum Cryptography",
+          "content": "The NSA's recommendation for transitioning to post-quantum cryptography is part of a broader initiative to secure critical information against potential threats from quantum computing. This follows earlier discussions on the importance of post-quantum cryptography, which is designed to protect systems from being compromised by quantum computers, as highlighted by NSA Cybersecurity Director Rob Joyce.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "Organizations and developers must prioritize the implementation of post-quantum cryptographic algorithms to safeguard sensitive information, as adversaries may be collecting encrypted data now to decrypt later when quantum capabilities become available.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Discussion",
+          "content": "Some community members express skepticism about the immediate threat level, noting that while the NSA's language suggests urgency, it does not indicate that current cryptographic methods are immediately compromised. Others highlight the importance of transitioning to post-quantum cryptography to enhance security against future threats.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "NSA releases Post - Quantum Cryptography recommendations",
+          "url": "https://intelligencecommunitynews.com/nsa-releases-post-quantum-cryptography-recommendations/",
+          "domain": "intelligencecommunitynews.com"
+        }
+      ],
+      "engagement": [
+        "557 pts",
+        "347 comments"
+      ],
+      "engagement_weight": 1301,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-2",
+      "item_id": "hackernews:story:50726701",
+      "rank": 2,
+      "group_index": 2,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "CellGemma – AI Model for Accelerating Cancer Therapy Discovery",
+      "summary": "CellGemma is a newly developed AI model designed to accelerate the discovery of new cancer therapies. This model aims to enhance the understanding of cellular interactions and therapeutic responses, although community discussions have raised concerns about its effectiveness compared to existing baselines and the assumptions underlying its methodology.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The development of CellGemma represents a significant advancement in the application of AI for cancer therapy discovery, with community discussions highlighting both its potential and limitations, indicating a valuable contribution to the field.",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "domain": "deepmind.google",
+      "discussion_url": "https://news.ycombinator.com/item?id=50726701",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "estebandalelr",
+      "author": "estebandalelr",
+      "category": "AI News",
+      "published_at": "2026-12-02T08:41:23+00:00",
+      "time_display": "Dec 2 · 08:41",
+      "tags": [
+        "AI",
+        "cancer therapy",
+        "machine learning",
+        "research",
+        "healthcare"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary of CellGemma's Development",
+          "content": "CellGemma is a newly developed AI model designed to accelerate the discovery of new cancer therapies. This model aims to enhance the understanding of cellular interactions and therapeutic responses, although community discussions have raised concerns about its effectiveness compared to existing baselines and the assumptions underlying its methodology.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on AI in Cancer Research",
+          "content": "The development of AI models for cancer therapy discovery has been an emerging trend, with various approaches attempting to leverage machine learning to predict therapeutic outcomes based on complex biological data. CellGemma represents a continuation of this trend, focusing on improving the predictive capabilities of AI in understanding cancer biology.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact on Cancer Research Community",
+          "content": "The introduction of CellGemma may lead to new insights in cancer therapy development, but skepticism remains regarding its practical effectiveness and the validity of its underlying assumptions, as highlighted by community feedback.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Perspectives on CellGemma",
+          "content": "Community members have expressed mixed feelings about CellGemma, with some praising its potential while others criticize its reliance on high-level abstractions and the need for deeper understanding of cellular mechanisms. This reflects a broader debate on the efficacy of AI models in complex biological research.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on AI in Cancer Research",
+          "content": "The development of AI models for cancer therapy discovery has been an emerging trend, with various approaches attempting to leverage machine learning to predict therapeutic outcomes based on complex biological data. CellGemma represents a continuation of this trend, focusing on improving the predictive capabilities of AI in understanding cancer biology.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact on Cancer Research Community",
+          "content": "The introduction of CellGemma may lead to new insights in cancer therapy development, but skepticism remains regarding its practical effectiveness and the validity of its underlying assumptions, as highlighted by community feedback.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Perspectives on CellGemma",
+          "content": "Community members have expressed mixed feelings about CellGemma, with some praising its potential while others criticize its reliance on high-level abstractions and the need for deeper understanding of cellular mechanisms. This reflects a broader debate on the efficacy of AI models in complex biological research.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [
+        "490 pts",
+        "103 comments"
+      ],
+      "engagement_weight": 746,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-3",
+      "item_id": "rss:www.techmeme.com_feed.xml:028685aad2b50ea3",
+      "rank": 3,
+      "group_index": 3,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Google Launches Gemini 4 Live with Enhanced Speed and Translation Features",
+      "summary": "Google has launched Gemini 4 Live, which is reported to be over three times faster than its predecessor, Gemini 3.8 Live. Additionally, Gemini 4 Live Translate significantly reduces initial translation latency by nearly 50%, enhancing real-time audio and video experiences.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The launch of Google Gemini 4 Live represents a significant advancement in AI model performance, particularly with claims of over three times the speed compared to its predecessor and substantial improvements in translation latency, which are crucial for real-time applications.",
+      "url": "https://www.techmeme.com/261202/p30#a261202p30",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI News",
+      "published_at": "2026-12-02T17:25:01+00:00",
+      "time_display": "Dec 2 · 17:25",
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "Software Engineering",
+        "Technology News"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary of Changes",
+          "content": "Google has launched Gemini 4 Live, which is reported to be over three times faster than its predecessor, Gemini 3.8 Live. Additionally, Gemini 4 Live Translate significantly reduces initial translation latency by nearly 50%, enhancing real-time audio and video experiences.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on Gemini Models",
+          "content": "Gemini 4 Live is the latest iteration in Google's Gemini model series, which focuses on enhancing AI performance and efficiency. Previous versions, such as Gemini 3.8 Live, set the groundwork for these advancements, particularly in real-time applications like translation and audio processing.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "User Impact",
+          "content": "The improvements in speed and translation latency are expected to benefit users requiring real-time communication and translation services, making applications more efficient and responsive.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on Gemini Models",
+          "content": "Gemini 4 Live is the latest iteration in Google's Gemini model series, which focuses on enhancing AI performance and efficiency. Previous versions, such as Gemini 3.8 Live, set the groundwork for these advancements, particularly in real-time applications like translation and audio processing.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "User Impact",
+          "content": "The improvements in speed and translation latency are expected to benefit users requiring real-time communication and translation services, making applications more efficient and responsive.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-4",
+      "item_id": "rss:www.techmeme.com_feed.xml:b105dca96d05d157",
+      "rank": 4,
+      "group_index": 4,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "AWS Enables On-Premises Deployment of Anthropic's Claude for Enterprises",
+      "summary": "AWS and Anthropic have announced that enterprise customers will now be able to run Anthropic's AI model, Claude, in their own data centers for the first time. This capability will be available through AWS' AI Factories and Bedrock, significantly enhancing AI accessibility for businesses that prefer to maintain control over their data infrastructure.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The announcement of AWS enabling enterprise customers to run Anthropic's Claude in their own data centers represents a significant development in the AI landscape, particularly for businesses looking to leverage AI capabilities while maintaining control over their data infrastructure.",
+      "url": "https://www.techmeme.com/261202/p26#a261202p26",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI News",
+      "published_at": "2026-12-02T16:15:00+00:00",
+      "time_display": "Dec 2 · 16:15",
+      "tags": [
+        "AWS",
+        "Anthropic",
+        "AI",
+        "Enterprise",
+        "Cloud Computing"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "AWS and Anthropic have announced that enterprise customers will now be able to run Anthropic's AI model, Claude, in their own data centers for the first time. This capability will be available through AWS' AI Factories and Bedrock, significantly enhancing AI accessibility for businesses that prefer to maintain control over their data infrastructure.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "This announcement was made during the AWS re:Invent conference, highlighting a shift in how enterprises can leverage AI technologies. Previously, AI models like Claude were primarily accessible through cloud-based solutions, limiting control for businesses over their data.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "This announcement was made during the AWS re:Invent conference, highlighting a shift in how enterprises can leverage AI technologies. Previously, AI models like Claude were primarily accessible through cloud-based solutions, limiting control for businesses over their data.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-5",
+      "item_id": "rss:www.techmeme.com_feed.xml:8d18eac6a48ad402",
+      "rank": 5,
+      "group_index": 5,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Discovery Loop Secures $1.2B Funding to Accelerate AI in Science",
+      "summary": "Jeff Dean's startup, Discovery Loop, also known as Disco Loop, has raised $1.2 billion in seed funding led by Radical. This funding aims to enhance scientific progress through artificial intelligence and has resulted in the hiring of 43 new staff members. Discovery Loop operates as a Public Benefit Corporation (PBC).",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The funding of $1.2 billion for Jeff Dean's Discovery Loop, aimed at accelerating scientific progress through AI, represents a significant development in the tech industry, particularly in the context of AI applications in research. The involvement of notable investors and the hiring of a substantial workforce indicate a strong commitment to innovation in this area.",
+      "url": "https://www.techmeme.com/261202/p24#a261202p24",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI News",
+      "published_at": "2026-12-02T15:28:55+00:00",
+      "time_display": "Dec 2 · 15:28",
+      "tags": [
+        "AI",
+        "Funding",
+        "Startup",
+        "Scientific Progress",
+        "Technology"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Funding Announcement",
+          "content": "Jeff Dean's startup, Discovery Loop, also known as Disco Loop, has raised $1.2 billion in seed funding led by Radical. This funding aims to enhance scientific progress through artificial intelligence and has resulted in the hiring of 43 new staff members. Discovery Loop operates as a Public Benefit Corporation (PBC).",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Startup Context",
+          "content": "Discovery Loop is focused on leveraging AI to accelerate advancements in scientific research. The significant funding indicates strong investor confidence in the potential impact of AI on scientific progress.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Startup Context",
+          "content": "Discovery Loop is focused on leveraging AI to accelerate advancements in scientific research. The significant funding indicates strong investor confidence in the potential impact of AI on scientific progress.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-6",
+      "item_id": "rss:www.techmeme.com_feed.xml:bf21641b041f6f00",
+      "rank": 6,
+      "group_index": 6,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Ora Raises $75M to Optimize Web Infrastructure for AI Agents",
+      "summary": "Ora has emerged from stealth mode with $75 million in funding, comprising seed and Series A rounds, and a post-money valuation of $435 million. This funding aims to enhance web infrastructure to better support AI agents, addressing the increasing demand for websites to facilitate advanced AI functionalities.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The emergence of Ora with significant funding to optimize web infrastructure for AI agents represents an important development in the technology sector, particularly as it addresses the growing need for websites to support advanced AI functionalities.",
+      "url": "https://www.techmeme.com/261202/p18#a261202p18",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI News",
+      "published_at": "2026-12-02T13:50:02+00:00",
+      "time_display": "Dec 2 · 13:50",
+      "tags": [
+        "AI",
+        "infrastructure",
+        "funding",
+        "technology",
+        "web development"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Funding Announcement",
+          "content": "Ora has emerged from stealth mode with $75 million in funding, comprising seed and Series A rounds, and a post-money valuation of $435 million. This funding aims to enhance web infrastructure to better support AI agents, addressing the increasing demand for websites to facilitate advanced AI functionalities.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Emerging Technology Needs",
+          "content": "The rise of AI agents necessitates significant changes in web infrastructure, as these agents require optimized environments to perform tasks effectively on behalf of users. Ora's focus on this area highlights a critical shift in technology requirements.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Emerging Technology Needs",
+          "content": "The rise of AI agents necessitates significant changes in web infrastructure, as these agents require optimized environments to perform tasks effectively on behalf of users. Ora's focus on this area highlights a critical shift in technology requirements.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-7",
+      "item_id": "rss:simonwillison.net_atom_everything_:3e0f5d5d0d5d64ac",
+      "rank": 7,
+      "group_index": 7,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Astral Releases ty 1.0 Type Checker for Python",
+      "summary": "Astral has released ty 1.0, a fast type checker for Python, now recommended for production use. This version has been adopted as the default type checker at OpenAI, achieving a median speedup of 24 times and a 73% reduction in peak memory usage during internal migration. Additionally, ty 1.0 includes built-in support for Django when the django-types package is installed.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The release of ty 1.0 as a fast type checker for Python, especially with its endorsement for production use and significant performance improvements at OpenAI, represents an important development in the Python ecosystem.",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "domain": "simonwillison.net",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "Simon Willison",
+      "author": "Simon Willison",
+      "category": "AI Tools",
+      "published_at": "2026-12-01T21:53:09+00:00",
+      "time_display": "Dec 1 · 21:53",
+      "tags": [
+        "Python",
+        "Type Checking",
+        "OpenAI",
+        "Django",
+        "Software Engineering"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Release Announcement",
+          "content": "Astral has released ty 1.0, a fast type checker for Python, now recommended for production use. This version has been adopted as the default type checker at OpenAI, achieving a median speedup of 24 times and a 73% reduction in peak memory usage during internal migration. Additionally, ty 1.0 includes built-in support for Django when the django-types package is installed.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Previous Developments",
+          "content": "Prior to this release, ty was in earlier development stages and had not yet been endorsed for production use. The significant performance improvements noted in this version mark a substantial advancement in type checking for Python applications.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "User Benefits",
+          "content": "Users and developers can expect enhanced performance and efficiency in their Python applications by adopting ty 1.0, particularly those working with large codebases or using Django.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Previous Developments",
+          "content": "Prior to this release, ty was in earlier development stages and had not yet been endorsed for production use. The significant performance improvements noted in this version mark a substantial advancement in type checking for Python applications.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "User Benefits",
+          "content": "Users and developers can expect enhanced performance and efficiency in their Python applications by adopting ty 1.0, particularly those working with large codebases or using Django.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-8",
+      "item_id": "telegram:zaihuapd:45512",
+      "rank": 8,
+      "group_index": 8,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Chinese Academy Achieves 1 Tbps Laser Communication Speed",
+      "summary": "Researchers from the Chinese Academy of Sciences have successfully conducted a laser communication experiment achieving a record downlink speed of 1 Tbps. This experiment, performed under challenging atmospheric conditions, demonstrated stable zero-error communication for hours with a transmission efficiency exceeding 95%. This advancement could significantly enhance satellite communication technologies and support the development of 6G networks.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article reports on a significant advancement in laser communication technology, achieving a record downlink speed of 1 Tbps under challenging atmospheric conditions, which could impact satellite communications and 6G networks.",
+      "url": "https://www.ithome.com/1/035/627.htm",
+      "domain": "ithome.com",
+      "discussion_url": null,
+      "source_type": "telegram",
+      "source_label": "Telegram",
+      "sub_source": "zaihuapd",
+      "author": "zaihuapd",
+      "category": "Tech Flash",
+      "published_at": "2026-12-02T10:40:09+00:00",
+      "time_display": "Dec 2 · 10:40",
+      "tags": [
+        "laser communication",
+        "satellite technology",
+        "6G",
+        "high-speed data transmission"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary of Laser Communication Breakthrough",
+          "content": "Researchers from the Chinese Academy of Sciences have successfully conducted a laser communication experiment achieving a record downlink speed of 1 Tbps. This experiment, performed under challenging atmospheric conditions, demonstrated stable zero-error communication for hours with a transmission efficiency exceeding 95%. This advancement could significantly enhance satellite communication technologies and support the development of 6G networks.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on Laser Communication Advances",
+          "content": "This achievement builds on previous advancements in laser communication technology, which have been explored for their potential to enhance data transmission speeds in satellite communications. The integration of laser and microwave technologies aims to address challenges in high-speed data backhaul, particularly for next-generation networks like 6G.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on Laser Communication Advances",
+          "content": "This achievement builds on previous advancements in laser communication technology, which have been explored for their potential to enhance data transmission speeds in satellite communications. The integration of laser and microwave technologies aims to address challenges in high-speed data backhaul, particularly for next-generation networks like 6G.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "China Reaches 1 Tbps Milestone in Satellite Laser Communication",
+          "url": "https://onebn.club/en/article/china-reaches-1-tbps-milestone-in-satellite-laser-communication",
+          "domain": "onebn.club"
+        }
+      ],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-9",
+      "item_id": "hackernews:story:50724017",
+      "rank": 9,
+      "group_index": 9,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Code-driven AI Illustrations Outperform Traditional Image Models",
+      "summary": "The article argues that code-driven AI illustrations provide greater utility compared to traditional image models, emphasizing their editability and adaptability for design purposes. This discussion has sparked a community debate regarding the effectiveness and quality of the outputs generated by these AI systems.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The discussion presents a significant debate on the utility of code-driven AI illustrations versus traditional image models, highlighting novel approaches and insights into AI's role in design and editing, which is relevant to software engineering and AI systems.",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "domain": "simonwillison.net",
+      "discussion_url": "https://news.ycombinator.com/item?id=50724017",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "gmays",
+      "author": "gmays",
+      "category": "AI News",
+      "published_at": "2026-12-02T01:56:11+00:00",
+      "time_display": "Dec 2 · 01:56",
+      "tags": [
+        "AI",
+        "software engineering",
+        "image processing",
+        "design tools"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary of Findings",
+          "content": "The article argues that code-driven AI illustrations provide greater utility compared to traditional image models, emphasizing their editability and adaptability for design purposes. This discussion has sparked a community debate regarding the effectiveness and quality of the outputs generated by these AI systems.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Context of the Discussion",
+          "content": "The rise of AI in design and image processing has led to various approaches, including code-driven methods that allow for more precise control over the generated content. This contrasts with traditional image models that may lack the same level of customization and interactivity.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Consequences for Users",
+          "content": "Users and developers in the design field may find code-driven AI illustrations more beneficial for creating tailored visual assets, potentially leading to a shift in how design tools are developed and utilized.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Perspectives",
+          "content": "Community members have expressed mixed opinions, with some highlighting the editability of code-driven outputs while others question the overall quality of the generated images. For instance, one commenter noted that while the results can be satisfactory, they may resemble typical AI-generated images seen in commercial settings.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Context of the Discussion",
+          "content": "The rise of AI in design and image processing has led to various approaches, including code-driven methods that allow for more precise control over the generated content. This contrasts with traditional image models that may lack the same level of customization and interactivity.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Consequences for Users",
+          "content": "Users and developers in the design field may find code-driven AI illustrations more beneficial for creating tailored visual assets, potentially leading to a shift in how design tools are developed and utilized.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Perspectives",
+          "content": "Community members have expressed mixed opinions, with some highlighting the editability of code-driven outputs while others question the overall quality of the generated images. For instance, one commenter noted that while the results can be satisfactory, they may resemble typical AI-generated images seen in commercial settings.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [
+        "415 pts",
+        "187 comments"
+      ],
+      "engagement_weight": 839,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-10",
+      "item_id": "arxiv:paper:2612.02447v1",
+      "rank": 10,
+      "group_index": 1,
+      "profile_id": "tech-blog",
+      "profile_name": "Technology Blog",
+      "title": "SpatialPaw: Fast, Lightweight Training-Free Agents for Spatial Reasoning",
+      "summary": "SpatialPaw introduces a training-free framework for efficient spatial reasoning in agents, demonstrating significant performance improvements over existing models.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article presents a novel framework, SpatialPaw, that addresses significant challenges in spatial reasoning for lightweight agents, providing substantial technical depth and evidence of its performance across benchmarks. It offers insights into optimizing multi-turn decoding and tool latency, which can be valuable for practitioners in the field.",
+      "url": "https://arxiv.org/abs/2612.02447v1",
+      "domain": "arxiv.org",
+      "discussion_url": null,
+      "source_type": "arxiv",
+      "source_label": "arXiv",
+      "sub_source": "arXiv (cs.CV)",
+      "author": "Minkyeong Jeon, Seokju Cho, Eunju Yang et al.",
+      "category": "AI Research",
+      "published_at": "2026-12-01T18:59:27+00:00",
+      "time_display": "Dec 1 · 18:59",
+      "tags": [
+        "spatial reasoning",
+        "machine learning",
+        "computer vision",
+        "AI agents"
+      ],
+      "blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Multi-step spatial agents excel in 3D and 4D reasoning by generating tool-calling code iteratively. However, this process incurs significant multi-turn decoding and tool latency, particularly affecting lightweight vision-language models (VLMs) due to issues like unrecovered code errors and repeated perception calls.",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "Solution",
+          "content": "SpatialPaw introduces a training-free framework that enhances spatial reasoning by offloading 3D computations from the VLM to external modules. Instead of generating code across multiple turns, it allows the VLM to directly answer questions using a compact text graph that summarizes the relevant 3D positions and motions of selected objects. This approach enables the VLM to prefill the necessary data just once and reuse the resulting key-value cache to generate multiple answers in parallel, significantly reducing redundant computations and inference latency. Remarkably, SpatialPaw generalizes across various model sizes, from 0.8B to 125B parameters, and with a 4B backbone, it outperforms both spatially fine-tuned models and traditional training-based agents, achieving speeds 2.7x to 7.1x faster. At 125B, it competes in accuracy with advanced multi-step agents while being up to 10.6x faster.",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "Takeaway",
+          "content": "SpatialPaw demonstrates that a training-free approach can significantly enhance the efficiency and performance of spatial reasoning in agents, making it a valuable advancement for lightweight models in AI applications.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Multi-step spatial agents excel in 3D and 4D reasoning by generating tool-calling code iteratively. However, this process incurs significant multi-turn decoding and tool latency, particularly affecting lightweight vision-language models (VLMs) due to issues like unrecovered code errors and repeated perception calls.",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "Solution",
+          "content": "SpatialPaw introduces a training-free framework that enhances spatial reasoning by offloading 3D computations from the VLM to external modules. Instead of generating code across multiple turns, it allows the VLM to directly answer questions using a compact text graph that summarizes the relevant 3D positions and motions of selected objects. This approach enables the VLM to prefill the necessary data just once and reuse the resulting key-value cache to generate multiple answers in parallel, significantly reducing redundant computations and inference latency. Remarkably, SpatialPaw generalizes across various model sizes, from 0.8B to 125B parameters, and with a 4B backbone, it outperforms both spatially fine-tuned models and traditional training-based agents, achieving speeds 2.7x to 7.1x faster. At 125B, it competes in accuracy with advanced multi-step agents while being up to 10.6x faster.",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "Takeaway",
+          "content": "SpatialPaw demonstrates that a training-free approach can significantly enhance the efficiency and performance of spatial reasoning in agents, making it a valuable advancement for lightweight models in AI applications.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-11",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=10000664:f3cd9ad0484f25bc",
+      "rank": 11,
+      "group_index": 1,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "Warren Buffett, Renowned Investor, Dies at 96",
+      "summary": "Warren Buffett, the influential investor and philanthropist, has died at age 96, as announced by Berkshire Hathaway. He leaves behind a personal fortune of approximately $160 billion.",
+      "score": 9.0,
+      "score_display": "9.0",
+      "reason": "Warren Buffett's death marks a significant event in the financial world, impacting Berkshire Hathaway and the broader investment community. His legacy as a leading investor and philanthropist has far-reaching implications for markets and economic thought.",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "CNBC Finance",
+      "author": "CNBC Finance",
+      "category": "Finance",
+      "published_at": "2026-12-02T01:10:27+00:00",
+      "time_display": "Dec 2 · 01:10",
+      "tags": [
+        "Warren Buffett",
+        "Berkshire Hathaway",
+        "investment",
+        "philanthropy",
+        "financial news"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Warren Buffett, the influential investor and philanthropist, has died at age 96, as announced by Berkshire Hathaway. He leaves behind a personal fortune of approximately $160 billion.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Buffett was the former chairman and CEO of Berkshire Hathaway, which he transformed into a major investment conglomerate, achieving a nearly 20% compounded annual return over six decades.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Buffett was the former chairman and CEO of Berkshire Hathaway, which he transformed into a major investment conglomerate, achieving a nearly 20% compounded annual return over six decades.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-12",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:6b7c70270d03ac34",
+      "rank": 12,
+      "group_index": 2,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "House Passes BAAJA Permitting Bill",
+      "summary": "The House of Representatives passed the Bipartisan American Affordability and Jobs Act (BAAJA) with a vote of 249-176, which aims to expedite energy infrastructure by overhauling environmental permitting laws. The bill now awaits President Trump's approval.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The passage of the BAAJA permitting bill represents a significant legislative change that could materially impact the energy and technology sectors, as well as broader economic conditions related to energy production and infrastructure development.",
+      "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "Tech Markets",
+      "published_at": "2026-12-01T23:04:20+00:00",
+      "time_display": "Dec 1 · 23:04",
+      "tags": [
+        "legislation",
+        "energy",
+        "technology",
+        "infrastructure",
+        "environment"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "The House of Representatives passed the Bipartisan American Affordability and Jobs Act (BAAJA) with a vote of 249-176, which aims to expedite energy infrastructure by overhauling environmental permitting laws. The bill now awaits President Trump's approval.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The BAAJA bill is designed to streamline the environmental review process for energy projects, which has been a significant barrier to infrastructure development in the past. It has garnered support from both the energy and technology sectors, while facing opposition from some Democrats and environmental groups.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The BAAJA bill is designed to streamline the environmental review process for energy projects, which has been a significant barrier to infrastructure development in the past. It has garnered support from both the energy and technology sectors, while facing opposition from some Democrats and environmental groups.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-13",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:2b5a29a64418e7c2",
+      "rank": 13,
+      "group_index": 3,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "SpaceX and CoreWeave Explore New Financing Strategies for AI Projects",
+      "summary": "SpaceX is utilizing a special purpose vehicle to issue $40.2 billion in securities for AI-related GPU leases, while CoreWeave is pursuing a $4.3 billion loan backed by AI chips. This indicates a shift in tech financing strategies away from traditional bonds.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses significant developments in AI financing, particularly the innovative financing strategies of SpaceX and CoreWeave, which could impact investors and the broader tech industry. It provides concrete figures and insights into market trends, making it materially useful.",
+      "url": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "Tech Markets",
+      "published_at": "2026-12-01T18:37:32+00:00",
+      "time_display": "Dec 1 · 18:37",
+      "tags": [
+        "AI Financing",
+        "SpaceX",
+        "CoreWeave",
+        "Debt Markets",
+        "Investment Strategies"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "SpaceX is utilizing a special purpose vehicle to issue $40.2 billion in securities for AI-related GPU leases, while CoreWeave is pursuing a $4.3 billion loan backed by AI chips. This indicates a shift in tech financing strategies away from traditional bonds.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "As companies ramp up AI investments, they are increasingly turning to structured financing options like asset-backed loans instead of relying solely on the corporate bond market, which has seen significant debt issuance.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "This shift in financing strategies may affect investors in the AI sector, as it could lead to increased leverage and higher yields on market debt due to the growing obligations of tech firms.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "As companies ramp up AI investments, they are increasingly turning to structured financing options like asset-backed loans instead of relying solely on the corporate bond market, which has seen significant debt issuance.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "This shift in financing strategies may affect investors in the AI sector, as it could lead to increased leverage and higher yields on market debt due to the growing obligations of tech firms.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-14",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=10000664:7e851e7c4c556dd6",
+      "rank": 14,
+      "group_index": 4,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "China to Restrict Exports of Humanoid Robots and Technology",
+      "summary": "Starting December 29, 2026, China will impose export restrictions on humanoid robots weighing at least 80 kilograms and related technology due to national security concerns, requiring companies to apply for export licenses.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses significant export restrictions imposed by China on humanoid robots and related technology, citing national security concerns. This policy change has implications for the robotics industry and international trade, making it relevant to a broad audience.",
+      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "CNBC Finance",
+      "author": "CNBC Finance",
+      "category": "Finance",
+      "published_at": "2026-12-02T13:11:42+00:00",
+      "time_display": "Dec 2 · 13:11",
+      "tags": [
+        "China",
+        "robotics",
+        "export controls",
+        "national security",
+        "technology"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Starting December 29, 2026, China will impose export restrictions on humanoid robots weighing at least 80 kilograms and related technology due to national security concerns, requiring companies to apply for export licenses.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "These restrictions follow earlier rules implemented in September that limit individuals from leaving China if they violate technology export controls, reflecting the government's efforts to regulate its growing humanoid robot industry.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The new export controls are expected to increase compliance costs for Chinese humanoid robot companies and may accelerate supply chain diversification in the robotics industry.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "These restrictions follow earlier rules implemented in September that limit individuals from leaving China if they violate technology export controls, reflecting the government's efforts to regulate its growing humanoid robot industry.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The new export controls are expected to increase compliance costs for Chinese humanoid robot companies and may accelerate supply chain diversification in the robotics industry.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-15",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=10000664:517ba79592f8a299",
+      "rank": 15,
+      "group_index": 5,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "Jensen Huang's Return to Nvidia Highlights U.S.-China AI Talent Competition",
+      "summary": "Jensen Huang's return as CEO of Nvidia on November 23, 2026, underscores the importance of tech talent in the U.S.-China AI race, as highlighted by Donald Trump's comments on protecting U.S. talent. This comes amid concerns that Chinese companies are closing the gap in AI talent acquisition.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses the implications of Jensen Huang's return to Nvidia in the context of the U.S.-China AI race, highlighting the importance of tech talent and the competitive landscape, which is relevant to the economy and technology sectors.",
+      "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "CNBC Finance",
+      "author": "CNBC Finance",
+      "category": "Finance",
+      "published_at": "2026-12-02T13:21:54+00:00",
+      "time_display": "Dec 2 · 13:21",
+      "tags": [
+        "AI",
+        "Nvidia",
+        "U.S.-China relations",
+        "tech talent",
+        "economy"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Jensen Huang's return as CEO of Nvidia on November 23, 2026, underscores the importance of tech talent in the U.S.-China AI race, as highlighted by Donald Trump's comments on protecting U.S. talent. This comes amid concerns that Chinese companies are closing the gap in AI talent acquisition.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Huang had resigned on November 12, 2026, following reports of personal controversies, which raised questions about his future at Nvidia and drew global attention to the U.S.-China tech competition. Research from the Carnegie Endowment indicates that China has surpassed the U.S. in global AI talent share within three years.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The heightened focus on tech talent may lead to increased competition for skilled AI engineers, affecting hiring practices and salary structures in both the U.S. and China.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Huang had resigned on November 12, 2026, following reports of personal controversies, which raised questions about his future at Nvidia and drew global attention to the U.S.-China tech competition. Research from the Carnegie Endowment indicates that China has surpassed the U.S. in global AI talent share within three years.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The heightened focus on tech talent may lead to increased competition for skilled AI engineers, affecting hiring practices and salary structures in both the U.S. and China.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    }
+  ],
+  "editorial": {
+    "headline": "The Future of Technology Amidst Financial Shifts and Security Concerns",
+    "body": "The recent death of Warren Buffett, a symbol of traditional investment wisdom, coincides with a pivotal moment in technology financing. As companies like SpaceX and CoreWeave pivot towards unconventional financing strategies for AI projects, it raises questions about the sustainability of these emerging technologies and their reliance on volatile funding sources. Meanwhile, the NSA's urgent call for a transition to post-quantum cryptography highlights the growing security concerns in an era where technological advancements can outpace regulatory frameworks.\n\nThese developments signify a landscape where financial acumen and technological innovation must align more than ever. As the tech sector races to keep up with advancements like AI and quantum computing, the need for robust security measures becomes paramount. The tension between rapid technological evolution and the security of investments, both financial and intellectual, will shape the future of innovation, demanding a new breed of investors who can navigate these complexities with foresight and agility.",
+    "story_ids": [
+      "story-11",
+      "story-1",
+      "story-13"
+    ]
+  }
+}
