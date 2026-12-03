@@ -1,0 +1,1383 @@
+{
+  "meta": {
+    "title": "Horizon Daily",
+    "overline": "AI-CURATED BROADSHEET EDITION",
+    "subtitle": "Just enjoy the news — Horizon gathers, ranks, deduplicates, and enriches your daily signal.",
+    "edition_label": "HORIZON · GLOBAL TECH & SIGNAL",
+    "date": "2026-12-03",
+    "date_display": "Thursday, December 3, 2026",
+    "updated_at": "21:57 UTC",
+    "language": "en",
+    "lang_key": "en",
+    "total_fetched": 92,
+    "selected_count": 14,
+    "avg_score": 7.7,
+    "top_score": 8.0,
+    "drop_rate": 85,
+    "source_count": 2,
+    "profile_count": 2,
+    "wire_code": "A4",
+    "index_code": "A5"
+  },
+  "ticker": [
+    {
+      "kind": "tag",
+      "label": "#open source",
+      "tag": "open source",
+      "metric": "5 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#AI",
+      "tag": "AI",
+      "metric": "5 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#machine learning",
+      "tag": "machine learning",
+      "metric": "3 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#software engineering",
+      "tag": "software engineering",
+      "metric": "3 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#cryptography",
+      "tag": "cryptography",
+      "metric": "3 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#artificial intelligence",
+      "tag": "artificial intelligence",
+      "metric": "2 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#community discussion",
+      "tag": "community discussion",
+      "metric": "2 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#national security",
+      "tag": "national security",
+      "metric": "2 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#post-quantum",
+      "tag": "post-quantum",
+      "metric": "2 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#security",
+      "tag": "security",
+      "metric": "2 items",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-1",
+      "label": "MiniMax-M4: New Multimodal Mixture-of-Exp…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-2",
+      "label": "misa77 Compression Algorithm Claims Up to…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-3",
+      "label": "NSA Requests OpenAI and Anthropic to Paus…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-4",
+      "label": "Cognition AI Inc. Raises Over $3B, Valuat…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-5",
+      "label": "Google Releases MedGemma 2 for Health AI…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-6",
+      "label": "Matthew Prince Urges Transition to Post-Q…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    }
+  ],
+  "front_page": {
+    "lead_id": "story-1",
+    "left_ids": [
+      "story-2",
+      "story-3",
+      "story-4"
+    ],
+    "right_ids": [
+      "story-10",
+      "story-11"
+    ],
+    "spotlight_left_ids": [
+      "story-2",
+      "story-7",
+      "story-8",
+      "story-9"
+    ],
+    "spotlight_right_ids": [
+      "story-9",
+      "story-7",
+      "story-2",
+      "story-8"
+    ]
+  },
+  "sections": [
+    {
+      "code": "A2",
+      "dom_id": "sec-tech-news",
+      "profile_id": "tech-news",
+      "name": "Technology News",
+      "item_ids": [
+        "story-1",
+        "story-2",
+        "story-3",
+        "story-4",
+        "story-5",
+        "story-6",
+        "story-7",
+        "story-8",
+        "story-9"
+      ]
+    },
+    {
+      "code": "A3",
+      "dom_id": "sec-finance-news",
+      "profile_id": "finance-news",
+      "name": "Financial News",
+      "item_ids": [
+        "story-10",
+        "story-11",
+        "story-12",
+        "story-13",
+        "story-14"
+      ]
+    }
+  ],
+  "wire": [
+    {
+      "id": "wire-community",
+      "title": "COMMUNITY · HN & REDDIT",
+      "style": "numbered",
+      "item_ids": [
+        "story-1",
+        "story-2",
+        "story-7",
+        "story-8",
+        "story-9"
+      ]
+    },
+    {
+      "id": "wire-builders",
+      "title": "OPEN SOURCE, BLUESKY & X",
+      "style": "badged",
+      "item_ids": []
+    },
+    {
+      "id": "wire-editorial",
+      "title": "PAPERS, MEDIA & POLYMARKET",
+      "style": "kicker",
+      "item_ids": [
+        "story-3",
+        "story-4",
+        "story-5",
+        "story-6",
+        "story-10",
+        "story-11",
+        "story-12",
+        "story-13"
+      ]
+    }
+  ],
+  "source_breakdown": [
+    {
+      "source_type": "rss",
+      "label": "RSS Feed",
+      "count": 9,
+      "pct": 64
+    },
+    {
+      "source_type": "hackernews",
+      "label": "Hacker News",
+      "count": 5,
+      "pct": 36
+    }
+  ],
+  "top_tags": [
+    {
+      "tag": "open source",
+      "count": 5
+    },
+    {
+      "tag": "AI",
+      "count": 5
+    },
+    {
+      "tag": "machine learning",
+      "count": 3
+    },
+    {
+      "tag": "software engineering",
+      "count": 3
+    },
+    {
+      "tag": "cryptography",
+      "count": 3
+    },
+    {
+      "tag": "artificial intelligence",
+      "count": 2
+    },
+    {
+      "tag": "community discussion",
+      "count": 2
+    },
+    {
+      "tag": "national security",
+      "count": 2
+    },
+    {
+      "tag": "post-quantum",
+      "count": 2
+    },
+    {
+      "tag": "security",
+      "count": 2
+    },
+    {
+      "tag": "Nvidia",
+      "count": 2
+    },
+    {
+      "tag": "Mixture-of-Experts",
+      "count": 1
+    },
+    {
+      "tag": "hardware",
+      "count": 1
+    },
+    {
+      "tag": "compression",
+      "count": 1
+    },
+    {
+      "tag": "performance",
+      "count": 1
+    },
+    {
+      "tag": "OpenAI",
+      "count": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "story-1",
+      "item_id": "hackernews:story:50747624",
+      "rank": 1,
+      "group_index": 1,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "MiniMax-M4: New Multimodal Mixture-of-Experts Model with 2.74 Trillion Parameters",
+      "summary": "MiniMax-M4 is a newly released multimodal Mixture-of-Experts (MoE) model featuring 2.74 trillion parameters and a context window of 1 million tokens. It achieves a decoding throughput of 1589 transactions per second (TPS) on Huawei's Ascend 950DT chip, outperforming smaller open-source models running on NVIDIA's GB300. The model's weights have not yet been disclosed.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The MiniMax-M4 model represents a significant development in the field of multimodal machine learning, showcasing impressive performance metrics and cost efficiency on domestic hardware, which could influence future AI deployments and hardware choices.",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "domain": "github.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50747624",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "cmrdporcupine",
+      "author": "cmrdporcupine",
+      "category": "AI News",
+      "published_at": "2026-12-03T15:52:34+00:00",
+      "time_display": "Dec 3 · 15:52",
+      "tags": [
+        "machine learning",
+        "artificial intelligence",
+        "open source",
+        "Mixture-of-Experts",
+        "hardware"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary of MiniMax-M4",
+          "content": "MiniMax-M4 is a newly released multimodal Mixture-of-Experts (MoE) model featuring 2.74 trillion parameters and a context window of 1 million tokens. It achieves a decoding throughput of 1589 transactions per second (TPS) on Huawei's Ascend 950DT chip, outperforming smaller open-source models running on NVIDIA's GB300. The model's weights have not yet been disclosed.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on MiniMax-M4",
+          "content": "MiniMax-M4 is a new multimodal Mixture-of-Experts (MoE) model that features 2.74 trillion total parameters and can activate 66 billion parameters per token, with a context window of 1 million tokens. This model builds on previous iterations in the MiniMax series, such as MiniMax-M3.1, which had significantly fewer parameters and capabilities.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact on AI Deployments",
+          "content": "The impressive performance of MiniMax-M4 on Huawei hardware may encourage developers and organizations to adopt domestic chips for AI applications, potentially shifting hardware preferences in the industry.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Reactions",
+          "content": "Community members have expressed excitement over MiniMax-M4's cost efficiency on Huawei chips, noting its superior throughput compared to NVIDIA's offerings. However, some users remain cautious based on past experiences with earlier versions of the model.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on MiniMax-M4",
+          "content": "MiniMax-M4 is a new multimodal Mixture-of-Experts (MoE) model that features 2.74 trillion total parameters and can activate 66 billion parameters per token, with a context window of 1 million tokens. This model builds on previous iterations in the MiniMax series, such as MiniMax-M3.1, which had significantly fewer parameters and capabilities.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact on AI Deployments",
+          "content": "The impressive performance of MiniMax-M4 on Huawei hardware may encourage developers and organizations to adopt domestic chips for AI applications, potentially shifting hardware preferences in the industry.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Reactions",
+          "content": "Community members have expressed excitement over MiniMax-M4's cost efficiency on Huawei chips, noting its superior throughput compared to NVIDIA's offerings. However, some users remain cautious based on past experiences with earlier versions of the model.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "GitHub - MiniMax-AI/ MiniMax - M 4 · GitHub",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "domain": "github.com"
+        },
+        {
+          "id": "tool-1-2",
+          "title": "MiniMax M 4 - API Pricing & Providers | OpenRouter",
+          "url": "https://openrouter.ai/minimax/minimax-m4",
+          "domain": "openrouter.ai"
+        }
+      ],
+      "engagement": [
+        "347 pts",
+        "119 comments"
+      ],
+      "engagement_weight": 635,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-2",
+      "item_id": "hackernews:story:50742379",
+      "rank": 2,
+      "group_index": 2,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "misa77 Compression Algorithm Claims Up to 3x Faster Decompression than zstd",
+      "summary": "The misa77 compression algorithm claims to achieve up to 3x faster decompression speeds compared to zstd, a popular compression method. This announcement has generated significant interest within the community, leading to discussions about its performance and potential applications.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The announcement of misa77 presents a significant improvement in decompression speed compared to zstd, which is a widely used compression algorithm. The community engagement indicates a strong interest and ongoing discussion about its performance and potential applications, suggesting it is a valuable development in the field of data compression.",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "domain": "github.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50742379",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "nonadhocproblem",
+      "author": "nonadhocproblem",
+      "category": "AI News",
+      "published_at": "2026-12-03T08:07:51+00:00",
+      "time_display": "Dec 3 · 08:07",
+      "tags": [
+        "compression",
+        "software engineering",
+        "open source",
+        "performance",
+        "community discussion"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "The misa77 compression algorithm claims to achieve up to 3x faster decompression speeds compared to zstd, a popular compression method. This announcement has generated significant interest within the community, leading to discussions about its performance and potential applications.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Zstd is a widely used compression algorithm known for its balance of speed and compression ratio. The introduction of misa77 suggests advancements in the field of data compression, particularly in decompression efficiency.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "If misa77's claims are validated, it could lead to faster data processing and reduced latency in applications that rely on decompression, benefiting developers and organizations that handle large datasets.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Discussion",
+          "content": "Community members have expressed varying experiences and opinions, with some noting that while misa77 offers speed improvements, other algorithms may outperform it in compression speed. Discussions also highlight the importance of implementation language and optimization in achieving better performance.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Zstd is a widely used compression algorithm known for its balance of speed and compression ratio. The introduction of misa77 suggests advancements in the field of data compression, particularly in decompression efficiency.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "If misa77's claims are validated, it could lead to faster data processing and reduced latency in applications that rely on decompression, benefiting developers and organizations that handle large datasets.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Discussion",
+          "content": "Community members have expressed varying experiences and opinions, with some noting that while misa77 offers speed improvements, other algorithms may outperform it in compression speed. Discussions also highlight the importance of implementation language and optimization in achieving better performance.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [
+        "241 pts",
+        "74 comments"
+      ],
+      "engagement_weight": 439,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-3",
+      "item_id": "rss:www.techmeme.com_feed.xml:b477e412a28395ad",
+      "rank": 3,
+      "group_index": 3,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "NSA Requests OpenAI and Anthropic to Pause Cryptography Research",
+      "summary": "The NSA has reportedly requested OpenAI and Anthropic to pause their cryptography research and limit further work to a small team that will coordinate closely with the agency. This request underscores significant concerns regarding the intersection of artificial intelligence and national security, particularly in the context of cryptographic practices.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The request from the NSA to OpenAI and Anthropic to pause cryptography research indicates a significant intersection of national security and AI development, which could have profound implications for the technology industry and cryptography practices.",
+      "url": "https://www.techmeme.com/261203/p57#a261203p57",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI News",
+      "published_at": "2026-12-03T19:50:01+00:00",
+      "time_display": "Dec 3 · 19:50",
+      "tags": [
+        "cryptography",
+        "AI",
+        "national security",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "The NSA has reportedly requested OpenAI and Anthropic to pause their cryptography research and limit further work to a small team that will coordinate closely with the agency. This request underscores significant concerns regarding the intersection of artificial intelligence and national security, particularly in the context of cryptographic practices.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on NSA's Request",
+          "content": "The NSA's request for OpenAI and Anthropic to pause cryptography research comes amid concerns about AI's potential impact on cryptographic systems. This follows a joint warning from the NSA, CISA, and ONCD regarding AI-discovered vulnerabilities in certain cryptographic methods, particularly related to structured lattices, and a recent push for a transition to post-quantum cryptography.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "This pause in cryptography research could hinder advancements in AI-driven cryptographic technologies, potentially affecting the broader technology industry and its approach to security.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on NSA's Request",
+          "content": "The NSA's request for OpenAI and Anthropic to pause cryptography research comes amid concerns about AI's potential impact on cryptographic systems. This follows a joint warning from the NSA, CISA, and ONCD regarding AI-discovered vulnerabilities in certain cryptographic methods, particularly related to structured lattices, and a recent push for a transition to post-quantum cryptography.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "This pause in cryptography research could hinder advancements in AI-driven cryptographic technologies, potentially affecting the broader technology industry and its approach to security.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "NSA reportedly asks OpenAI and Anthropic to pause cryptography…",
+          "url": "https://letsdatascience.com/news/nsa-reportedly-asks-openai-and-anthropic-to-pause-cryptograp-b09e1fe0",
+          "domain": "letsdatascience.com"
+        },
+        {
+          "id": "tool-1-2",
+          "title": "NYT: NSA Quietly Asked OpenAI and Anthropic to Pause ...",
+          "url": "https://aiweekly.co/alerts/nyt-nsa-quietly-asked-openai-and-anthropic-to-pause-cryptography-research-route",
+          "domain": "aiweekly.co"
+        }
+      ],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-4",
+      "item_id": "rss:www.techmeme.com_feed.xml:bba26de29b682b43",
+      "rank": 4,
+      "group_index": 4,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Cognition AI Inc. Raises Over $3B, Valuation Hits $78B",
+      "summary": "Cognition AI Inc. has successfully raised over $3 billion, resulting in a valuation of $78 billion, a significant increase from $26 billion in May and $48 billion in September. Additionally, the company's revenue run rate has surged from $900 million in September to over $1.4 billion, indicating robust growth in the AI coding sector.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The significant funding round and valuation increase for Cognition AI Inc. indicates a high level of investor confidence and potential impact in the AI sector, making it a noteworthy development for those interested in technology and software engineering.",
+      "url": "https://www.techmeme.com/261203/p54#a261203p54",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI News",
+      "published_at": "2026-12-03T19:00:49+00:00",
+      "time_display": "Dec 3 · 19:00",
+      "tags": [
+        "artificial intelligence",
+        "funding",
+        "technology industry",
+        "software engineering"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Funding and Valuation Update",
+          "content": "Cognition AI Inc. has successfully raised over $3 billion, resulting in a valuation of $78 billion, a significant increase from $26 billion in May and $48 billion in September. Additionally, the company's revenue run rate has surged from $900 million in September to over $1.4 billion, indicating robust growth in the AI coding sector.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Funding and Valuation Growth",
+          "content": "Cognition AI Inc. has seen rapid growth in its valuation and revenue run rate over the past few months. In May, the company was valued at $26 billion, which increased to $48 billion by September, and now stands at $78 billion following a recent funding round of over $3 billion. Additionally, its revenue run rate has surged from $900 million in September to over $1.4 billion.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Funding and Valuation Growth",
+          "content": "Cognition AI Inc. has seen rapid growth in its valuation and revenue run rate over the past few months. In May, the company was valued at $26 billion, which increased to $48 billion by September, and now stands at $78 billion following a recent funding round of over $3 billion. Additionally, its revenue run rate has surged from $900 million in September to over $1.4 billion.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-5",
+      "item_id": "rss:www.techmeme.com_feed.xml:1de8a51c64f7423d",
+      "rank": 5,
+      "group_index": 5,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Google Releases MedGemma 2 for Health AI Developers",
+      "summary": "Google has released MedGemma 2, an open model for health AI developers, built on Gemma 4. This new version features native medical tool calling and grounding, available in 26B MoE and E4B sizes, enhancing the development of adaptable clinical tools for querying patient histories.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The release of MedGemma 2 represents a significant advancement in health AI, providing developers with an open model that enhances the capabilities of clinical tools, which is of high relevance to the software engineering and AI community.",
+      "url": "https://www.techmeme.com/261203/p53#a261203p53",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI News",
+      "published_at": "2026-12-03T18:45:01+00:00",
+      "time_display": "Dec 3 · 18:45",
+      "tags": [
+        "health AI",
+        "open source",
+        "software engineering",
+        "machine learning",
+        "Google"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Google has released MedGemma 2, an open model for health AI developers, built on Gemma 4. This new version features native medical tool calling and grounding, available in 26B MoE and E4B sizes, enhancing the development of adaptable clinical tools for querying patient histories.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "MedGemma 2 builds on the previous Gemma 4 model, which laid the groundwork for health AI applications. This release aims to provide developers with more robust tools for creating clinical applications that can interact with medical data effectively.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The introduction of MedGemma 2 allows health AI developers to create more sophisticated clinical tools, potentially improving patient care through better data accessibility and interaction.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "MedGemma 2 builds on the previous Gemma 4 model, which laid the groundwork for health AI applications. This release aims to provide developers with more robust tools for creating clinical applications that can interact with medical data effectively.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The introduction of MedGemma 2 allows health AI developers to create more sophisticated clinical tools, potentially improving patient care through better data accessibility and interaction.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-6",
+      "item_id": "rss:simonwillison.net_atom_everything_:992686e9c7cda3b9",
+      "rank": 6,
+      "group_index": 6,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Matthew Prince Urges Transition to Post-Quantum Cryptography Standards",
+      "summary": "Matthew Prince, CEO of Cloudflare, has highlighted the urgent need for transitioning encrypted systems to post-quantum cryptography standards, citing potential threats from advancements in AI and quantum computing. This call comes in the context of a joint statement from major tech companies including Amazon, Apple, Google, and Microsoft, emphasizing the importance of updating encryption methods to safeguard against future vulnerabilities.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The content discusses a significant and urgent transition to post-quantum cryptography, which is highly relevant to software engineering and AI systems, particularly in the context of security and encryption. The involvement of major industry players adds to its importance.",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "domain": "simonwillison.net",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "Simon Willison",
+      "author": "Simon Willison",
+      "category": "AI Tools",
+      "published_at": "2026-12-03T05:06:41+00:00",
+      "time_display": "Dec 3 · 05:06",
+      "tags": [
+        "encryption",
+        "post-quantum",
+        "AI",
+        "cloud computing",
+        "security"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Urgent Call for Post-Quantum Cryptography",
+          "content": "Matthew Prince, CEO of Cloudflare, has highlighted the urgent need for transitioning encrypted systems to post-quantum cryptography standards, citing potential threats from advancements in AI and quantum computing. This call comes in the context of a joint statement from major tech companies including Amazon, Apple, Google, and Microsoft, emphasizing the importance of updating encryption methods to safeguard against future vulnerabilities.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on Post-Quantum Cryptography",
+          "content": "In August 2024, the National Institute of Standards and Technology (NIST) released post-quantum cryptography (PQC) standards designed to resist attacks from future quantum computers. These standards are crucial for transitioning existing cryptographic systems to ensure security against emerging threats posed by advancements in quantum computing and artificial intelligence. Matthew Prince's comments highlight the urgency of this transition as major industry players recognize the potential vulnerabilities in current encryption methods.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on Post-Quantum Cryptography",
+          "content": "In August 2024, the National Institute of Standards and Technology (NIST) released post-quantum cryptography (PQC) standards designed to resist attacks from future quantum computers. These standards are crucial for transitioning existing cryptographic systems to ensure security against emerging threats posed by advancements in quantum computing and artificial intelligence. Matthew Prince's comments highlight the urgency of this transition as major industry players recognize the potential vulnerabilities in current encryption methods.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-2",
+          "title": "Transition to PQC Standards | NIST IR 8547 | CSRC",
+          "url": "https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547",
+          "domain": "csrc.nist.gov"
+        }
+      ],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-7",
+      "item_id": "hackernews:story:50749376",
+      "rank": 7,
+      "group_index": 7,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Prelude 9B Open European Model Released",
+      "summary": "The Prelude 9B open European model has been released, marking a significant advancement in open-source AI development. This model includes the base model, pre-anneal and post-anneal checkpoints, training data, configuration, and evaluation results, all available under the Apache 2.0 license. This initiative aims to enhance transparency and accessibility in AI model training, contributing to discussions on technological sovereignty in Europe.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The announcement of the Prelude 9B open European model represents an important development in the open-source LLM space, providing transparency and accessibility in AI model training, which is relevant to ongoing discussions about technological sovereignty in Europe.",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "domain": "openeurollm.eu",
+      "discussion_url": "https://news.ycombinator.com/item?id=50749376",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "magru",
+      "author": "magru",
+      "category": "AI News",
+      "published_at": "2026-12-03T17:32:51+00:00",
+      "time_display": "Dec 3 · 17:32",
+      "tags": [
+        "open source",
+        "AI",
+        "LLM",
+        "European technology",
+        "community engagement"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Release Announcement",
+          "content": "The Prelude 9B open European model has been released, marking a significant advancement in open-source AI development. This model includes the base model, pre-anneal and post-anneal checkpoints, training data, configuration, and evaluation results, all available under the Apache 2.0 license. This initiative aims to enhance transparency and accessibility in AI model training, contributing to discussions on technological sovereignty in Europe.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on Prelude 9B",
+          "content": "The Prelude 9B model is the first open-source large language model (LLM) developed by OpenEuroLLM, built on the Leonardo framework. This release includes comprehensive resources such as the base model, training data, configuration, and evaluation results, all made available under the Apache 2.0 license, promoting transparency and accessibility in AI development.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "User Impact",
+          "content": "The release of Prelude 9B provides developers and researchers in Europe with a fully open-source LLM, enabling them to engage in AI development without the constraints of proprietary models, thus fostering innovation and collaboration in the region.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Reactions",
+          "content": "Community members expressed excitement about the release, noting its potential for fostering technological sovereignty in Europe. However, some voiced skepticism regarding the motivations behind the project, suggesting that access to European funding might be a driving factor.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on Prelude 9B",
+          "content": "The Prelude 9B model is the first open-source large language model (LLM) developed by OpenEuroLLM, built on the Leonardo framework. This release includes comprehensive resources such as the base model, training data, configuration, and evaluation results, all made available under the Apache 2.0 license, promoting transparency and accessibility in AI development.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "User Impact",
+          "content": "The release of Prelude 9B provides developers and researchers in Europe with a fully open-source LLM, enabling them to engage in AI development without the constraints of proprietary models, thus fostering innovation and collaboration in the region.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Reactions",
+          "content": "Community members expressed excitement about the release, noting its potential for fostering technological sovereignty in Europe. However, some voiced skepticism regarding the motivations behind the project, suggesting that access to European funding might be a driving factor.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Prelude 9 B : the first open model from OpenEuroLLM... | OpenEuroLLM",
+          "url": "https://openeurollm.eu/blog/prelude-announcement",
+          "domain": "openeurollm.eu"
+        }
+      ],
+      "engagement": [
+        "587 pts",
+        "143 comments"
+      ],
+      "engagement_weight": 923,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-8",
+      "item_id": "hackernews:story:50750276",
+      "rank": 8,
+      "group_index": 8,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Tailscale v1.106 Introduces Post-Quantum Key Exchange",
+      "summary": "Tailscale v1.106 has introduced post-quantum key exchange to enhance security against future quantum threats in cryptographic protocols. This update aims to improve the resilience of key exchanges, although it does not provide quantum resistance across all security properties of the existing protocols. The new feature is now available to users of Tailscale.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The introduction of post-quantum key exchange in Tailscale represents an important development in cryptographic protocols, particularly in the context of preparing for future quantum threats. The community discussion reflects a mix of technical interest and skepticism, indicating that while the topic is relevant and valuable, it may not be groundbreaking.",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "domain": "tailscale.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50750276",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "tatersolid",
+      "author": "tatersolid",
+      "category": "AI News",
+      "published_at": "2026-12-03T18:29:02+00:00",
+      "time_display": "Dec 3 · 18:29",
+      "tags": [
+        "cryptography",
+        "post-quantum",
+        "Tailscale",
+        "key exchange",
+        "security"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Tailscale v1.106 has introduced post-quantum key exchange to enhance security against future quantum threats in cryptographic protocols. This update aims to improve the resilience of key exchanges, although it does not provide quantum resistance across all security properties of the existing protocols. The new feature is now available to users of Tailscale.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Understanding Post-Quantum Cryptography",
+          "content": "Post-quantum cryptography involves developing cryptographic algorithms that are believed to be secure against potential attacks from quantum computers. This field is gaining importance as quantum computing technology advances, posing a threat to traditional cryptographic methods that rely on mathematical problems that quantum computers could solve efficiently.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "Users of Tailscale can now benefit from enhanced security in key exchanges, preparing their systems for potential future quantum computing threats. However, they should be aware that this update does not fully address all aspects of quantum resistance in the existing protocol framework.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Discussion",
+          "content": "Community members expressed a mix of technical interest and skepticism regarding the significance of post-quantum key exchange. Some noted the potential vulnerabilities and the ongoing challenges in transitioning to quantum-resistant protocols, while others praised Tailscale for its ease of use compared to traditional solutions like WireGuard.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Understanding Post-Quantum Cryptography",
+          "content": "Post-quantum cryptography involves developing cryptographic algorithms that are believed to be secure against potential attacks from quantum computers. This field is gaining importance as quantum computing technology advances, posing a threat to traditional cryptographic methods that rely on mathematical problems that quantum computers could solve efficiently.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "Users of Tailscale can now benefit from enhanced security in key exchanges, preparing their systems for potential future quantum computing threats. However, they should be aware that this update does not fully address all aspects of quantum resistance in the existing protocol framework.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Discussion",
+          "content": "Community members expressed a mix of technical interest and skepticism regarding the significance of post-quantum key exchange. Some noted the potential vulnerabilities and the ongoing challenges in transitioning to quantum-resistant protocols, while others praised Tailscale for its ease of use compared to traditional solutions like WireGuard.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Post - quantum cryptography - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography",
+          "domain": "en.wikipedia.org"
+        }
+      ],
+      "engagement": [
+        "196 pts",
+        "31 comments"
+      ],
+      "engagement_weight": 308,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-9",
+      "item_id": "hackernews:story:50748168",
+      "rank": 9,
+      "group_index": 9,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Performance Gap Between Open-Weight and Proprietary AI Models",
+      "summary": "The article discusses the performance gap between open-weight AI models and proprietary models, highlighting that open-weight models are closing the gap despite facing challenges such as limited resources and information asymmetry. This analysis has generated significant community discussion regarding the implications of this competition for the future of AI development.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses the competitive landscape of open-weight models in AI, highlighting their performance relative to proprietary counterparts. This topic is relevant and timely for readers interested in AI and software engineering, and the community discussion reflects significant engagement and diverse perspectives.",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "domain": "sebastianraschka.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50748168",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "ModelForge",
+      "author": "ModelForge",
+      "category": "AI News",
+      "published_at": "2026-12-03T16:22:57+00:00",
+      "time_display": "Dec 3 · 16:22",
+      "tags": [
+        "AI",
+        "open source",
+        "machine learning",
+        "community discussion"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary of Findings",
+          "content": "The article discusses the performance gap between open-weight AI models and proprietary models, highlighting that open-weight models are closing the gap despite facing challenges such as limited resources and information asymmetry. This analysis has generated significant community discussion regarding the implications of this competition for the future of AI development.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Context of Open-Weight Models",
+          "content": "Open-weight models are AI systems whose parameters are publicly available, allowing for broader access and collaboration compared to proprietary models, which are developed and controlled by private companies. The competitive landscape between these two types of models has become increasingly relevant as advancements in AI continue.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Consequences for AI Development",
+          "content": "The ongoing competition between open-weight and proprietary models may lead to accelerated innovation in AI, as developers and researchers leverage open-source advancements to enhance their proprietary offerings, potentially benefiting a wider range of users and applications.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Perspectives",
+          "content": "Community members have expressed diverse opinions, with some arguing that the focus on benchmark comparisons can detract from practical applications of older models, while others highlight the rapid advancements in proprietary models that may not yet be reflected in open-weight counterparts.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Context of Open-Weight Models",
+          "content": "Open-weight models are AI systems whose parameters are publicly available, allowing for broader access and collaboration compared to proprietary models, which are developed and controlled by private companies. The competitive landscape between these two types of models has become increasingly relevant as advancements in AI continue.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Consequences for AI Development",
+          "content": "The ongoing competition between open-weight and proprietary models may lead to accelerated innovation in AI, as developers and researchers leverage open-source advancements to enhance their proprietary offerings, potentially benefiting a wider range of users and applications.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Perspectives",
+          "content": "Community members have expressed diverse opinions, with some arguing that the focus on benchmark comparisons can detract from practical applications of older models, while others highlight the rapid advancements in proprietary models that may not yet be reflected in open-weight counterparts.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [
+        "393 pts",
+        "321 comments"
+      ],
+      "engagement_weight": 1085,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-10",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:90c90661316b9b43",
+      "rank": 10,
+      "group_index": 1,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "AI Breakthrough in Cryptography Raises Cybersecurity Concerns",
+      "summary": "A recent breakthrough in artificial intelligence by Anthropic has revealed methods to potentially crack advanced encryption systems, prompting urgent responses from cybersecurity companies already facing high demand for defense against AI-driven attacks.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses a significant breakthrough in AI and cryptography that poses serious implications for cybersecurity, highlighting urgent challenges faced by the industry and the economic impact on cybersecurity companies.",
+      "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "Tech Markets",
+      "published_at": "2026-12-03T20:49:14+00:00",
+      "time_display": "Dec 3 · 20:49",
+      "tags": [
+        "cybersecurity",
+        "AI",
+        "cryptography",
+        "market impact",
+        "technology"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "A recent breakthrough in artificial intelligence by Anthropic has revealed methods to potentially crack advanced encryption systems, prompting urgent responses from cybersecurity companies already facing high demand for defense against AI-driven attacks.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "This development comes as the cybersecurity sector is recovering from a particularly challenging period marked by a surge in vulnerabilities and breaches, known as 'Black October.' Experts warn that businesses must accelerate their preparations for a post-quantum era of cryptography.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The revelation has led to increased pressure on cybersecurity firms to enhance their defenses, with some companies experiencing a fourfold increase in case volume and others struggling to meet customer demands amid rising threats.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "This development comes as the cybersecurity sector is recovering from a particularly challenging period marked by a surge in vulnerabilities and breaches, known as 'Black October.' Experts warn that businesses must accelerate their preparations for a post-quantum era of cryptography.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The revelation has led to increased pressure on cybersecurity firms to enhance their defenses, with some companies experiencing a fourfold increase in case volume and others struggling to meet customer demands amid rising threats.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-11",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:66aebfe88d7ec607",
+      "rank": 11,
+      "group_index": 2,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "Tesla and SpaceX Negotiating Potential Merger Announcement by Christmas",
+      "summary": "Tesla and SpaceX are in negotiations for a potential merger, aiming to finalize terms before Christmas, which could create the largest merger in history, combining Tesla's $1.7 trillion market cap with SpaceX's $1.9 trillion.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The potential merger between Tesla and SpaceX is significant, involving major companies with substantial market capitalizations and implications for various sectors, including technology and defense. The article discusses ongoing negotiations, market reactions, and regulatory hurdles, providing useful context for investors and stakeholders.",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "Tech Markets",
+      "published_at": "2026-12-03T19:55:57+00:00",
+      "time_display": "Dec 3 · 19:55",
+      "tags": [
+        "merger",
+        "Tesla",
+        "SpaceX",
+        "Elon Musk",
+        "market speculation"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Tesla and SpaceX are in negotiations for a potential merger, aiming to finalize terms before Christmas, which could create the largest merger in history, combining Tesla's $1.7 trillion market cap with SpaceX's $1.9 trillion.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Elon Musk indicated in October that special committees were formed to negotiate the merger, which has been a topic of speculation throughout the year.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "If approved, the merger would significantly impact the technology and defense sectors by integrating Tesla's and SpaceX's respective technologies and operations.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Elon Musk indicated in October that special committees were formed to negotiate the merger, which has been a topic of speculation throughout the year.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "If approved, the merger would significantly impact the technology and defense sectors by integrating Tesla's and SpaceX's respective technologies and operations.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-12",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:dff3661e1f1f684d",
+      "rank": 12,
+      "group_index": 3,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "U.S. Regulations Impact Nvidia's Chip Market Access",
+      "summary": "The U.S. has implemented new regulations restricting Chinese access to Nvidia's chips, which took effect on November 19, 2026. These changes are expected to disrupt the AI chip market significantly.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses significant regulatory changes affecting Nvidia and the broader AI chip market due to U.S. restrictions on Chinese access to advanced semiconductors. This has important implications for the tech industry and highlights material shifts in market dynamics.",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "Tech Markets",
+      "published_at": "2026-12-03T14:48:20+00:00",
+      "time_display": "Dec 3 · 14:48",
+      "tags": [
+        "Nvidia",
+        "U.S. Regulations",
+        "AI Chips",
+        "China",
+        "Tech Industry"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "The U.S. has implemented new regulations restricting Chinese access to Nvidia's chips, which took effect on November 19, 2026. These changes are expected to disrupt the AI chip market significantly.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Nvidia has faced scrutiny over its chips' access by Chinese companies, prompting the U.S. Department of Commerce to tighten rules aimed at preventing remote access to advanced semiconductors.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "These regulatory changes may lead to shipment delays and compliance challenges for tech companies relying on Nvidia's chips, affecting their operations and market strategies.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Nvidia has faced scrutiny over its chips' access by Chinese companies, prompting the U.S. Department of Commerce to tighten rules aimed at preventing remote access to advanced semiconductors.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "These regulatory changes may lead to shipment delays and compliance challenges for tech companies relying on Nvidia's chips, affecting their operations and market strategies.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-13",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:4301697772991f04",
+      "rank": 13,
+      "group_index": 4,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "Nvidia Chips Linked to Iranian Military Actions",
+      "summary": "Nvidia's AI chips were reportedly used to train a Chinese satellite's AI that targeted U.S. military bases, raising significant national security concerns regarding technology exports.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses significant implications of Nvidia's AI chips being linked to Iranian military actions, raising concerns about U.S. national security and export controls, which could affect a large group of people and industries.",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "Tech Markets",
+      "published_at": "2026-12-03T18:01:31+00:00",
+      "time_display": "Dec 3 · 18:01",
+      "tags": [
+        "Nvidia",
+        "AI technology",
+        "national security",
+        "export controls",
+        "Iran"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Nvidia's AI chips were reportedly used to train a Chinese satellite's AI that targeted U.S. military bases, raising significant national security concerns regarding technology exports.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The Nvidia A800 chips, which were placed under U.S. export controls in 2023, were used by a satellite built by China's Chang Guang Satellite Technology Co. and sold to Iran's Revolutionary Guard, highlighting risks associated with exporting advanced technology.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "This situation may lead to increased scrutiny and potential changes in U.S. export control policies, affecting technology companies and their operations in international markets.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The Nvidia A800 chips, which were placed under U.S. export controls in 2023, were used by a satellite built by China's Chang Guang Satellite Technology Co. and sold to Iran's Revolutionary Guard, highlighting risks associated with exporting advanced technology.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "This situation may lead to increased scrutiny and potential changes in U.S. export control policies, affecting technology companies and their operations in international markets.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-14",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=10000664:b395871b4c098319",
+      "rank": 14,
+      "group_index": 5,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "CFTC Proposes New Rules for Prediction Markets",
+      "summary": "The Commodity Futures Trading Commission (CFTC) is proposing new rules to regulate marketing practices and incentive programs in prediction markets to protect retail traders from misleading information, with a public comment period now open.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The proposed regulatory changes by the CFTC regarding prediction markets are significant, as they aim to enhance protections for retail traders and address misleading marketing practices, which can have a material impact on the industry and its participants.",
+      "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "CNBC Finance",
+      "author": "CNBC Finance",
+      "category": "Finance",
+      "published_at": "2026-12-03T19:08:31+00:00",
+      "time_display": "Dec 3 · 19:08",
+      "tags": [
+        "regulation",
+        "CFTC",
+        "prediction markets",
+        "retail traders",
+        "marketing practices"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "The Commodity Futures Trading Commission (CFTC) is proposing new rules to regulate marketing practices and incentive programs in prediction markets to protect retail traders from misleading information, with a public comment period now open.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The CFTC has observed increased retail participation in commodity derivatives markets and noted that current regulations may not adequately protect these participants from misleading marketing practices.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The CFTC has observed increased retail participation in commodity derivatives markets and noted that current regulations may not adequately protect these participants from misleading marketing practices.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    }
+  ],
+  "editorial": {
+    "headline": "AI's Dual Edge: Innovation and National Security Risks Must Align",
+    "body": "The rapid advancements in AI, exemplified by the launch of the MiniMax-M4 model and the substantial fundraising success of Cognition AI Inc., showcase the technology's transformative potential. However, these innovations come with a caveat: as the NSA's request for a pause in cryptography research highlights, the intersection of AI and national security is increasingly fraught with tension. The urgency for post-quantum cryptography standards, as emphasized by industry leaders like Matthew Prince, underscores the potential vulnerabilities that AI presents to our security infrastructure.\n\nWhile the promise of AI-driven efficiency and capability is enticing, it is imperative that we navigate this landscape with caution. The juxtaposition of groundbreaking AI models and the looming threats they pose to encryption systems raises critical questions about how we prioritize innovation against security needs. As the technology evolves, so too must our frameworks for ensuring that advancements do not outpace our ability to safeguard them.",
+    "story_ids": [
+      "story-1",
+      "story-4",
+      "story-3",
+      "story-6"
+    ]
+  }
+}

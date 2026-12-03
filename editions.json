@@ -1,8 +1,27 @@
 {
-  "latest_date": "2026-12-02",
+  "latest_date": "2026-12-03",
   "default_language": "zh",
-  "updated_at": "2026-12-02T17:59:14Z",
+  "updated_at": "2026-12-03T21:57:52Z",
   "editions": [
+    {
+      "date": "2026-12-03",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "titles": {
+        "zh": "地平线每日快报",
+        "en": "Horizon Daily"
+      },
+      "selected_count": {
+        "zh": 14,
+        "en": 14
+      },
+      "top_headline": {
+        "zh": "MiniMax-M4：原生多模态 MoE 模型发布",
+        "en": "MiniMax-M4: New Multimodal Mixture-of-Experts Model with 2.74 Trillion Parameters"
+      }
+    },
     {
       "date": "2026-12-02",
       "languages": [
