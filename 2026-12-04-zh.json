@@ -1,0 +1,1721 @@
+{
+  "meta": {
+    "title": "地平线每日快报",
+    "overline": "地平线 · 每日数字大报",
+    "subtitle": "你只需享受新闻，剩下交给地平线 — 多源聚合、AI 研判与深度背景每日速递。",
+    "edition_label": "地平线 · 全球科技与产业快报",
+    "date": "2026-12-04",
+    "date_display": "2026年12月4日 星期五",
+    "updated_at": "11:25 UTC",
+    "language": "zh",
+    "lang_key": "zh",
+    "total_fetched": 114,
+    "selected_count": 18,
+    "avg_score": 7.9,
+    "top_score": 8.0,
+    "drop_rate": 84,
+    "source_count": 3,
+    "profile_count": 3,
+    "wire_code": "A5",
+    "index_code": "A6"
+  },
+  "ticker": [
+    {
+      "kind": "tag",
+      "label": "#machine learning",
+      "tag": "machine learning",
+      "metric": "8 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#AI",
+      "tag": "AI",
+      "metric": "5 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#cryptography",
+      "tag": "cryptography",
+      "metric": "3 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#software engineering",
+      "tag": "software engineering",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#open source",
+      "tag": "open source",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#quantum computing",
+      "tag": "quantum computing",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#cybersecurity",
+      "tag": "cybersecurity",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#HTTPS",
+      "tag": "HTTPS",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#web security",
+      "tag": "web security",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Chrome",
+      "tag": "Chrome",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-1",
+      "label": "Chrome 计划弃用 ECDSA P-256 密钥以…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-2",
+      "label": "前大科技工程师分享使用 AI 构建物理引擎的经验",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-3",
+      "label": "MiniMax-M4：一种开放权重的原生多模态专家混合…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-4",
+      "label": "千问团队发布 Qwen4-35B-A3B 多模态模型",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-5",
+      "label": "Prelude 9B 开放欧洲模型发布",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-6",
+      "label": "Cloudflare 计划在 2027 年实现全面后量…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    }
+  ],
+  "front_page": {
+    "lead_id": "story-1",
+    "left_ids": [
+      "story-2",
+      "story-3",
+      "story-4"
+    ],
+    "right_ids": [
+      "story-10",
+      "story-11"
+    ],
+    "spotlight_left_ids": [
+      "story-10",
+      "story-11",
+      "story-12",
+      "story-13"
+    ],
+    "spotlight_right_ids": [
+      "story-6",
+      "story-5",
+      "story-2",
+      "story-4"
+    ]
+  },
+  "sections": [
+    {
+      "code": "A2",
+      "dom_id": "sec-tech-news",
+      "profile_id": "tech-news",
+      "name": "科技新闻",
+      "item_ids": [
+        "story-1",
+        "story-2",
+        "story-3",
+        "story-4",
+        "story-5",
+        "story-6",
+        "story-7",
+        "story-8",
+        "story-9"
+      ]
+    },
+    {
+      "code": "A3",
+      "dom_id": "sec-tech-blog",
+      "profile_id": "tech-blog",
+      "name": "科技博客",
+      "item_ids": [
+        "story-10",
+        "story-11",
+        "story-12",
+        "story-13"
+      ]
+    },
+    {
+      "code": "A4",
+      "dom_id": "sec-finance-news",
+      "profile_id": "finance-news",
+      "name": "财经新闻",
+      "item_ids": [
+        "story-14",
+        "story-15",
+        "story-16",
+        "story-17",
+        "story-18"
+      ]
+    }
+  ],
+  "wire": [
+    {
+      "id": "wire-community",
+      "title": "社区热榜 · HN / Reddit",
+      "style": "numbered",
+      "item_ids": [
+        "story-1",
+        "story-2",
+        "story-3",
+        "story-4",
+        "story-5",
+        "story-6",
+        "story-9"
+      ]
+    },
+    {
+      "id": "wire-builders",
+      "title": "开源与社交 · GitHub / Bluesky / X",
+      "style": "badged",
+      "item_ids": []
+    },
+    {
+      "id": "wire-editorial",
+      "title": "论文、媒体与预测 · RSS / arXiv / Polymarket",
+      "style": "kicker",
+      "item_ids": [
+        "story-7",
+        "story-8",
+        "story-10",
+        "story-11",
+        "story-12",
+        "story-13",
+        "story-14",
+        "story-15"
+      ]
+    }
+  ],
+  "source_breakdown": [
+    {
+      "source_type": "hackernews",
+      "label": "Hacker News",
+      "count": 7,
+      "pct": 39
+    },
+    {
+      "source_type": "rss",
+      "label": "RSS 订阅",
+      "count": 7,
+      "pct": 39
+    },
+    {
+      "source_type": "arxiv",
+      "label": "arXiv 论文",
+      "count": 4,
+      "pct": 22
+    }
+  ],
+  "top_tags": [
+    {
+      "tag": "machine learning",
+      "count": 8
+    },
+    {
+      "tag": "AI",
+      "count": 5
+    },
+    {
+      "tag": "cryptography",
+      "count": 3
+    },
+    {
+      "tag": "software engineering",
+      "count": 2
+    },
+    {
+      "tag": "open source",
+      "count": 2
+    },
+    {
+      "tag": "quantum computing",
+      "count": 2
+    },
+    {
+      "tag": "cybersecurity",
+      "count": 2
+    },
+    {
+      "tag": "HTTPS",
+      "count": 1
+    },
+    {
+      "tag": "web security",
+      "count": 1
+    },
+    {
+      "tag": "Chrome",
+      "count": 1
+    },
+    {
+      "tag": "ECDSA",
+      "count": 1
+    },
+    {
+      "tag": "technology industry",
+      "count": 1
+    },
+    {
+      "tag": "artificial intelligence",
+      "count": 1
+    },
+    {
+      "tag": "hardware",
+      "count": 1
+    },
+    {
+      "tag": "Mixture-of-Experts",
+      "count": 1
+    },
+    {
+      "tag": "AI models",
+      "count": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "story-1",
+      "item_id": "hackernews:story:50756729",
+      "rank": 1,
+      "group_index": 1,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "Chrome 计划弃用 ECDSA P-256 密钥以增强 HTTPS 安全性",
+      "summary": "谷歌宣布，Chrome 浏览器计划在 2027 年 3 月 15 日停止信任使用 ECDSA P-256（secp256r1）的证书颁发机构（CA）密钥。这一变化旨在增强 HTTPS 连接的安全性，尤其是在当前对加密安全性的关注日益增加的背景下。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses significant changes to HTTPS security in Chrome, particularly the deprecation of ECDSA P-256, which is a critical topic in cryptography and web security. The community engagement reflects a deep interest and concern about the implications of these changes, indicating its relevance and importance in the field.",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "domain": "blog.google",
+      "discussion_url": "https://news.ycombinator.com/item?id=50756729",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "arwt",
+      "author": "arwt",
+      "category": "AI 资讯",
+      "published_at": "2026-12-04T05:16:56+00:00",
+      "time_display": "12月4日 05:16",
+      "tags": [
+        "HTTPS",
+        "cryptography",
+        "web security",
+        "Chrome",
+        "ECDSA"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "谷歌宣布，Chrome 浏览器计划在 2027 年 3 月 15 日停止信任使用 ECDSA P-256（secp256r1）的证书颁发机构（CA）密钥。这一变化旨在增强 HTTPS 连接的安全性，尤其是在当前对加密安全性的关注日益增加的背景下。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Chrome 计划在 2027 年 3 月 15 日停止信任使用 ECDSA P-256 密钥的证书颁发机构（CA）密钥。这意味着在此日期之后，访问使用 ECDSA P-256 CA 的 TLS 证书的网站时，Chrome 将向用户显示全屏警告。这一变化引发了社区对加密安全性的广泛讨论，尤其是关于椭圆曲线密码学（ECC）的安全性问题。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一决定可能会影响依赖 ECDSA P-256 密钥的现有网站和服务，促使它们更新其加密标准以确保继续获得浏览器的信任。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "社区成员对 ECDSA P-256 的安全性表示担忧，讨论中提到该密钥可能面临暴力破解的风险，并对其他加密曲线的安全性提出了疑问。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Chrome 计划在 2027 年 3 月 15 日停止信任使用 ECDSA P-256 密钥的证书颁发机构（CA）密钥。这意味着在此日期之后，访问使用 ECDSA P-256 CA 的 TLS 证书的网站时，Chrome 将向用户显示全屏警告。这一变化引发了社区对加密安全性的广泛讨论，尤其是关于椭圆曲线密码学（ECC）的安全性问题。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一决定可能会影响依赖 ECDSA P-256 密钥的现有网站和服务，促使它们更新其加密标准以确保继续获得浏览器的信任。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "社区成员对 ECDSA P-256 的安全性表示担忧，讨论中提到该密钥可能面临暴力破解的风险，并对其他加密曲线的安全性提出了疑问。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Keeping HTTPS Connections Safe in Chrome",
+          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+          "domain": "blog.google"
+        },
+        {
+          "id": "tool-1-2",
+          "title": "Chrome перестанет доверять части HTTPS -сертификатов",
+          "url": "https://vc.ru/id744127/3297671-chrome-perestanet-doverjat-nekotorym-https-sertifikatam",
+          "domain": "vc.ru"
+        }
+      ],
+      "engagement": [
+        "273 热度",
+        "150 评论"
+      ],
+      "engagement_weight": 623,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-2",
+      "item_id": "hackernews:story:50754860",
+      "rank": 2,
+      "group_index": 2,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "前大科技工程师分享使用 AI 构建物理引擎的经验",
+      "summary": "一位前大科技工程师在离职后，分享了他使用 AI 构建物理引擎的经验。他利用编码代理（LLM）来制定符号残差方程，并通过独立的确定性求解器处理所有数学和目标寻求。在超过 1000 次会话中，他的工作量减少了约 10 万行代码，且在新领域的表现更强，反映了 AI 模型对软件开发的重大影响。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The content discusses a significant personal transition in the context of AI development, highlighting novel approaches to coding and engineering that reflect broader trends in the industry. The author's insights into the impact of advanced AI models on software development processes and the community's engagement indicate a valuable discussion worth prompt attention.",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "domain": "drawsolve.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50754860",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "James_Stryker_D",
+      "author": "James_Stryker_D",
+      "category": "AI 资讯",
+      "published_at": "2026-12-04T00:55:48+00:00",
+      "time_display": "12月4日 00:55",
+      "tags": [
+        "AI",
+        "software engineering",
+        "machine learning",
+        "technology industry"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "一位前大科技工程师在离职后，分享了他使用 AI 构建物理引擎的经验。他利用编码代理（LLM）来制定符号残差方程，并通过独立的确定性求解器处理所有数学和目标寻求。在超过 1000 次会话中，他的工作量减少了约 10 万行代码，且在新领域的表现更强，反映了 AI 模型对软件开发的重大影响。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "近年来，人工智能（AI）技术的快速发展使得软件开发的方式发生了显著变化。特别是大型语言模型（LLMs）的出现，使得开发者能够通过更高效的方式进行编码和工程设计，推动了许多传统开发流程的变革。James Stryker 的经历反映了这一趋势，尤其是在构建物理引擎的过程中，他利用 AI 简化了开发步骤并减少了代码量。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一转变表明，AI 技术的进步正在改变软件开发的工作流程，开发者可能需要重新评估他们的编码方法和项目管理策略，以适应更高效的开发模式。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些评论者分享了他们在使用代理编码时的相似经历，指出这种方法虽然增加了心理负担，但也带来了更大的成就感。有人提到，尽管新模型使得原有工作变得过时，但这些基础工作仍然是后续开发的基础。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "近年来，人工智能（AI）技术的快速发展使得软件开发的方式发生了显著变化。特别是大型语言模型（LLMs）的出现，使得开发者能够通过更高效的方式进行编码和工程设计，推动了许多传统开发流程的变革。James Stryker 的经历反映了这一趋势，尤其是在构建物理引擎的过程中，他利用 AI 简化了开发步骤并减少了代码量。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一转变表明，AI 技术的进步正在改变软件开发的工作流程，开发者可能需要重新评估他们的编码方法和项目管理策略，以适应更高效的开发模式。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些评论者分享了他们在使用代理编码时的相似经历，指出这种方法虽然增加了心理负担，但也带来了更大的成就感。有人提到，尽管新模型使得原有工作变得过时，但这些基础工作仍然是后续开发的基础。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [
+        "624 热度",
+        "299 评论"
+      ],
+      "engagement_weight": 1272,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-3",
+      "item_id": "hackernews:story:50747624",
+      "rank": 3,
+      "group_index": 3,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "MiniMax-M4：一种开放权重的原生多模态专家混合模型",
+      "summary": "MiniMax-M4 是一种新推出的多模态专家混合模型，强调使用国内芯片以实现成本效益。该模型在华为的 950DT 芯片上以每秒 100 TPS 的输出速度，提供了比 NVIDIA 的 GB300 芯片上运行的 Kimi K3.1 高出 3 倍的吞吐量，尽管 950DT 的 HBM 容量仅为 GB300 的 50%。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The MiniMax-M4 model represents a significant advancement in multimodal machine learning, particularly with its emphasis on cost efficiency using domestic chips, which could influence future hardware-software integration in AI. The community engagement reflects a strong interest and debate about its performance compared to existing models.",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "domain": "github.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50747624",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "cmrdporcupine",
+      "author": "cmrdporcupine",
+      "category": "AI 资讯",
+      "published_at": "2026-12-03T15:52:34+00:00",
+      "time_display": "12月3日 15:52",
+      "tags": [
+        "machine learning",
+        "artificial intelligence",
+        "open source",
+        "hardware",
+        "Mixture-of-Experts"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "模型介绍",
+          "content": "MiniMax-M4 是一种新推出的多模态专家混合模型，强调使用国内芯片以实现成本效益。该模型在华为的 950DT 芯片上以每秒 100 TPS 的输出速度，提供了比 NVIDIA 的 GB300 芯片上运行的 Kimi K3.1 高出 3 倍的吞吐量，尽管 950DT 的 HBM 容量仅为 GB300 的 50%。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "MiniMax-M4 是一种新发布的混合专家模型，具有 2.74 万亿个参数和 1M 的上下文窗口，专为在国内芯片上高效运行而设计。该模型的推出标志着多模态机器学习领域的一次重要进展，尤其是在成本效率方面，利用了华为的 950DT 和 T-Head 的 Zhenwu M890 SuperNode 等国内芯片。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "用户影响",
+          "content": "MiniMax-M4 的推出可能会改变开发者和组织在选择硬件和软件集成时的决策，尤其是在追求成本效益和性能的情况下。用户在评估模型时应注意其在实际应用中的表现，尤其是与之前版本的比较。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "社区成员对 MiniMax-M4 的性能表现出浓厚的兴趣，尤其是其在华为芯片上的成本效率。有评论指出，尽管之前的版本 M2 和 M3 在实际使用中表现不佳，但希望 M4 能够有所改善。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "MiniMax-M4 是一种新发布的混合专家模型，具有 2.74 万亿个参数和 1M 的上下文窗口，专为在国内芯片上高效运行而设计。该模型的推出标志着多模态机器学习领域的一次重要进展，尤其是在成本效率方面，利用了华为的 950DT 和 T-Head 的 Zhenwu M890 SuperNode 等国内芯片。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "用户影响",
+          "content": "MiniMax-M4 的推出可能会改变开发者和组织在选择硬件和软件集成时的决策，尤其是在追求成本效益和性能的情况下。用户在评估模型时应注意其在实际应用中的表现，尤其是与之前版本的比较。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "社区成员对 MiniMax-M4 的性能表现出浓厚的兴趣，尤其是其在华为芯片上的成本效率。有评论指出，尽管之前的版本 M2 和 M3 在实际使用中表现不佳，但希望 M4 能够有所改善。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "GitHub - MiniMax-AI/MiniMax-M4 · GitHub",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4/",
+          "domain": "github.com"
+        },
+        {
+          "id": "tool-1-2",
+          "title": "MiniMax M4: The Intelligence Frontier Under Compute ...",
+          "url": "https://www.minimax.io/blog/m4",
+          "domain": "minimax.io"
+        }
+      ],
+      "engagement": [
+        "513 热度",
+        "172 评论"
+      ],
+      "engagement_weight": 907,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-4",
+      "item_id": "hackernews:story:50755448",
+      "rank": 4,
+      "group_index": 4,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "千问团队发布 Qwen4-35B-A3B 多模态模型",
+      "summary": "千问团队于 12 月 4 日在魔搭社区和 Hugging Face 开源了 Qwen4-35B-A3B 模型权重，开发者可以根据 Apache 2.0 协议免费下载、部署和商用。该模型采用混合专家架构，支持百万词元上下文，并在每次推理中激活 30 亿个参数，量化版本可在单张显卡上运行。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The Qwen4-35B-A3B model represents a significant advancement in local AI model capabilities, with community benchmarks indicating competitive performance and potential for further development, making it a noteworthy topic for those in software engineering and AI.",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "domain": "huggingface.co",
+      "discussion_url": "https://news.ycombinator.com/item?id=50755448",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "Philpax",
+      "author": "Philpax",
+      "category": "AI 资讯",
+      "published_at": "2026-12-04T02:12:12+00:00",
+      "time_display": "12月4日 02:12",
+      "tags": [
+        "AI models",
+        "machine learning",
+        "community benchmarks",
+        "software engineering",
+        "technology advancements"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "模型发布",
+          "content": "千问团队于 12 月 4 日在魔搭社区和 Hugging Face 开源了 Qwen4-35B-A3B 模型权重，开发者可以根据 Apache 2.0 协议免费下载、部署和商用。该模型采用混合专家架构，支持百万词元上下文，并在每次推理中激活 30 亿个参数，量化版本可在单张显卡上运行。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Qwen4-35B-A3B 是千问团队开发的多模态模型，采用混合专家架构，支持百万词元上下文，并在推理时激活 30 亿个参数。该模型的开源版本于 2026 年 12 月 4 日在魔搭社区和 Hugging Face 发布，开发者可以根据 Apache 2.0 协议免费下载和使用。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "用户影响",
+          "content": "开发者可以利用 Qwen4-35B-A3B 模型进行本地 AI 应用的开发，尤其是在需要处理复杂任务和多模态输入的场景中，提供了新的选择和可能性。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "社区成员对 Qwen4-35B-A3B 的性能表示赞赏，尤其是在本地模型的表现上，尽管有些用户认为在复杂任务的提示遵循上仍有改进空间。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Qwen4-35B-A3B 是千问团队开发的多模态模型，采用混合专家架构，支持百万词元上下文，并在推理时激活 30 亿个参数。该模型的开源版本于 2026 年 12 月 4 日在魔搭社区和 Hugging Face 发布，开发者可以根据 Apache 2.0 协议免费下载和使用。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "用户影响",
+          "content": "开发者可以利用 Qwen4-35B-A3B 模型进行本地 AI 应用的开发，尤其是在需要处理复杂任务和多模态输入的场景中，提供了新的选择和可能性。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "社区成员对 Qwen4-35B-A3B 的性能表示赞赏，尤其是在本地模型的表现上，尽管有些用户认为在复杂任务的提示遵循上仍有改进空间。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "GitHub - QwenLM/ Qwen 4 : Qwen 4 is the foundation model developed...",
+          "url": "https://github.com/QwenLM/Qwen4",
+          "domain": "github.com"
+        },
+        {
+          "id": "tool-1-3",
+          "title": "Qwen/ Qwen 4 - 35 B - A 3 B · Hugging Face",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "domain": "huggingface.co"
+        }
+      ],
+      "engagement": [
+        "749 热度",
+        "167 评论"
+      ],
+      "engagement_weight": 1133,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-5",
+      "item_id": "hackernews:story:50749376",
+      "rank": 5,
+      "group_index": 5,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "Prelude 9B 开放欧洲模型发布",
+      "summary": "Prelude 9B 开放欧洲模型的发布是开源 LLM 领域的重要进展，强调了透明度和社区参与。该模型提供了完整的训练过程透明性，并为欧洲的技术主权讨论做出了贡献。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The announcement of the Prelude 9B open European model represents a significant development in the open-source LLM space, providing complete transparency in its training process and contributing to the discourse on technological sovereignty in Europe.",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "domain": "openeurollm.eu",
+      "discussion_url": "https://news.ycombinator.com/item?id=50749376",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "magru",
+      "author": "magru",
+      "category": "AI 资讯",
+      "published_at": "2026-12-03T17:32:51+00:00",
+      "time_display": "12月3日 17:32",
+      "tags": [
+        "open source",
+        "machine learning",
+        "LLM",
+        "European technology",
+        "transparency"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "Prelude 9B 开放欧洲模型的发布是开源 LLM 领域的重要进展，强调了透明度和社区参与。该模型提供了完整的训练过程透明性，并为欧洲的技术主权讨论做出了贡献。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Prelude 9B 是 OpenEuroLLM 联盟推出的首个官方模型，旨在提供完全开放的源代码和训练数据。该模型在去污染的英语基准测试中表现出色，并在德语、挪威语和芬兰语的评估中也取得了良好成绩。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Prelude 9B 是 OpenEuroLLM 联盟推出的首个官方模型，旨在提供完全开放的源代码和训练数据。该模型在去污染的英语基准测试中表现出色，并在德语、挪威语和芬兰语的评估中也取得了良好成绩。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Prelude 9 B : the first open model from OpenEuroLLM... | OpenEuroLLM",
+          "url": "https://openeurollm.eu/blog/prelude-announcement",
+          "domain": "openeurollm.eu"
+        }
+      ],
+      "engagement": [
+        "907 热度",
+        "233 评论"
+      ],
+      "engagement_weight": 1423,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-6",
+      "item_id": "hackernews:story:50744609",
+      "rank": 6,
+      "group_index": 6,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "Cloudflare 计划在 2027 年实现全面后量子加密",
+      "summary": "Cloudflare 计划在 2027 年前实现全面后量子加密，以应对量子计算带来的潜在威胁。这一承诺引发了社区对网络安全和密码学影响的广泛讨论，尤其是在人工智能和现有密码方法的关系方面。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The announcement of Cloudflare's commitment to becoming fully post-quantum by 2027 is a significant development in the context of cybersecurity and cryptography, addressing the potential threats posed by quantum computing. The community's engagement and discussion reflect a high level of interest and concern regarding the implications of this transition, especially in relation to AI and existing cryptographic methods.",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "domain": "blog.cloudflare.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50744609",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "jupenur",
+      "author": "jupenur",
+      "category": "AI 资讯",
+      "published_at": "2026-12-03T12:26:38+00:00",
+      "time_display": "12月3日 12:26",
+      "tags": [
+        "cryptography",
+        "quantum computing",
+        "cybersecurity",
+        "Cloudflare",
+        "AI"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "Cloudflare 计划在 2027 年前实现全面后量子加密，以应对量子计算带来的潜在威胁。这一承诺引发了社区对网络安全和密码学影响的广泛讨论，尤其是在人工智能和现有密码方法的关系方面。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Cloudflare 在过去近十年中一直在推动行业向后量子密码学转型。由于 AI 加速的研究使得向后量子密码学的转变变得更加紧迫，Cloudflare 将其完全实现后量子加密的截止日期从 2029 年提前至 2027 年。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一转变可能促使其他公司和组织加速采用后量子加密技术，以增强其网络安全防护，尤其是在量子计算日益成熟的背景下。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些评论者对后量子加密的有效性表示怀疑，认为如果人工智能在密码分析方面超越人类，后量子加密是否仍然足够安全值得探讨。其他人则强调，尽管 Cloudflare 的努力值得赞赏，但不应因此而放松警惕。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Cloudflare 在过去近十年中一直在推动行业向后量子密码学转型。由于 AI 加速的研究使得向后量子密码学的转变变得更加紧迫，Cloudflare 将其完全实现后量子加密的截止日期从 2029 年提前至 2027 年。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一转变可能促使其他公司和组织加速采用后量子加密技术，以增强其网络安全防护，尤其是在量子计算日益成熟的背景下。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些评论者对后量子加密的有效性表示怀疑，认为如果人工智能在密码分析方面超越人类，后量子加密是否仍然足够安全值得探讨。其他人则强调，尽管 Cloudflare 的努力值得赞赏，但不应因此而放松警惕。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Cloudflare will be fully post-quantum in 2027 | Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/project-quantum-leap/",
+          "domain": "blog.cloudflare.com"
+        },
+        {
+          "id": "tool-1-2",
+          "title": "Cloudflare Moves Up Post-Quantum Deadline to 2027 From 2029",
+          "url": "https://coinmarketcap.com/academy/article/cloudflare-post-quantum-2027-deadline",
+          "domain": "coinmarketcap.com"
+        }
+      ],
+      "engagement": [
+        "864 热度",
+        "429 评论"
+      ],
+      "engagement_weight": 1772,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-7",
+      "item_id": "rss:www.techmeme.com_feed.xml:c6dade2834cf482e",
+      "rank": 7,
+      "group_index": 7,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "比尔·盖茨呼吁国会监管人工智能，倡导立法鼓励雇佣人类",
+      "summary": "比尔·盖茨在一封公开信中呼吁国会将人工智能监管作为首要任务，倡导制定法律以鼓励雇佣人类，并建议设立一个负责人工智能政策的行政办公室。这一呼吁强调了人工智能对就业和政策的重大影响。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "Bill Gates' call for AI regulation highlights significant concerns about the impact of AI on employment and policy, making it a timely and important development in the technology sector.",
+      "url": "https://www.techmeme.com/261204/p6#a261204p6",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI 资讯",
+      "published_at": "2026-12-04T10:40:11+00:00",
+      "time_display": "12月4日 10:40",
+      "tags": [
+        "AI regulation",
+        "Bill Gates",
+        "technology policy",
+        "employment",
+        "Congress"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "比尔·盖茨在一封公开信中呼吁国会将人工智能监管作为首要任务，倡导制定法律以鼓励雇佣人类，并建议设立一个负责人工智能政策的行政办公室。这一呼吁强调了人工智能对就业和政策的重大影响。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "比尔·盖茨的公开信反映了对人工智能快速发展的担忧，尤其是在其对劳动市场和社会政策的潜在影响方面。这一呼吁是在全球范围内对人工智能监管需求日益增加的背景下提出的。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "比尔·盖茨的公开信反映了对人工智能快速发展的担忧，尤其是在其对劳动市场和社会政策的潜在影响方面。这一呼吁是在全球范围内对人工智能监管需求日益增加的背景下提出的。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-8",
+      "item_id": "rss:www.techmeme.com_feed.xml:d2efb2db22f62a12",
+      "rank": 8,
+      "group_index": 8,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "俄勒冈州 Panthalassa 公司开发波浪能浮动电厂和 AI 数据中心",
+      "summary": "俄勒冈州的 Panthalassa 公司正在开发一个波浪能驱动的浮动电厂和 AI 数据中心，最近筹集了 2.5 亿美元，估值达到 19.5 亿美元。这一创新项目展示了在可再生能源和数据管理方面的新方法。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses a significant development in renewable energy and AI infrastructure with the innovative concept of a wave-powered floating power plant and data center, which has implications for sustainability and technology in the industry.",
+      "url": "https://www.techmeme.com/261204/p1#a261204p1",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI 资讯",
+      "published_at": "2026-12-04T05:02:06+00:00",
+      "time_display": "12月4日 05:02",
+      "tags": [
+        "renewable energy",
+        "AI",
+        "data centers",
+        "sustainability",
+        "technology"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "俄勒冈州的 Panthalassa 公司正在开发一个波浪能驱动的浮动电厂和 AI 数据中心，最近筹集了 2.5 亿美元，估值达到 19.5 亿美元。这一创新项目展示了在可再生能源和数据管理方面的新方法。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Panthalassa 的项目结合了可再生能源和人工智能基础设施，旨在通过波浪能提供可持续的电力解决方案。这一概念在行业内具有重要的可持续性和技术意义。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Panthalassa 的项目结合了可再生能源和人工智能基础设施，旨在通过波浪能提供可持续的电力解决方案。这一概念在行业内具有重要的可持续性和技术意义。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-9",
+      "item_id": "hackernews:story:50757517",
+      "rank": 9,
+      "group_index": 9,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "生成式人工智能后的知识债务",
+      "summary": "这篇文章探讨了在软件开发中使用生成式人工智能所带来的知识债务概念，引发了社区的广泛讨论。文章强调了在利用人工智能工具的同时，保持技术理解的重要性，尤其对软件工程师和人工智能从业者而言，这一话题具有重要的相关性和意义。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses the implications of generative AI on intellectual responsibility in software development, prompting valuable community debate about the balance between leveraging AI tools and maintaining technical understanding. This topic is relevant and important for software engineers and AI practitioners.",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "domain": "noemamag.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50757517",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "theanonymousone",
+      "author": "theanonymousone",
+      "category": "AI 资讯",
+      "published_at": "2026-12-04T07:24:44+00:00",
+      "time_display": "12月4日 07:24",
+      "tags": [
+        "Generative AI",
+        "Software Development",
+        "Intellectual Debt",
+        "Community Discussion",
+        "AI Ethics"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "这篇文章探讨了在软件开发中使用生成式人工智能所带来的知识债务概念，引发了社区的广泛讨论。文章强调了在利用人工智能工具的同时，保持技术理解的重要性，尤其对软件工程师和人工智能从业者而言，这一话题具有重要的相关性和意义。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "生成式人工智能（Generative AI）工具，如 ChatGPT，已迅速成为软件开发的重要组成部分。这些工具的使用使得知识工作中的智力债务变得常态化，影响了文化的消费和生产方式。智力债务的概念涉及在使用这些工具时，开发者可能会忽视对技术理解和决策的责任，从而影响软件的长期维护和质量。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "软件开发者可能需要重新审视他们在使用生成式人工智能时的技术决策过程，以避免过度依赖 AI 工具，从而影响他们的技术能力和理解。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些评论者指出，虽然将编码任务外包给 AI 是可以接受的，但技术决策不应被外包。有人强调，理解代码及其影响是团队维护的关键。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "生成式人工智能（Generative AI）工具，如 ChatGPT，已迅速成为软件开发的重要组成部分。这些工具的使用使得知识工作中的智力债务变得常态化，影响了文化的消费和生产方式。智力债务的概念涉及在使用这些工具时，开发者可能会忽视对技术理解和决策的责任，从而影响软件的长期维护和质量。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "软件开发者可能需要重新审视他们在使用生成式人工智能时的技术决策过程，以避免过度依赖 AI 工具，从而影响他们的技术能力和理解。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些评论者指出，虽然将编码任务外包给 AI 是可以接受的，但技术决策不应被外包。有人强调，理解代码及其影响是团队维护的关键。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Intellectual Debt After Generative AI - noemamag.com",
+          "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+          "domain": "noemamag.com"
+        },
+        {
+          "id": "tool-1-2",
+          "title": "Comprehension Debt in GenAI-Assisted Software Engineering ...",
+          "url": "https://arxiv.org/html/2604.13277v1",
+          "domain": "arxiv.org"
+        }
+      ],
+      "engagement": [
+        "185 热度",
+        "162 评论"
+      ],
+      "engagement_weight": 559,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-10",
+      "item_id": "arxiv:paper:2612.06319v1",
+      "rank": 10,
+      "group_index": 1,
+      "profile_id": "tech-blog",
+      "profile_name": "科技博客",
+      "title": "学习积累经验知识的方法",
+      "summary": "The article explores a novel method for improving language models' ability to accumulate and utilize experiential knowledge across tasks, demonstrating significant performance gains through empirical results.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article provides substantial technical depth on experiential knowledge accumulation in language models, detailing a novel approach (NoteTaker) and presenting empirical results that demonstrate its effectiveness. It discusses the limitations of existing methods and offers insights that can be applied to similar problems in machine learning.",
+      "url": "https://arxiv.org/abs/2612.06319v1",
+      "domain": "arxiv.org",
+      "discussion_url": null,
+      "source_type": "arxiv",
+      "source_label": "arXiv 论文",
+      "sub_source": "arXiv (cs.CL)",
+      "author": "Tong Chen, Teng Xiao, Mohan Cao et al.",
+      "category": "前沿论文",
+      "published_at": "2026-12-03T18:59:55+00:00",
+      "time_display": "12月3日 18:59",
+      "tags": [
+        "language models",
+        "machine learning",
+        "experiential knowledge",
+        "reinforcement learning",
+        "memory systems"
+      ],
+      "blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "语言模型在跨任务学习经验方面仍然存在局限性，无法有效地将早期任务的轨迹转化为可重用的知识。现有的记忆利用和工作流程虽然有效，但往往无法抽象出可重用的规则或程序，导致模型记录的多为特定任务的细节，而这些细节无法推广到未来的任务中。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "为了解决这一问题，作者提出了一种名为 NoteTaker 的方法，通过学习后续任务的结果来更新记忆策略。该方法训练一个笔记本模型，在每个任务后重写一个持久的笔记本，分为两个阶段：首先在教师生成的笔记本更新上进行监督微调（SFT），然后在短任务流上进行强化学习（RL），每次更新的奖励仅来自于后续任务的影响。在使用 Qwen3.5-9B 解决的 40 个任务流中，训练后的 9B 笔记本模型将平均成功率从 33.6%提高到 53.8%，超越了以未训练模型为基础的先前记忆方法以及多个更大规模的笔记本模型。这些提升在其他工具和环境中也得到了转移，并且在大多数情况下适用于比训练时更长的任务流和其他基准测试。分析表明，因果累积奖励的学习效率高于以往工作的轨迹结果和下一个任务奖励，因为知识的价值往往在多个任务之后才显现。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "作者的研究表明，通过有效的经验知识积累方法，语言模型可以显著提高在多任务环境中的表现，这为机器学习领域提供了新的思路和方法论。NoteTaker 的成功展示了记忆更新策略的重要性，尤其是在复杂任务流中的应用潜力。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "语言模型在跨任务学习经验方面仍然存在局限性，无法有效地将早期任务的轨迹转化为可重用的知识。现有的记忆利用和工作流程虽然有效，但往往无法抽象出可重用的规则或程序，导致模型记录的多为特定任务的细节，而这些细节无法推广到未来的任务中。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "为了解决这一问题，作者提出了一种名为 NoteTaker 的方法，通过学习后续任务的结果来更新记忆策略。该方法训练一个笔记本模型，在每个任务后重写一个持久的笔记本，分为两个阶段：首先在教师生成的笔记本更新上进行监督微调（SFT），然后在短任务流上进行强化学习（RL），每次更新的奖励仅来自于后续任务的影响。在使用 Qwen3.5-9B 解决的 40 个任务流中，训练后的 9B 笔记本模型将平均成功率从 33.6%提高到 53.8%，超越了以未训练模型为基础的先前记忆方法以及多个更大规模的笔记本模型。这些提升在其他工具和环境中也得到了转移，并且在大多数情况下适用于比训练时更长的任务流和其他基准测试。分析表明，因果累积奖励的学习效率高于以往工作的轨迹结果和下一个任务奖励，因为知识的价值往往在多个任务之后才显现。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "作者的研究表明，通过有效的经验知识积累方法，语言模型可以显著提高在多任务环境中的表现，这为机器学习领域提供了新的思路和方法论。NoteTaker 的成功展示了记忆更新策略的重要性，尤其是在复杂任务流中的应用潜力。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-11",
+      "item_id": "arxiv:paper:2612.06318v1",
+      "rank": 11,
+      "group_index": 2,
+      "profile_id": "tech-blog",
+      "profile_name": "科技博客",
+      "title": "LiteCa: 内存高效的扩散加速特征缓存",
+      "summary": "LiteCa introduces a novel memory-efficient feature caching framework for Diffusion Transformers, achieving significant reductions in memory usage while enhancing inference speed and generation quality.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article presents a clear and original technical insight into memory-efficient feature caching for Diffusion Transformers, supported by experimental results demonstrating significant improvements in memory usage and performance. It provides substantial technical depth and practical applicability, making it useful for practitioners in the field.",
+      "url": "https://arxiv.org/abs/2612.06318v1",
+      "domain": "arxiv.org",
+      "discussion_url": null,
+      "source_type": "arxiv",
+      "source_label": "arXiv 论文",
+      "sub_source": "arXiv (cs.CV)",
+      "author": "Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang et al.",
+      "category": "前沿论文",
+      "published_at": "2026-12-03T18:59:52+00:00",
+      "time_display": "12月3日 18:59",
+      "tags": [
+        "feature caching",
+        "Diffusion Transformers",
+        "memory efficiency",
+        "machine learning",
+        "performance optimization"
+      ],
+      "blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "特征缓存通过在时间步之间重用中间特征来加速扩散变换器（DiTs）。然而，存储模块级特征及其历史状态会导致显著的缓存内存开销，因此需要一种新的方法来解决这一问题。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "LiteCa 是一个无需训练且可插拔的内存高效特征缓存框架。它利用自适应层归一化（AdaLN）调制参数的低秩结构，构建更紧凑的缓存表示，并根据不同的内存预算调整秩。此外，LiteCa 引入了测试时校正技术，以提高生成质量而不改变原有的预测方法。实验结果表明，与模块级缓存相比，LiteCa 在特征缓存内存上减少了 90-99%，同时提升了推理速度和生成质量，达到了最先进的性能。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "LiteCa 展示了一种创新的特征缓存方法，显著降低了内存使用并提升了扩散变换器的性能，具有重要的技术意义和实际应用价值。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "特征缓存通过在时间步之间重用中间特征来加速扩散变换器（DiTs）。然而，存储模块级特征及其历史状态会导致显著的缓存内存开销，因此需要一种新的方法来解决这一问题。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "LiteCa 是一个无需训练且可插拔的内存高效特征缓存框架。它利用自适应层归一化（AdaLN）调制参数的低秩结构，构建更紧凑的缓存表示，并根据不同的内存预算调整秩。此外，LiteCa 引入了测试时校正技术，以提高生成质量而不改变原有的预测方法。实验结果表明，与模块级缓存相比，LiteCa 在特征缓存内存上减少了 90-99%，同时提升了推理速度和生成质量，达到了最先进的性能。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "LiteCa 展示了一种创新的特征缓存方法，显著降低了内存使用并提升了扩散变换器的性能，具有重要的技术意义和实际应用价值。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-12",
+      "item_id": "arxiv:paper:2612.06312v1",
+      "rank": 12,
+      "group_index": 3,
+      "profile_id": "tech-blog",
+      "profile_name": "科技博客",
+      "title": "在 50 小时内从零开始训练视频扩散世界模型",
+      "summary": "The article introduces a computationally efficient training method for expressive video diffusion models, demonstrating significant improvements in performance while reducing training time.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article presents a substantial technical advancement in video diffusion models, detailing a novel training approach that is both efficient and effective. It provides concrete implementation details and insights that can be applied to similar projects, although it may primarily benefit those already familiar with the underlying technologies.",
+      "url": "https://arxiv.org/abs/2612.06312v1",
+      "domain": "arxiv.org",
+      "discussion_url": null,
+      "source_type": "arxiv",
+      "source_label": "arXiv 论文",
+      "sub_source": "arXiv (cs.CV)",
+      "author": "Jerry Xiong, Ying Shen, Ismini Lourentzou",
+      "category": "前沿论文",
+      "published_at": "2026-12-03T18:59:23+00:00",
+      "time_display": "12月3日 18:59",
+      "tags": [
+        "video diffusion",
+        "world models",
+        "machine learning",
+        "Minecraft",
+        "autoencoder"
+      ],
+      "blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "自回归视频扩散已成为训练表现丰富的世界模型的一种有前景的方法，这些模型能够模拟动态环境中的复杂交互。然而，现有的视频扩散模型通常训练成本高昂，这限制了开源研究仅能对现有模型进行微调或使用灵活性有限的推理方法。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "本文提出了一种名为 WDDQ 的计算高效的训练方案，专为 Minecraft 的世界模型设计。该方案包括一个具有高度压缩潜在空间的自编码器、高保真因果扩散解码器，以及结合高效掩蔽预测器和扩散模型的世界模型架构，后者根据预测器输出生成潜在帧。通过这一方法，我们训练的世界模型在从零开始的情况下，使用不到 50 个 GPU 小时的时间，超越了现有的开源模型。与以往的工作不同，我们在训练过程中没有提取预训练的视觉编码器，也没有在特定场景上过拟合，且未利用关于 3D 位置或几何的特权信息。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "该研究展示了一种高效的训练方法，显著提高了视频扩散模型的性能，同时大幅减少了训练时间，推动了开源研究的进展。其方法论和实现细节为类似项目提供了宝贵的参考。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "自回归视频扩散已成为训练表现丰富的世界模型的一种有前景的方法，这些模型能够模拟动态环境中的复杂交互。然而，现有的视频扩散模型通常训练成本高昂，这限制了开源研究仅能对现有模型进行微调或使用灵活性有限的推理方法。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "本文提出了一种名为 WDDQ 的计算高效的训练方案，专为 Minecraft 的世界模型设计。该方案包括一个具有高度压缩潜在空间的自编码器、高保真因果扩散解码器，以及结合高效掩蔽预测器和扩散模型的世界模型架构，后者根据预测器输出生成潜在帧。通过这一方法，我们训练的世界模型在从零开始的情况下，使用不到 50 个 GPU 小时的时间，超越了现有的开源模型。与以往的工作不同，我们在训练过程中没有提取预训练的视觉编码器，也没有在特定场景上过拟合，且未利用关于 3D 位置或几何的特权信息。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "该研究展示了一种高效的训练方法，显著提高了视频扩散模型的性能，同时大幅减少了训练时间，推动了开源研究的进展。其方法论和实现细节为类似项目提供了宝贵的参考。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-13",
+      "item_id": "arxiv:paper:2612.06311v1",
+      "rank": 13,
+      "group_index": 4,
+      "profile_id": "tech-blog",
+      "profile_name": "科技博客",
+      "title": "球面编码器在一步文本到图像生成中的应用",
+      "summary": "The article discusses the innovative use of sphere encoders for efficient text-to-image generation, presenting a new self-compression loss that improves single-pass image quality.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article provides substantial technical depth regarding the development of sphere encoders for text-to-image generation, detailing a novel approach with a self-compression loss that enhances performance. It offers insights into practical applications and extensions of the model, making it useful for practitioners in the field.",
+      "url": "https://arxiv.org/abs/2612.06311v1",
+      "domain": "arxiv.org",
+      "discussion_url": null,
+      "source_type": "arxiv",
+      "source_label": "arXiv 论文",
+      "sub_source": "arXiv (cs.CV)",
+      "author": "Ruchit Rawal, Menglin Jia, Kaiyu Yue et al.",
+      "category": "前沿论文",
+      "published_at": "2026-12-03T18:59:22+00:00",
+      "time_display": "12月3日 18:59",
+      "tags": [
+        "text-to-image generation",
+        "sphere encoders",
+        "machine learning",
+        "image processing"
+      ],
+      "blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "一步文本到图像生成器通常是从预训练的多步扩散模型中提炼或微调而来，因为从头开始训练这些模型仍然具有挑战性。球面编码器作为一种新兴的替代方案，能够原生支持快速的一步生成。本文探讨了将球面编码器扩展到文本到图像生成的可能性，旨在提高生成效率和图像质量。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "作者提出了一种新的自压缩损失函数，以增强一步预测的性能，使其与模型当前的少步生成结果相匹配。这种方法使得单次生成的图像质量能够与更昂贵的多步管道相媲美。经过从头训练，模型在 GenEval 上获得了 0.82 的分数，且无需指导即可完成单次前向推理。此外，模型能够在密集的视觉潜在空间上进行零-shot 编辑，包括删除、移动、重新缩放主题的标记，或根据绘制的布局重新映射标记，所有这些操作均在一次前向推理中完成。通过在球面上插值标题或潜在变量，可以生成连贯的中间图像。经过简短的微调，模型还能够处理一步修补、扩展、空间控制和基于指令的编辑，均在一次前向推理中实现。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "本文的核心论点是，球面编码器通过引入自压缩损失函数，显著提升了一步文本到图像生成的效率和质量，展示了其在图像处理领域的广泛应用潜力。此方法为快速生成高质量图像提供了一种新的思路，具有重要的技术意义。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "一步文本到图像生成器通常是从预训练的多步扩散模型中提炼或微调而来，因为从头开始训练这些模型仍然具有挑战性。球面编码器作为一种新兴的替代方案，能够原生支持快速的一步生成。本文探讨了将球面编码器扩展到文本到图像生成的可能性，旨在提高生成效率和图像质量。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "作者提出了一种新的自压缩损失函数，以增强一步预测的性能，使其与模型当前的少步生成结果相匹配。这种方法使得单次生成的图像质量能够与更昂贵的多步管道相媲美。经过从头训练，模型在 GenEval 上获得了 0.82 的分数，且无需指导即可完成单次前向推理。此外，模型能够在密集的视觉潜在空间上进行零-shot 编辑，包括删除、移动、重新缩放主题的标记，或根据绘制的布局重新映射标记，所有这些操作均在一次前向推理中完成。通过在球面上插值标题或潜在变量，可以生成连贯的中间图像。经过简短的微调，模型还能够处理一步修补、扩展、空间控制和基于指令的编辑，均在一次前向推理中实现。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "本文的核心论点是，球面编码器通过引入自压缩损失函数，显著提升了一步文本到图像生成的效率和质量，展示了其在图像处理领域的广泛应用潜力。此方法为快速生成高质量图像提供了一种新的思路，具有重要的技术意义。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-14",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:90c90661316b9b43",
+      "rank": 14,
+      "group_index": 1,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "人工智能推动网络攻击激增，密码学发现引发重大震荡",
+      "summary": "一项人工智能在密码学领域的突破正在引发各行业的震荡，促使企业紧急应对网络安全挑战。该发现可能使基于晶格的加密系统面临破解风险，迫使研究人员重新开发后量子保护措施。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses a significant breakthrough in AI and cryptography that has immediate implications for the cybersecurity industry, highlighting urgent vulnerabilities and the need for new protective measures, which affects a broad range of businesses and sectors.",
+      "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "科技市场",
+      "published_at": "2026-12-03T23:47:56+00:00",
+      "time_display": "12月3日 23:47",
+      "tags": [
+        "cybersecurity",
+        "AI",
+        "cryptography",
+        "quantum computing",
+        "market impact"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "一项人工智能在密码学领域的突破正在引发各行业的震荡，促使企业紧急应对网络安全挑战。该发现可能使基于晶格的加密系统面临破解风险，迫使研究人员重新开发后量子保护措施。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "随着对人工智能驱动攻击的防御需求上升，网络安全行业正面临前所未有的压力，尤其是在经历了“黑色十月”后，该月是漏洞发现和数据泄露的高峰期。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "企业面临加密保护的紧迫性增加，尤其是在国家安全局警告企业为后量子时代做好准备后，可能导致网络安全服务需求进一步上升。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "随着对人工智能驱动攻击的防御需求上升，网络安全行业正面临前所未有的压力，尤其是在经历了“黑色十月”后，该月是漏洞发现和数据泄露的高峰期。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "企业面临加密保护的紧迫性增加，尤其是在国家安全局警告企业为后量子时代做好准备后，可能导致网络安全服务需求进一步上升。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-15",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:66aebfe88d7ec607",
+      "rank": 15,
+      "group_index": 2,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "特斯拉与 SpaceX 计划在圣诞节前宣布合并",
+      "summary": "特斯拉与 SpaceX 正在进行紧急谈判，计划在圣诞节前达成合并协议，SpaceX 的市值为 1.9 万亿美元，而特斯拉的市值为 1.7 万亿美元。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The potential merger between Tesla and SpaceX represents a significant development in the tech and automotive sectors, with implications for investors and the broader market. The article discusses the ongoing negotiations, the market capitalizations of both companies, and potential regulatory hurdles, providing readers with timely and relevant information.",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "科技市场",
+      "published_at": "2026-12-03T19:55:57+00:00",
+      "time_display": "12月3日 19:55",
+      "tags": [
+        "merger",
+        "Tesla",
+        "SpaceX",
+        "Elon Musk",
+        "market speculation"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "特斯拉与 SpaceX 正在进行紧急谈判，计划在圣诞节前达成合并协议，SpaceX 的市值为 1.9 万亿美元，而特斯拉的市值为 1.7 万亿美元。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "马斯克在 10 月份的 SpaceX 财报电话会议上表示，两家公司已成立特别委员会正式谈判合并事宜。合并若获批准，将成为历史上最大的合并案。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "如果合并成功，可能会对科技和汽车行业产生重大影响，尤其是在自动驾驶和人工智能领域。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "马斯克在 10 月份的 SpaceX 财报电话会议上表示，两家公司已成立特别委员会正式谈判合并事宜。合并若获批准，将成为历史上最大的合并案。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "如果合并成功，可能会对科技和汽车行业产生重大影响，尤其是在自动驾驶和人工智能领域。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-16",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:e5f1fa62f3f48d6a",
+      "rank": 16,
+      "group_index": 3,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "微软 6 万员工自愿离职计划临近截止日期",
+      "summary": "微软针对约 6 万名员工的自愿离职计划即将到达截止日期，预计不到 5%的符合条件员工会接受该提议。美国员工需在 12 月 9 日前做出决定。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses Microsoft's significant voluntary exit offer affecting a large portion of its workforce, which is indicative of broader trends in corporate restructuring and AI integration, making it relevant for corporate leaders and the economy.",
+      "url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "科技市场",
+      "published_at": "2026-12-03T16:44:25+00:00",
+      "time_display": "12月3日 16:44",
+      "tags": [
+        "Microsoft",
+        "AI",
+        "Workforce",
+        "Corporate Strategy",
+        "Voluntary Buyouts"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "事件概述",
+          "content": "微软针对约 6 万名员工的自愿离职计划即将到达截止日期，预计不到 5%的符合条件员工会接受该提议。美国员工需在 12 月 9 日前做出决定。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "该计划于 10 月 26 日宣布，覆盖了微软全球员工的四分之一，反映出人工智能对企业人力资源配置的影响。咨询公司 Gartner 指出，企业正在关注这一计划，以评估未来的员工结构调整。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "该计划于 10 月 26 日宣布，覆盖了微软全球员工的四分之一，反映出人工智能对企业人力资源配置的影响。咨询公司 Gartner 指出，企业正在关注这一计划，以评估未来的员工结构调整。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-17",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:4301697772991f04",
+      "rank": 17,
+      "group_index": 4,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "英伟达芯片被用于训练中国卫星 AI，伊朗随后攻击美国",
+      "summary": "根据 CNBC 的报道，英伟达的人工智能芯片被用于训练一颗由中国制造、伊朗拥有的卫星的 AI，该卫星用于瞄准美国在中东的军事基地，这引发了严重的国家安全担忧。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses significant implications of Nvidia's AI chips being used in military applications by Iran, highlighting national security concerns and export control issues, which are important for understanding U.S.-China relations and military readiness.",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "科技市场",
+      "published_at": "2026-12-03T18:01:31+00:00",
+      "time_display": "12月3日 18:01",
+      "tags": [
+        "Nvidia",
+        "AI technology",
+        "national security",
+        "export controls",
+        "military applications"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "事件概述",
+          "content": "根据 CNBC 的报道，英伟达的人工智能芯片被用于训练一颗由中国制造、伊朗拥有的卫星的 AI，该卫星用于瞄准美国在中东的军事基地，这引发了严重的国家安全担忧。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景信息",
+          "content": "英伟达的 A800 芯片在 2023 年被列入出口管制，目的是防止最先进的人工智能技术落入敌手。该卫星由中国长光卫星技术公司制造，并已被美国制裁，因为其与对美国基地的攻击有关。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景信息",
+          "content": "英伟达的 A800 芯片在 2023 年被列入出口管制，目的是防止最先进的人工智能技术落入敌手。该卫星由中国长光卫星技术公司制造，并已被美国制裁，因为其与对美国基地的攻击有关。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-18",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:989eb4886bf59fd7",
+      "rank": 18,
+      "group_index": 5,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "科技巨头呼吁加强后量子加密以应对 NSA 网络安全警告",
+      "summary": "多家科技巨头在 NSA 警告量子计算带来的安全威胁后，呼吁企业尽快采用更强的加密标准，以保护敏感信息。NSA 指出，企业需要紧急升级数字系统，以应对人工智能带来的安全风险。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses a significant cybersecurity warning from the NSA regarding the need for stronger encryption in light of quantum computing advancements, which has broad implications for businesses and the tech industry. The joint statement from major tech companies indicates a material response to a pressing issue, highlighting the urgency for organizations to adopt new standards.",
+      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "科技市场",
+      "published_at": "2026-12-03T15:00:11+00:00",
+      "time_display": "12月3日 15:00",
+      "tags": [
+        "Cybersecurity",
+        "Quantum Computing",
+        "Encryption",
+        "Tech Industry",
+        "NSA Warning"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "多家科技巨头在 NSA 警告量子计算带来的安全威胁后，呼吁企业尽快采用更强的加密标准，以保护敏感信息。NSA 指出，企业需要紧急升级数字系统，以应对人工智能带来的安全风险。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "NSA 在周三发布的警告中强调，企业必须升级其数字系统，以保护其加密系统免受新兴的安全威胁。多家科技公司，包括亚马逊、谷歌和微软，联合发表声明，支持美国政府的指导，推动组织尽快转向国家标准与技术研究所（NIST）的后量子加密标准。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "在联合声明发布后，网络安全和量子计算相关股票，如 CrowdStrike 和 IBM，在盘前交易中上涨了 6%至 10%。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "NSA 在周三发布的警告中强调，企业必须升级其数字系统，以保护其加密系统免受新兴的安全威胁。多家科技公司，包括亚马逊、谷歌和微软，联合发表声明，支持美国政府的指导，推动组织尽快转向国家标准与技术研究所（NIST）的后量子加密标准。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "在联合声明发布后，网络安全和量子计算相关股票，如 CrowdStrike 和 IBM，在盘前交易中上涨了 6%至 10%。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    }
+  ],
+  "editorial": {
+    "headline": "加密安全与人工智能的双重挑战",
+    "body": "随着Chrome计划弃用ECDSA P-256密钥和Cloudflare为后量子加密的承诺，网络安全正面临新的挑战。同时，人工智能在密码学领域的突破引发的网络攻击激增，进一步加剧了对安全性和隐私的担忧。这种变化意味着，在追求技术进步的同时，如何平衡安全与创新已成为亟待解决的问题。\n\n比尔·盖茨呼吁国会监管人工智能，强调政策制定的重要性，这显示出人工智能对经济和社会的广泛影响。技术的快速发展和潜在风险之间的紧张关系，迫使我们重新审视未来的技术治理与道德框架。",
+    "story_ids": []
+  }
+}

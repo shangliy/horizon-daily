@@ -1,8 +1,27 @@
 {
-  "latest_date": "2026-12-03",
+  "latest_date": "2026-12-04",
   "default_language": "zh",
-  "updated_at": "2026-12-03T21:57:52Z",
+  "updated_at": "2026-12-04T11:25:15Z",
   "editions": [
+    {
+      "date": "2026-12-04",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "titles": {
+        "zh": "地平线每日快报",
+        "en": "Horizon Daily"
+      },
+      "selected_count": {
+        "zh": 18,
+        "en": 18
+      },
+      "top_headline": {
+        "zh": "Chrome 计划弃用 ECDSA P-256 密钥以增强 HTTPS 安全性",
+        "en": "Chrome to Deprecate ECDSA P-256 Keys for HTTPS Security"
+      }
+    },
     {
       "date": "2026-12-03",
       "languages": [
