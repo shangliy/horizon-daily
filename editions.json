@@ -1,8 +1,27 @@
 {
-  "latest_date": "2026-12-04",
+  "latest_date": "2026-12-05",
   "default_language": "zh",
-  "updated_at": "2026-12-04T11:25:15Z",
+  "updated_at": "2026-12-05T04:00:53Z",
   "editions": [
+    {
+      "date": "2026-12-05",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "titles": {
+        "zh": "地平线每日快报",
+        "en": "Horizon Daily"
+      },
+      "selected_count": {
+        "zh": 16,
+        "en": 16
+      },
+      "top_headline": {
+        "zh": "ECC P-256 被破解的传闻引发安全讨论",
+        "en": "Rumors of ECC P-256 Being Broken Prompt Security Concerns"
+      }
+    },
     {
       "date": "2026-12-04",
       "languages": [
