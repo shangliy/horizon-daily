@@ -1,8 +1,27 @@
 {
-  "latest_date": "2026-12-05",
+  "latest_date": "2026-12-06",
   "default_language": "zh",
-  "updated_at": "2026-12-05T04:00:53Z",
+  "updated_at": "2026-12-06T03:39:36Z",
   "editions": [
+    {
+      "date": "2026-12-06",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "titles": {
+        "zh": "地平线每日快报",
+        "en": "Horizon Daily"
+      },
+      "selected_count": {
+        "zh": 18,
+        "en": 18
+      },
+      "top_headline": {
+        "zh": "OpenAI 声称构造出四维怪球，可能破解庞加莱猜想",
+        "en": "OpenAI Claims Construction of Counterexample to Smooth Poincaré Conjecture"
+      }
+    },
     {
       "date": "2026-12-05",
       "languages": [
