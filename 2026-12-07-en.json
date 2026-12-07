@@ -1,0 +1,1593 @@
+{
+  "meta": {
+    "title": "Horizon Daily",
+    "overline": "AI-CURATED BROADSHEET EDITION",
+    "subtitle": "Just enjoy the news — Horizon gathers, ranks, deduplicates, and enriches your daily signal.",
+    "edition_label": "HORIZON · GLOBAL TECH & SIGNAL",
+    "date": "2026-12-07",
+    "date_display": "Monday, December 7, 2026",
+    "updated_at": "03:56 UTC",
+    "language": "en",
+    "lang_key": "en",
+    "total_fetched": 76,
+    "selected_count": 16,
+    "avg_score": 7.6,
+    "top_score": 9.0,
+    "drop_rate": 79,
+    "source_count": 4,
+    "profile_count": 3,
+    "wire_code": "A5",
+    "index_code": "A6"
+  },
+  "ticker": [
+    {
+      "kind": "tag",
+      "label": "#AI",
+      "tag": "AI",
+      "metric": "6 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#cryptography",
+      "tag": "cryptography",
+      "metric": "3 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#open source",
+      "tag": "open source",
+      "metric": "3 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#mathematics",
+      "tag": "mathematics",
+      "metric": "2 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#research",
+      "tag": "research",
+      "metric": "2 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#machine learning",
+      "tag": "machine learning",
+      "metric": "2 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Algebraic Geometry",
+      "tag": "Algebraic Geometry",
+      "metric": "1 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Mathematics",
+      "tag": "Mathematics",
+      "metric": "1 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Singularities",
+      "tag": "Singularities",
+      "metric": "1 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Lean Prover",
+      "tag": "Lean Prover",
+      "metric": "1 items",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-1",
+      "label": "Anonymous Lean Proof Resolves Long-Standi…",
+      "metric": "▲ 9.0",
+      "delta": "hot"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-2",
+      "label": "OpenAI and Anthropic Claim Breakthrough o…",
+      "metric": "▲ 9.0",
+      "delta": "hot"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-3",
+      "label": "NSA Considers Restrictions on AI-Powered…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-4",
+      "label": "Apple Considers AI Agent App Store and Te…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-5",
+      "label": "DeepMind Open-Sources Formal Papers for L…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-10",
+      "label": "Vision2Radio: Generalizable Radio Propaga…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    }
+  ],
+  "front_page": {
+    "lead_id": "story-1",
+    "left_ids": [
+      "story-2",
+      "story-3",
+      "story-4"
+    ],
+    "right_ids": [
+      "story-10",
+      "story-11"
+    ],
+    "spotlight_left_ids": [
+      "story-10",
+      "story-11",
+      "story-3",
+      "story-6"
+    ],
+    "spotlight_right_ids": [
+      "story-6",
+      "story-7",
+      "story-3",
+      "story-9"
+    ]
+  },
+  "sections": [
+    {
+      "code": "A2",
+      "dom_id": "sec-tech-news",
+      "profile_id": "tech-news",
+      "name": "Technology News",
+      "item_ids": [
+        "story-1",
+        "story-2",
+        "story-3",
+        "story-4",
+        "story-5",
+        "story-6",
+        "story-7",
+        "story-8",
+        "story-9"
+      ]
+    },
+    {
+      "code": "A3",
+      "dom_id": "sec-tech-blog",
+      "profile_id": "tech-blog",
+      "name": "Technology Blog",
+      "item_ids": [
+        "story-10",
+        "story-11"
+      ]
+    },
+    {
+      "code": "A4",
+      "dom_id": "sec-finance-news",
+      "profile_id": "finance-news",
+      "name": "Financial News",
+      "item_ids": [
+        "story-12",
+        "story-13",
+        "story-14",
+        "story-15",
+        "story-16"
+      ]
+    }
+  ],
+  "wire": [
+    {
+      "id": "wire-community",
+      "title": "COMMUNITY · HN & REDDIT",
+      "style": "numbered",
+      "item_ids": [
+        "story-1",
+        "story-3",
+        "story-6",
+        "story-7",
+        "story-8",
+        "story-9"
+      ]
+    },
+    {
+      "id": "wire-builders",
+      "title": "OPEN SOURCE, BLUESKY & X",
+      "style": "badged",
+      "item_ids": []
+    },
+    {
+      "id": "wire-editorial",
+      "title": "PAPERS, MEDIA & POLYMARKET",
+      "style": "kicker",
+      "item_ids": [
+        "story-2",
+        "story-4",
+        "story-5",
+        "story-10",
+        "story-11",
+        "story-12",
+        "story-13",
+        "story-14"
+      ]
+    }
+  ],
+  "source_breakdown": [
+    {
+      "source_type": "hackernews",
+      "label": "Hacker News",
+      "count": 6,
+      "pct": 38
+    },
+    {
+      "source_type": "rss",
+      "label": "RSS Feed",
+      "count": 6,
+      "pct": 38
+    },
+    {
+      "source_type": "telegram",
+      "label": "Telegram",
+      "count": 2,
+      "pct": 12
+    },
+    {
+      "source_type": "arxiv",
+      "label": "arXiv",
+      "count": 2,
+      "pct": 12
+    }
+  ],
+  "top_tags": [
+    {
+      "tag": "AI",
+      "count": 6
+    },
+    {
+      "tag": "cryptography",
+      "count": 3
+    },
+    {
+      "tag": "open source",
+      "count": 3
+    },
+    {
+      "tag": "mathematics",
+      "count": 2
+    },
+    {
+      "tag": "research",
+      "count": 2
+    },
+    {
+      "tag": "machine learning",
+      "count": 2
+    },
+    {
+      "tag": "Algebraic Geometry",
+      "count": 1
+    },
+    {
+      "tag": "Mathematics",
+      "count": 1
+    },
+    {
+      "tag": "Singularities",
+      "count": 1
+    },
+    {
+      "tag": "Lean Prover",
+      "count": 1
+    },
+    {
+      "tag": "Research",
+      "count": 1
+    },
+    {
+      "tag": "topology",
+      "count": 1
+    },
+    {
+      "tag": "Poincaré conjecture",
+      "count": 1
+    },
+    {
+      "tag": "OpenAI",
+      "count": 1
+    },
+    {
+      "tag": "theoretical computer science",
+      "count": 1
+    },
+    {
+      "tag": "national security",
+      "count": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "story-1",
+      "item_id": "hackernews:story:50790089",
+      "rank": 1,
+      "group_index": 1,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Anonymous Lean Proof Resolves Long-Standing Singularities Problem",
+      "summary": "A significant breakthrough in Algebraic Geometry has been achieved with an anonymous proof resolving a 60-year-old problem related to singularities. This result has garnered considerable interest within the mathematical community, highlighting its potential impact on the field.",
+      "score": 9.0,
+      "score_display": "9.0",
+      "reason": "The content discusses a significant breakthrough in Algebraic Geometry regarding the resolution of singularities, a problem that has been open for 60 years and is historically linked to major mathematical achievements. The community's engagement reflects its importance and potential impact on the field.",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "domain": "math.ias.edu",
+      "discussion_url": "https://news.ycombinator.com/item?id=50790089",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "fireflysentinel",
+      "author": "fireflysentinel",
+      "category": "AI News",
+      "published_at": "2026-12-07T01:58:58+00:00",
+      "time_display": "Dec 7 · 01:58",
+      "tags": [
+        "Algebraic Geometry",
+        "Mathematics",
+        "Singularities",
+        "Lean Prover",
+        "Research"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary of the Breakthrough",
+          "content": "A significant breakthrough in Algebraic Geometry has been achieved with an anonymous proof resolving a 60-year-old problem related to singularities. This result has garnered considerable interest within the mathematical community, highlighting its potential impact on the field.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on Singularities in Algebraic Geometry",
+          "content": "The resolution of singularities is a central problem in Algebraic Geometry that has been studied for over 60 years. This problem involves finding ways to 'smooth out' singular points in algebraic varieties, which are crucial for understanding their geometric properties. The significance of this breakthrough is underscored by its historical connection to major achievements in the field, including the work of Heisuke Hironaka, who received the Fields Medal for a restricted version of this problem.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact on the Mathematical Community",
+          "content": "The resolution of this long-standing problem may influence future research directions in Algebraic Geometry and related fields, potentially leading to new insights and developments.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Reactions",
+          "content": "Community members have expressed excitement about the breakthrough, noting its historical significance and questioning the implications of an anonymous contributor achieving such a result. Some have drawn parallels to past achievements in the field, such as Heisuke Hironaka's work.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on Singularities in Algebraic Geometry",
+          "content": "The resolution of singularities is a central problem in Algebraic Geometry that has been studied for over 60 years. This problem involves finding ways to 'smooth out' singular points in algebraic varieties, which are crucial for understanding their geometric properties. The significance of this breakthrough is underscored by its historical connection to major achievements in the field, including the work of Heisuke Hironaka, who received the Fields Medal for a restricted version of this problem.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact on the Mathematical Community",
+          "content": "The resolution of this long-standing problem may influence future research directions in Algebraic Geometry and related fields, potentially leading to new insights and developments.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Reactions",
+          "content": "Community members have expressed excitement about the breakthrough, noting its historical significance and questioning the implications of an anonymous contributor achieving such a result. Some have drawn parallels to past achievements in the field, such as Heisuke Hironaka's work.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [
+        "146 pts",
+        "47 comments"
+      ],
+      "engagement_weight": 290,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-2",
+      "item_id": "rss:www.techmeme.com_feed.xml:4f1d7de8e18e40ac",
+      "rank": 2,
+      "group_index": 2,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "OpenAI and Anthropic Claim Breakthrough on Smooth 4D Poincaré Conjecture",
+      "summary": "OpenAI has claimed to refute the smooth 4D Poincaré conjecture, a significant problem in topology, with Anthropic's Levent Alpöge reportedly achieving similar results. This advancement could have substantial implications for mathematics and related fields, marking a notable breakthrough in theoretical concepts.",
+      "score": 9.0,
+      "score_display": "9.0",
+      "reason": "The claim of refuting the smooth 4D Poincaré conjecture represents a significant breakthrough in topology, which could have far-reaching implications in mathematics and related fields, making it highly relevant for readers interested in advanced theoretical concepts.",
+      "url": "https://www.techmeme.com/261206/p17#a261206p17",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI News",
+      "published_at": "2026-12-07T02:30:01+00:00",
+      "time_display": "Dec 7 · 02:30",
+      "tags": [
+        "topology",
+        "Poincaré conjecture",
+        "OpenAI",
+        "mathematics",
+        "theoretical computer science"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary of Findings",
+          "content": "OpenAI has claimed to refute the smooth 4D Poincaré conjecture, a significant problem in topology, with Anthropic's Levent Alpöge reportedly achieving similar results. This advancement could have substantial implications for mathematics and related fields, marking a notable breakthrough in theoretical concepts.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on the Poincaré Conjecture",
+          "content": "The smooth 4D Poincaré conjecture is a significant problem in topology that has remained unresolved for many years. It is a specific case of the generalized Poincaré conjecture, which concerns the characterization of 4-dimensional manifolds and their properties. Previous attempts to prove or disprove this conjecture have been a central focus in mathematical research, making any new claims of resolution particularly noteworthy.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on the Poincaré Conjecture",
+          "content": "The smooth 4D Poincaré conjecture is a significant problem in topology that has remained unresolved for many years. It is a specific case of the generalized Poincaré conjecture, which concerns the characterization of 4-dimensional manifolds and their properties. Previous attempts to prove or disprove this conjecture have been a central focus in mathematical research, making any new claims of resolution particularly noteworthy.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "OpenAI claims another maths breakthrough as Poincaré ...",
+          "url": "https://www.nature.com/articles/d41586-026-03994-0",
+          "domain": "nature.com"
+        },
+        {
+          "id": "tool-1-2",
+          "title": "OpenAI Reports Six Manuscripts Disprove 4D Smooth Poincaré ...",
+          "url": "https://www.unite.ai/openai-reports-six-manuscripts-disprove-4d-smooth-poincare-conjecture/",
+          "domain": "unite.ai"
+        }
+      ],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-3",
+      "item_id": "hackernews:story:50787397",
+      "rank": 3,
+      "group_index": 3,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "NSA Considers Restrictions on AI-Powered Cryptography Research",
+      "summary": "The NSA is contemplating significant restrictions on AI-driven cryptography research, which could include requiring security clearances for researchers and prioritizing NSA review of findings. This consideration follows requests made to Google, OpenAI, and Anthropic to pause their AI cryptography work. If implemented, these restrictions would represent the most stringent controls on cryptographic technology in the U.S. since the 1990s.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses the NSA's potential restrictions on AI-powered cryptography, which raises significant implications for the future of cryptography and national security, making it a timely and important development in the field.",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "domain": "reuters.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50787397",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "m-hodges",
+      "author": "m-hodges",
+      "category": "AI News",
+      "published_at": "2026-12-06T20:29:13+00:00",
+      "time_display": "Dec 6 · 20:29",
+      "tags": [
+        "cryptography",
+        "AI",
+        "national security",
+        "technology policy",
+        "software engineering"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "The NSA is contemplating significant restrictions on AI-driven cryptography research, which could include requiring security clearances for researchers and prioritizing NSA review of findings. This consideration follows requests made to Google, OpenAI, and Anthropic to pause their AI cryptography work. If implemented, these restrictions would represent the most stringent controls on cryptographic technology in the U.S. since the 1990s.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on NSA's AI Cryptography Considerations",
+          "content": "The NSA's consideration of restrictions on AI-driven cryptography follows a history of regulatory scrutiny over encryption technologies, particularly since the 1990s when the U.S. government imposed strict controls on cryptographic software. Recent advancements in AI have raised concerns about the potential for these technologies to undermine existing encryption methods, prompting the NSA to seek a more proactive role in overseeing AI research related to cryptography.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "These potential restrictions may hinder the progress of AI cryptography research, affecting innovation and collaboration within the field, as companies may be forced to comply with government oversight and limitations.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Discussion",
+          "content": "Some commenters express concern that the NSA's actions reflect a belief in significant vulnerabilities within existing cryptographic schemes, while others question the authority of the NSA to impose such restrictions. Opinions vary on the implications for the future of encryption and research freedom.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on NSA's AI Cryptography Considerations",
+          "content": "The NSA's consideration of restrictions on AI-driven cryptography follows a history of regulatory scrutiny over encryption technologies, particularly since the 1990s when the U.S. government imposed strict controls on cryptographic software. Recent advancements in AI have raised concerns about the potential for these technologies to undermine existing encryption methods, prompting the NSA to seek a more proactive role in overseeing AI research related to cryptography.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "These potential restrictions may hinder the progress of AI cryptography research, affecting innovation and collaboration within the field, as companies may be forced to comply with government oversight and limitations.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Discussion",
+          "content": "Some commenters express concern that the NSA's actions reflect a belief in significant vulnerabilities within existing cryptographic schemes, while others question the authority of the NSA to impose such restrictions. Opinions vary on the implications for the future of encryption and research freedom.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [
+        "200 pts",
+        "191 comments"
+      ],
+      "engagement_weight": 632,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-4",
+      "item_id": "rss:www.techmeme.com_feed.xml:01e495162407319f",
+      "rank": 4,
+      "group_index": 4,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Apple Considers AI Agent App Store and TechWoven Replacement",
+      "summary": "Apple is reportedly exploring the creation of a dedicated App Store for AI agents and a replacement for its TechWoven technology. This strategic shift aims to integrate AI more deeply into iOS, potentially allowing users to download applications that automatically install corresponding AI agents. These developments indicate a significant evolution in Apple's approach to software for the AI era.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses significant developments at Apple regarding the integration of AI into iOS, including the potential creation of an App Store for AI agents and a replacement for existing technology, which could have a substantial impact on the software ecosystem.",
+      "url": "https://www.techmeme.com/261206/p7#a261206p7",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI News",
+      "published_at": "2026-12-06T16:20:16+00:00",
+      "time_display": "Dec 6 · 16:20",
+      "tags": [
+        "Apple",
+        "AI",
+        "iOS",
+        "App Store",
+        "TechWoven"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Apple is reportedly exploring the creation of a dedicated App Store for AI agents and a replacement for its TechWoven technology. This strategic shift aims to integrate AI more deeply into iOS, potentially allowing users to download applications that automatically install corresponding AI agents. These developments indicate a significant evolution in Apple's approach to software for the AI era.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on Apple's AI Strategy",
+          "content": "Apple is reportedly considering a dedicated App Store for AI agents, which would allow users to download applications that automatically install associated AI functionalities. This follows a trend where Apple is rethinking its software strategy to better integrate AI capabilities into its ecosystem, particularly with the upcoming iOS 27, which includes mechanisms for AI extensions like 'Ask ChatGPT'.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "If implemented, the new App Store for AI agents could maintain Apple's existing App Store revenue model while adapting to the growing demand for AI integration in applications. However, this shift may also affect revenue streams from traditional app sales.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on Apple's AI Strategy",
+          "content": "Apple is reportedly considering a dedicated App Store for AI agents, which would allow users to download applications that automatically install associated AI functionalities. This follows a trend where Apple is rethinking its software strategy to better integrate AI capabilities into its ecosystem, particularly with the upcoming iOS 27, which includes mechanisms for AI extensions like 'Ask ChatGPT'.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "If implemented, the new App Store for AI agents could maintain Apple's existing App Store revenue model while adapting to the growing demand for AI integration in applications. However, this shift may also affect revenue streams from traditional app sales.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Apple reportedly discusses an App Store for AI agents ...",
+          "url": "https://letsdatascience.com/news/apple-reportedly-discusses-an-app-store-for-ai-agents-bloomb-852edbe1",
+          "domain": "letsdatascience.com"
+        },
+        {
+          "id": "tool-1-2",
+          "title": "Apple Discusses AI Agent App Store, Exploring Leather-Like ...",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
+          "domain": "bloomberg.com"
+        }
+      ],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-5",
+      "item_id": "telegram:zaihuapd:45606",
+      "rank": 5,
+      "group_index": 5,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "DeepMind Open-Sources Formal Papers for Large-Scale Verification",
+      "summary": "DeepMind has open-sourced Formal Papers, a project that provides large-scale formal verification for AI-generated academic papers. This initiative includes 43 repositories and nearly 28,000 formalized codes, with 1,109 papers flagged for potentially erroneous conclusions. The project utilizes the Lean 4 kernel for verification.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The release of DeepMind's Formal Papers represents a significant development in the field of formal verification, providing a valuable resource for researchers and practitioners in AI and computer science. The scale of the project and the inclusion of potentially erroneous conclusions highlight its importance for ongoing research and validation efforts.",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "domain": "github.com",
+      "discussion_url": null,
+      "source_type": "telegram",
+      "source_label": "Telegram",
+      "sub_source": "zaihuapd",
+      "author": "zaihuapd",
+      "category": "Tech Flash",
+      "published_at": "2026-12-07T00:19:02+00:00",
+      "time_display": "Dec 7 · 00:19",
+      "tags": [
+        "DeepMind",
+        "formal verification",
+        "AI",
+        "open source",
+        "research"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "DeepMind has open-sourced Formal Papers, a project that provides large-scale formal verification for AI-generated academic papers. This initiative includes 43 repositories and nearly 28,000 formalized codes, with 1,109 papers flagged for potentially erroneous conclusions. The project utilizes the Lean 4 kernel for verification.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on Formal Verification",
+          "content": "Formal verification is a process used to prove the correctness of algorithms and systems through mathematical methods. DeepMind's release of Formal Papers builds on previous efforts in formal verification, particularly in the context of AI-generated content, by providing a large-scale repository of machine-checked formalizations in Lean 4, which is a proof assistant used for formalizing mathematical proofs.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "This release offers researchers and practitioners in AI and computer science a significant resource for validating the correctness of AI-generated academic work, potentially improving the reliability of research outputs.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on Formal Verification",
+          "content": "Formal verification is a process used to prove the correctness of algorithms and systems through mathematical methods. DeepMind's release of Formal Papers builds on previous efforts in formal verification, particularly in the context of AI-generated content, by providing a large-scale repository of machine-checked formalizations in Lean 4, which is a proof assistant used for formalizing mathematical proofs.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "This release offers researchers and practitioners in AI and computer science a significant resource for validating the correctness of AI-generated academic work, potentially improving the reliability of research outputs.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-6",
+      "item_id": "hackernews:story:50784883",
+      "rank": 6,
+      "group_index": 6,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Open-Source Models as Research Assistants for Mathematicians",
+      "summary": "The article discusses how open-source models, particularly Tencent's Hy4, can assist mathematicians by solving complex mathematical problems. Notably, Hy4 has solved 52 problems directly and contributed to solving 13 additional problems when paired with the HyProver system, showcasing the potential of these models as effective research assistants. The findings highlight the capabilities of these models despite their relatively smaller size compared to other systems.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses the application of open-source models in solving mathematical problems, presenting notable results and community insights that highlight the potential of these models as research assistants. The technical depth and relevance to AI and software engineering make it a valuable read, though it may not represent a groundbreaking shift in the field.",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "domain": "hy.tencent.ai",
+      "discussion_url": "https://news.ycombinator.com/item?id=50784883",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "iamjs",
+      "author": "iamjs",
+      "category": "AI News",
+      "published_at": "2026-12-06T16:04:41+00:00",
+      "time_display": "Dec 6 · 16:04",
+      "tags": [
+        "open source",
+        "artificial intelligence",
+        "machine learning",
+        "mathematics",
+        "research"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary of Findings",
+          "content": "The article discusses how open-source models, particularly Tencent's Hy4, can assist mathematicians by solving complex mathematical problems. Notably, Hy4 has solved 52 problems directly and contributed to solving 13 additional problems when paired with the HyProver system, showcasing the potential of these models as effective research assistants. The findings highlight the capabilities of these models despite their relatively smaller size compared to other systems.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on Open-Source Models in Mathematics",
+          "content": "Tencent's Hy4 model, released in August 2026, is a large language model with 770 billion parameters designed for various productivity tasks, including scientific research. In a recent evaluation, Hy4 successfully solved 65 out of 140 curated open mathematical problems, demonstrating its potential as a research assistant for mathematicians. However, it still lags behind proprietary models in certain advanced benchmarks, particularly in research-level mathematics.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact on Mathematical Research",
+          "content": "The successful application of open-source models like Hy4 in solving mathematical problems suggests that researchers can leverage these tools to enhance their problem-solving capabilities, potentially accelerating advancements in the field of mathematics.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Insights",
+          "content": "Community members have noted the impressive performance of Hy4 despite its smaller size compared to other models, while also discussing the importance of the Lean system in the problem-solving process. Some commenters expressed skepticism about the overall intelligence of open-source models compared to proprietary ones.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on Open-Source Models in Mathematics",
+          "content": "Tencent's Hy4 model, released in August 2026, is a large language model with 770 billion parameters designed for various productivity tasks, including scientific research. In a recent evaluation, Hy4 successfully solved 65 out of 140 curated open mathematical problems, demonstrating its potential as a research assistant for mathematicians. However, it still lags behind proprietary models in certain advanced benchmarks, particularly in research-level mathematics.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact on Mathematical Research",
+          "content": "The successful application of open-source models like Hy4 in solving mathematical problems suggests that researchers can leverage these tools to enhance their problem-solving capabilities, potentially accelerating advancements in the field of mathematics.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Insights",
+          "content": "Community members have noted the impressive performance of Hy4 despite its smaller size compared to other models, while also discussing the importance of the Lean system in the problem-solving process. Some commenters expressed skepticism about the overall intelligence of open-source models compared to proprietary ones.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-2",
+          "title": "Research - Tencent Hy",
+          "url": "https://tencent.ai/research",
+          "domain": "tencent.ai"
+        },
+        {
+          "id": "tool-1-3",
+          "title": "Tencent Releases and Open-Sources Tencent Hy4 preview",
+          "url": "https://www.tencent.com/tencent-releases-and-open-sources-tencent-hy4-preview/",
+          "domain": "tencent.com"
+        }
+      ],
+      "engagement": [
+        "820 pts",
+        "297 comments"
+      ],
+      "engagement_weight": 1464,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-7",
+      "item_id": "hackernews:story:50783316",
+      "rank": 7,
+      "group_index": 7,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Local AI Models Now Considered Sufficient for Many Tasks",
+      "summary": "The article discusses the advancements in local AI models, particularly highlighting the Qwen 3.8-27B model, which is now seen as capable of handling a wide range of tasks effectively. Community discussions indicate a growing confidence in the performance of these models, suggesting they may be sufficient for various applications without relying on cloud-based solutions.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses the growing capabilities of local models in AI, particularly highlighting specific models like Qwen 3.8-27B. The community engagement reflects a meaningful debate on the effectiveness and reliability of these models, which is relevant for readers interested in AI and machine learning advancements.",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "domain": "potluria.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50783316",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "potluri",
+      "author": "potluri",
+      "category": "AI News",
+      "published_at": "2026-12-06T12:32:50+00:00",
+      "time_display": "Dec 6 · 12:32",
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "Local Models",
+        "Community Discussion"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "The article discusses the advancements in local AI models, particularly highlighting the Qwen 3.8-27B model, which is now seen as capable of handling a wide range of tasks effectively. Community discussions indicate a growing confidence in the performance of these models, suggesting they may be sufficient for various applications without relying on cloud-based solutions.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Advancements in Local AI Models",
+          "content": "Recent developments in local AI models, particularly with the introduction of models like Qwen 3.8-27B, have led to increased confidence in their capabilities for various tasks. This shift reflects a growing trend where users are finding local models sufficient for their needs, as evidenced by community discussions and comparisons with previous models.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "Users considering local AI models may find that models like Qwen 3.8-27B provide adequate performance for their needs, potentially reducing reliance on cloud services and addressing concerns around data privacy and cost.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Discussion",
+          "content": "Community members express mixed experiences with local models, with some praising Qwen 3.8-27B for its capabilities, while others caution that performance can vary significantly based on specific use cases and hardware setups.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Advancements in Local AI Models",
+          "content": "Recent developments in local AI models, particularly with the introduction of models like Qwen 3.8-27B, have led to increased confidence in their capabilities for various tasks. This shift reflects a growing trend where users are finding local models sufficient for their needs, as evidenced by community discussions and comparisons with previous models.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "Users considering local AI models may find that models like Qwen 3.8-27B provide adequate performance for their needs, potentially reducing reliance on cloud services and addressing concerns around data privacy and cost.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Discussion",
+          "content": "Community members express mixed experiences with local models, with some praising Qwen 3.8-27B for its capabilities, while others caution that performance can vary significantly based on specific use cases and hardware setups.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [
+        "541 pts",
+        "428 comments"
+      ],
+      "engagement_weight": 1447,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-8",
+      "item_id": "hackernews:story:50788025",
+      "rank": 8,
+      "group_index": 8,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Open Source Firmware Released for MediaTek MT7601U USB WiFi Cards",
+      "summary": "Open source firmware for MediaTek MT7601U USB WiFi cards has been released, allowing users to replace proprietary firmware. This development encourages innovation and community engagement in open source hardware, particularly for those interested in customizing their WiFi devices.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The release of open source firmware for MediaTek MT7601U USB WiFi cards represents an important development in the context of open source hardware and software, particularly for users looking to replace proprietary firmware. The community engagement indicates a significant interest in the implications of this work, especially regarding potential applications and future developments.",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "domain": "github.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50788025",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "mateusz6768",
+      "author": "mateusz6768",
+      "category": "AI News",
+      "published_at": "2026-12-06T21:33:36+00:00",
+      "time_display": "Dec 6 · 21:33",
+      "tags": [
+        "open source",
+        "firmware",
+        "WiFi",
+        "hardware",
+        "community"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Open source firmware for MediaTek MT7601U USB WiFi cards has been released, allowing users to replace proprietary firmware. This development encourages innovation and community engagement in open source hardware, particularly for those interested in customizing their WiFi devices.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on MediaTek MT7601U Firmware",
+          "content": "The MediaTek MT7601U is a USB WiFi adapter that has historically relied on proprietary firmware, limiting user customization and innovation. The release of open source firmware allows users to replace this proprietary software, which can enhance compatibility with various operating systems, particularly Linux, and foster community-driven development.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "This release enables users to install alternative firmware on their devices, potentially improving compatibility with Linux and fostering new project ideas within the community.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Discussion",
+          "content": "Community members expressed excitement about the potential applications of the firmware, with discussions on modifying functionality and the future of firmware development, particularly in relation to AI-driven reverse engineering.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on MediaTek MT7601U Firmware",
+          "content": "The MediaTek MT7601U is a USB WiFi adapter that has historically relied on proprietary firmware, limiting user customization and innovation. The release of open source firmware allows users to replace this proprietary software, which can enhance compatibility with various operating systems, particularly Linux, and foster community-driven development.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "This release enables users to install alternative firmware on their devices, potentially improving compatibility with Linux and fostering new project ideas within the community.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Discussion",
+          "content": "Community members expressed excitement about the potential applications of the firmware, with discussions on modifying functionality and the future of firmware development, particularly in relation to AI-driven reverse engineering.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [
+        "130 pts",
+        "35 comments"
+      ],
+      "engagement_weight": 250,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-9",
+      "item_id": "hackernews:story:50785772",
+      "rank": 9,
+      "group_index": 9,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Exploring the Feasibility of Breaking Elliptic Curves",
+      "summary": "The article discusses the potential for breaking elliptic curves, a critical aspect of cryptographic security. It highlights the challenges and feasibility of demonstrating attacks on various elliptic curves, suggesting that while breaking widely used curves like P-256 remains difficult, there may be opportunities to explore model curves with lower security. This topic has sparked a thoughtful discussion within the cryptography community.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The content discusses the potential for breaking elliptic curves, which is a relevant topic in cryptography and could have significant implications for security practices. The community comments indicate a thoughtful discussion on the topic, suggesting that it is of interest to those in the field, though it may not represent a groundbreaking development.",
+      "url": "https://ecdlp.live/",
+      "domain": "ecdlp.live",
+      "discussion_url": "https://news.ycombinator.com/item?id=50785772",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "grittygrease",
+      "author": "grittygrease",
+      "category": "AI News",
+      "published_at": "2026-12-06T17:44:04+00:00",
+      "time_display": "Dec 6 · 17:44",
+      "tags": [
+        "cryptography",
+        "elliptic curves",
+        "security",
+        "AI",
+        "community discussion"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary of Findings",
+          "content": "The article discusses the potential for breaking elliptic curves, a critical aspect of cryptographic security. It highlights the challenges and feasibility of demonstrating attacks on various elliptic curves, suggesting that while breaking widely used curves like P-256 remains difficult, there may be opportunities to explore model curves with lower security. This topic has sparked a thoughtful discussion within the cryptography community.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Context on Elliptic Curve Cryptography",
+          "content": "Elliptic curve cryptography (ECC) is widely used for securing communications and data, relying on the difficulty of solving the Elliptic Curve Discrete Logarithm Problem (ECDLP). Recent discussions, including a December 2026 NSA advisory, highlight concerns that advancements in AI-driven cryptanalysis may threaten the security of these algorithms, prompting a reevaluation of their safety in cryptographic applications.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact on Cryptographic Practices",
+          "content": "The exploration of breaking elliptic curves could lead to a reevaluation of cryptographic practices, particularly concerning the security of existing systems that rely on elliptic curve cryptography. As discussions evolve, organizations may need to consider updating their security measures to address potential vulnerabilities.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Insights",
+          "content": "Community comments reflect a mix of interest and skepticism regarding the feasibility of breaking elliptic curves. Some users, like Nick Sullivan, suggest that demonstrating attacks on simpler models could be valuable, while others express disappointment in the article's approach or raise concerns about specific curves like BN254.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Context on Elliptic Curve Cryptography",
+          "content": "Elliptic curve cryptography (ECC) is widely used for securing communications and data, relying on the difficulty of solving the Elliptic Curve Discrete Logarithm Problem (ECDLP). Recent discussions, including a December 2026 NSA advisory, highlight concerns that advancements in AI-driven cryptanalysis may threaten the security of these algorithms, prompting a reevaluation of their safety in cryptographic applications.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact on Cryptographic Practices",
+          "content": "The exploration of breaking elliptic curves could lead to a reevaluation of cryptographic practices, particularly concerning the security of existing systems that rely on elliptic curve cryptography. As discussions evolve, organizations may need to consider updating their security measures to address potential vulnerabilities.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Insights",
+          "content": "Community comments reflect a mix of interest and skepticism regarding the feasibility of breaking elliptic curves. Some users, like Nick Sullivan, suggest that demonstrating attacks on simpler models could be valuable, while others express disappointment in the article's approach or raise concerns about specific curves like BN254.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "NSA Urgent PQC Advisory 2026: Elliptic Curve Cryptography at ...",
+          "url": "https://aviatrix.ai/threat-research-center/nsa-post-quantum-cryptography-transition-elliptic-curve-2026/",
+          "domain": "aviatrix.ai"
+        }
+      ],
+      "engagement": [
+        "238 pts",
+        "69 comments"
+      ],
+      "engagement_weight": 426,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-10",
+      "item_id": "arxiv:paper:2612.07512v1",
+      "rank": 10,
+      "group_index": 1,
+      "profile_id": "tech-blog",
+      "profile_name": "Technology Blog",
+      "title": "Vision2Radio: Generalizable Radio Propagation Prediction from Multi-View Images",
+      "summary": "Vision2Radio introduces a method for predicting radio propagation using multi-view images, significantly improving accuracy without extensive RF measurements.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article presents a novel approach to radio propagation prediction using multi-view images, demonstrating substantial technical depth and practical implications. It provides concrete implementation details and evidence of performance improvements over existing methods, making it useful for practitioners in related fields.",
+      "url": "https://arxiv.org/abs/2612.07512v1",
+      "domain": "arxiv.org",
+      "discussion_url": null,
+      "source_type": "arxiv",
+      "source_label": "arXiv",
+      "sub_source": "arXiv (cs.CV)",
+      "author": "Chaozheng Wen, Chenghong Bian, Hongze Chen et al.",
+      "category": "AI Research",
+      "published_at": "2026-12-04T13:59:27+00:00",
+      "time_display": "Dec 4 · 13:59",
+      "tags": [
+        "radio propagation",
+        "machine learning",
+        "computer vision",
+        "signal processing"
+      ],
+      "blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Predicting radio propagation in indoor environments traditionally relies on extensive radio frequency (RF) measurements or detailed scene models that include electromagnetic material properties. However, these methods can be cumbersome and impractical. Vision2Radio addresses this challenge by leveraging multi-view photographs, which are more readily available but typically provide only an approximate representation of the environment's geometry and surface interactions with radio waves.",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "Solution",
+          "content": "Vision2Radio introduces a novel approach that connects scene-wide propagation modeling with receiver-centered directional reasoning, allowing it to predict radio responses from multi-view RGB images without needing to estimate electromagnetic material parameters. The method creates a reusable representation based on photo-derived geometry and visual features, conditioned on the transmitter's location. It utilizes receiver queries that integrate global context with geometric support organized by direction and distance to accurately predict path gain (PG) and normalized power angular spectra (PAS). The model is trained across various scenes, enabling it to make predictions in new indoor environments without requiring RF measurements or parameter updates specific to those scenes. This cross-scene training allows for dense three-dimensional radio mapping without the need for explicit propagation-path tracing during inference. In tests on simulated scenes, Vision2Radio achieved a 42% reduction in PG mean absolute error compared to traditional ray tracing methods, and further experiments with real-world RF measurements confirmed the model's adaptability to specific environments.",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "Takeaway",
+          "content": "Vision2Radio demonstrates a significant advancement in radio propagation prediction by effectively utilizing multi-view images, reducing reliance on extensive RF measurements while improving accuracy. This approach has broader implications for enhancing radio mapping and signal processing in complex indoor environments.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Predicting radio propagation in indoor environments traditionally relies on extensive radio frequency (RF) measurements or detailed scene models that include electromagnetic material properties. However, these methods can be cumbersome and impractical. Vision2Radio addresses this challenge by leveraging multi-view photographs, which are more readily available but typically provide only an approximate representation of the environment's geometry and surface interactions with radio waves.",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "Solution",
+          "content": "Vision2Radio introduces a novel approach that connects scene-wide propagation modeling with receiver-centered directional reasoning, allowing it to predict radio responses from multi-view RGB images without needing to estimate electromagnetic material parameters. The method creates a reusable representation based on photo-derived geometry and visual features, conditioned on the transmitter's location. It utilizes receiver queries that integrate global context with geometric support organized by direction and distance to accurately predict path gain (PG) and normalized power angular spectra (PAS). The model is trained across various scenes, enabling it to make predictions in new indoor environments without requiring RF measurements or parameter updates specific to those scenes. This cross-scene training allows for dense three-dimensional radio mapping without the need for explicit propagation-path tracing during inference. In tests on simulated scenes, Vision2Radio achieved a 42% reduction in PG mean absolute error compared to traditional ray tracing methods, and further experiments with real-world RF measurements confirmed the model's adaptability to specific environments.",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "Takeaway",
+          "content": "Vision2Radio demonstrates a significant advancement in radio propagation prediction by effectively utilizing multi-view images, reducing reliance on extensive RF measurements while improving accuracy. This approach has broader implications for enhancing radio mapping and signal processing in complex indoor environments.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-11",
+      "item_id": "arxiv:paper:2612.07500v1",
+      "rank": 11,
+      "group_index": 2,
+      "profile_id": "tech-blog",
+      "profile_name": "Technology Blog",
+      "title": "Three Types of Cost-Aware LLM Routing",
+      "summary": "The article categorizes cost-aware LLM routing into three types and proposes a unified evaluation framework, enhancing understanding of resource allocation in AI.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article provides substantial technical depth by categorizing cost-aware LLM routing into three distinct types and establishing a unified evaluation framework. It offers concrete implementation insights and addresses trade-offs in a systematic manner, making it useful for practitioners looking to optimize model selection based on economic considerations.",
+      "url": "https://arxiv.org/abs/2612.07500v1",
+      "domain": "arxiv.org",
+      "discussion_url": null,
+      "source_type": "arxiv",
+      "source_label": "arXiv",
+      "sub_source": "arXiv (cs.AI)",
+      "author": "Guannan Lai, Gelin Bian, Jun-Peng Jiang et al.",
+      "category": "AI Research",
+      "published_at": "2026-12-04T13:54:47+00:00",
+      "time_display": "Dec 4 · 13:54",
+      "tags": [
+        "cost-aware AI",
+        "LLM routing",
+        "model selection",
+        "economic evaluation",
+        "resource optimization"
+      ],
+      "blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Cost-aware artificial intelligence aims to achieve high intelligence levels while minimizing resource usage. Large language model (LLM) routing facilitates this by enabling dynamic model selection based on varying model capabilities and inference costs. However, existing methods for cost-aware routing often lack clear distinctions, making it challenging to compare their effectiveness across different economic contexts.",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "Solution",
+          "content": "The authors categorize cost-aware LLM routing into three types: marginal-cost routing (MCR), individual-cost routing (ICR), and aggregate-cost routing (ACR). MCR evaluates quality improvements against additional costs, ICR focuses on optimizing response quality within individual budgets, and ACR distributes a shared budget across multiple queries for overall quality enhancement. They propose a unified evaluation framework that assesses prediction accuracy and quality-cost trade-offs tailored to each routing type. Through experiments involving eight routing methods, they demonstrate that similar quality-cost frontiers can yield different outcomes in meeting specific cost objectives. The study also explores the mathematical relationships among the routing types and how prediction errors influence routing decisions, aiming to clarify the field and guide future routing method design and evaluation.",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "Takeaway",
+          "content": "This work enhances the understanding of cost-aware LLM routing by providing a structured framework for evaluating different routing strategies, ultimately guiding practitioners in optimizing model selection based on economic considerations.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Cost-aware artificial intelligence aims to achieve high intelligence levels while minimizing resource usage. Large language model (LLM) routing facilitates this by enabling dynamic model selection based on varying model capabilities and inference costs. However, existing methods for cost-aware routing often lack clear distinctions, making it challenging to compare their effectiveness across different economic contexts.",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "Solution",
+          "content": "The authors categorize cost-aware LLM routing into three types: marginal-cost routing (MCR), individual-cost routing (ICR), and aggregate-cost routing (ACR). MCR evaluates quality improvements against additional costs, ICR focuses on optimizing response quality within individual budgets, and ACR distributes a shared budget across multiple queries for overall quality enhancement. They propose a unified evaluation framework that assesses prediction accuracy and quality-cost trade-offs tailored to each routing type. Through experiments involving eight routing methods, they demonstrate that similar quality-cost frontiers can yield different outcomes in meeting specific cost objectives. The study also explores the mathematical relationships among the routing types and how prediction errors influence routing decisions, aiming to clarify the field and guide future routing method design and evaluation.",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "Takeaway",
+          "content": "This work enhances the understanding of cost-aware LLM routing by providing a structured framework for evaluating different routing strategies, ultimately guiding practitioners in optimizing model selection based on economic considerations.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-12",
+      "item_id": "telegram:zaihuapd:45603",
+      "rank": 12,
+      "group_index": 1,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "Mercedes-Benz Reaches Preliminary Agreement with Labor to Retain German Factories",
+      "summary": "Mercedes-Benz has reached a preliminary agreement with labor representatives to retain all German factories, with employees working an additional 2.5 hours per week without pay. The company will invest over €7 billion (approximately $7.6 billion) in German assembly and parts factories.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The agreement between Mercedes-Benz and labor representatives to retain all German factories and alter work hours has significant implications for the German automotive industry, reflecting broader economic challenges and potential shifts in labor relations.",
+      "url": "https://media.mercedes-benz.com/en/article/60bb540f-35c5-4ce1-9e84-b194aa1b812f",
+      "domain": "media.mercedes-benz.com",
+      "discussion_url": null,
+      "source_type": "telegram",
+      "source_label": "Telegram",
+      "sub_source": "zaihuapd",
+      "author": "zaihuapd",
+      "category": "Tech Flash",
+      "published_at": "2026-12-06T13:46:48+00:00",
+      "time_display": "Dec 6 · 13:46",
+      "tags": [
+        "Mercedes-Benz",
+        "labor relations",
+        "German automotive industry",
+        "economic impact",
+        "manufacturing"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Mercedes-Benz has reached a preliminary agreement with labor representatives to retain all German factories, with employees working an additional 2.5 hours per week without pay. The company will invest over €7 billion (approximately $7.6 billion) in German assembly and parts factories.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The agreement comes amid significant pressures on the German automotive industry, which has faced declining profits and high operational costs, leading to a crisis in employment and production capacity since 2005.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "This agreement provides a temporary reprieve for the German automotive sector, allowing it to avoid immediate factory closures and layoffs while navigating the transition to electric vehicles.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The agreement comes amid significant pressures on the German automotive industry, which has faced declining profits and high operational costs, leading to a crisis in employment and production capacity since 2005.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "This agreement provides a temporary reprieve for the German automotive sector, allowing it to avoid immediate factory closures and layoffs while navigating the transition to electric vehicles.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-13",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=10000664:70247466591a1a0b",
+      "rank": 13,
+      "group_index": 2,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "China's Wealth Succession Planning Amid Economic Goals",
+      "summary": "China's wealthy families are increasingly focusing on succession planning, with an estimated 21 trillion yuan ($3.15 trillion) expected to be passed on over the next decade, reflecting the urgency of ensuring stability for around 3 million family-owned businesses transitioning to the next generation.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses a significant trend in China's economy regarding wealth succession planning among family-owned businesses, which is relevant to a large number of companies and reflects broader economic implications. It highlights the urgency of this issue in the context of China's policy goals and the potential impact on wealth distribution.",
+      "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "CNBC Finance",
+      "author": "CNBC Finance",
+      "category": "Finance",
+      "published_at": "2026-12-07T00:52:54+00:00",
+      "time_display": "Dec 7 · 00:52",
+      "tags": [
+        "China",
+        "wealth succession",
+        "economy",
+        "business",
+        "policy"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "China's wealthy families are increasingly focusing on succession planning, with an estimated 21 trillion yuan ($3.15 trillion) expected to be passed on over the next decade, reflecting the urgency of ensuring stability for around 3 million family-owned businesses transitioning to the next generation.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "This trend follows a shift in focus from wealth creation to wealth inheritance as many founders from the 1980s and 1990s age, and it aligns with China's policy goals of narrowing wealth gaps amid a lack of inheritance tax.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The emphasis on succession planning may influence how family-owned businesses operate and adapt, potentially affecting the broader economic landscape as these companies navigate generational transitions.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "This trend follows a shift in focus from wealth creation to wealth inheritance as many founders from the 1980s and 1990s age, and it aligns with China's policy goals of narrowing wealth gaps amid a lack of inheritance tax.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The emphasis on succession planning may influence how family-owned businesses operate and adapt, potentially affecting the broader economic landscape as these companies navigate generational transitions.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-14",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:a0efe867e4d16c83",
+      "rank": 14,
+      "group_index": 3,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "U.S. Stock Exchanges Transition to 23/5 Trading Hours",
+      "summary": "U.S. stock exchanges Nasdaq and NYSE Arca are moving to 23/5 trading hours, which will allow trading from 9 p.m. to 4 a.m. ET, starting this Sunday. This change enhances market accessibility and aligns with global trading trends.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The transition to 23/5 trading represents a significant shift in U.S. equity markets, likely impacting how investors access and trade stocks, which is relevant for a large audience. It reflects broader trends in market accessibility and competition, but the immediate economic implications may be limited.",
+      "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "Tech Markets",
+      "published_at": "2026-12-06T14:19:33+00:00",
+      "time_display": "Dec 6 · 14:19",
+      "tags": [
+        "U.S. stock market",
+        "trading hours",
+        "market accessibility",
+        "financial trends"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "U.S. stock exchanges Nasdaq and NYSE Arca are moving to 23/5 trading hours, which will allow trading from 9 p.m. to 4 a.m. ET, starting this Sunday. This change enhances market accessibility and aligns with global trading trends.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Traditionally, U.S. stock exchanges operated from 9:30 a.m. to 4 p.m. ET, with limited premarket and after-hours trading. The new schedule aims to provide investors with more opportunities to react to market events outside of standard trading hours.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The extended trading hours may attract more retail investors and enhance liquidity, although overnight trading could still face challenges with thinner liquidity and wider price spreads.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Traditionally, U.S. stock exchanges operated from 9:30 a.m. to 4 p.m. ET, with limited premarket and after-hours trading. The new schedule aims to provide investors with more opportunities to react to market events outside of standard trading hours.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The extended trading hours may attract more retail investors and enhance liquidity, although overnight trading could still face challenges with thinner liquidity and wider price spreads.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-15",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:3dd06032e2a500bd",
+      "rank": 15,
+      "group_index": 4,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "OpenAI and Anthropic Accelerate Cryptography Efforts",
+      "summary": "OpenAI and Anthropic are speeding up the implementation of advanced cryptography standards, aiming for completion in the first half of 2027, in response to identified weaknesses in current systems. This initiative follows a warning from the U.S. government about security threats posed by AI and quantum computing.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses significant developments in cryptography and AI that could impact cybersecurity and financial markets, particularly regarding bitcoin's price fluctuations due to public concerns about AI's capabilities. It highlights a joint response from major tech companies to a government warning, indicating a material effect on industry practices.",
+      "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "Tech Markets",
+      "published_at": "2026-12-06T10:24:14+00:00",
+      "time_display": "Dec 6 · 10:24",
+      "tags": [
+        "cryptography",
+        "AI",
+        "quantum computing",
+        "cybersecurity",
+        "bitcoin"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "OpenAI and Anthropic are speeding up the implementation of advanced cryptography standards, aiming for completion in the first half of 2027, in response to identified weaknesses in current systems. This initiative follows a warning from the U.S. government about security threats posed by AI and quantum computing.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The companies reported their findings of cryptographic weaknesses to the U.S. government and are collaborating on enhancing encryption standards, particularly in light of the National Security Agency's call for urgent upgrades to digital systems.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "Concerns over AI's potential to compromise encryption have contributed to a significant drop in bitcoin's price, which fell to $40,906.74, a level not seen since January 2024, reflecting a 50% decline from early November.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The companies reported their findings of cryptographic weaknesses to the U.S. government and are collaborating on enhancing encryption standards, particularly in light of the National Security Agency's call for urgent upgrades to digital systems.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "Concerns over AI's potential to compromise encryption have contributed to a significant drop in bitcoin's price, which fell to $40,906.74, a level not seen since January 2024, reflecting a 50% decline from early November.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-16",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:b39033af4db28588",
+      "rank": 16,
+      "group_index": 5,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "AI's Role in Addressing Engineering Skills Shortage",
+      "summary": "AI is transforming engineering roles by automating mundane tasks, which may help alleviate the industry's skills shortage and attract younger workers. According to a 2025 skills survey by the Institution of Engineering and Technology, 76% of engineering employers struggle to recruit for certain skills.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses the impact of AI on the engineering sector, particularly in addressing the skills shortage and changing job roles, which is relevant and important for understanding industry trends. It provides credible insights from industry experts and discusses the implications for attracting younger workers, making it materially useful.",
+      "url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "Tech Markets",
+      "published_at": "2026-12-06T06:00:01+00:00",
+      "time_display": "Dec 6 · 06:00",
+      "tags": [
+        "AI in Engineering",
+        "Skills Shortage",
+        "Industry Trends",
+        "Workforce Development"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "AI is transforming engineering roles by automating mundane tasks, which may help alleviate the industry's skills shortage and attract younger workers. According to a 2025 skills survey by the Institution of Engineering and Technology, 76% of engineering employers struggle to recruit for certain skills.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The engineering sector is facing a significant skills shortage, with only 36% of young people familiar with engineering roles, as reported by EngineeringUK. The decline in apprenticeships and training investment has been a concern even before the rise of AI technologies.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The integration of AI in engineering tasks may lead to more efficient workflows, allowing experienced engineers to mentor younger colleagues, which is crucial as many senior engineers approach retirement.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The engineering sector is facing a significant skills shortage, with only 36% of young people familiar with engineering roles, as reported by EngineeringUK. The decline in apprenticeships and training investment has been a concern even before the rise of AI technologies.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The integration of AI in engineering tasks may lead to more efficient workflows, allowing experienced engineers to mentor younger colleagues, which is crucial as many senior engineers approach retirement.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    }
+  ],
+  "editorial": {
+    "headline": "AI's Role in Mathematics and Security: A Double-Edged Sword",
+    "body": "Recent breakthroughs in mathematics, including the resolution of a longstanding problem in singularities and advancements in the smooth 4D Poincaré conjecture, showcase the potential of AI as a powerful tool for academic progress. However, this rapid advancement comes with significant concerns regarding the implications of AI in cryptography, as evidenced by the NSA's consideration of restrictions on AI-powered research. This tension between innovation and security raises critical questions about how society should manage the dual-edged sword of AI technology.\n\nWhile the mathematical community celebrates these achievements, the NSA's actions suggest a looming apprehension about the vulnerabilities that such advancements could expose. The very tools that can aid in solving complex problems may also facilitate new threats to security. As we navigate this landscape, it is essential to strike a balance that fosters innovation while safeguarding against potential risks, ensuring that the pursuit of knowledge does not come at the expense of security.",
+    "story_ids": [
+      "story-1",
+      "story-2",
+      "story-3"
+    ]
+  }
+}

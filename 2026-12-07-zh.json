@@ -1,0 +1,1541 @@
+{
+  "meta": {
+    "title": "地平线每日快报",
+    "overline": "地平线 · 每日数字大报",
+    "subtitle": "你只需享受新闻，剩下交给地平线 — 多源聚合、AI 研判与深度背景每日速递。",
+    "edition_label": "地平线 · 全球科技与产业快报",
+    "date": "2026-12-07",
+    "date_display": "2026年12月7日 星期一",
+    "updated_at": "03:56 UTC",
+    "language": "zh",
+    "lang_key": "zh",
+    "total_fetched": 76,
+    "selected_count": 16,
+    "avg_score": 7.6,
+    "top_score": 9.0,
+    "drop_rate": 79,
+    "source_count": 4,
+    "profile_count": 3,
+    "wire_code": "A5",
+    "index_code": "A6"
+  },
+  "ticker": [
+    {
+      "kind": "tag",
+      "label": "#AI",
+      "tag": "AI",
+      "metric": "6 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#cryptography",
+      "tag": "cryptography",
+      "metric": "3 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#open source",
+      "tag": "open source",
+      "metric": "3 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#mathematics",
+      "tag": "mathematics",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#research",
+      "tag": "research",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#machine learning",
+      "tag": "machine learning",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Algebraic Geometry",
+      "tag": "Algebraic Geometry",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Mathematics",
+      "tag": "Mathematics",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Singularities",
+      "tag": "Singularities",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Lean Prover",
+      "tag": "Lean Prover",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-1",
+      "label": "匿名 Lean 证明解决奇点问题",
+      "metric": "▲ 9.0",
+      "delta": "hot"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-2",
+      "label": "OpenAI 和 Anthropic 声称驳斥光滑 4…",
+      "metric": "▲ 9.0",
+      "delta": "hot"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-3",
+      "label": "NSA 考虑限制 AI 驱动的密码学研究",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-4",
+      "label": "苹果考虑为 AI 智能体打造专属 App Store",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-5",
+      "label": "谷歌 DeepMind 开源 Formal Paper…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-10",
+      "label": "Vision2Radio：基于多视图图像的无线电传播预测",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    }
+  ],
+  "front_page": {
+    "lead_id": "story-1",
+    "left_ids": [
+      "story-2",
+      "story-3",
+      "story-4"
+    ],
+    "right_ids": [
+      "story-10",
+      "story-11"
+    ],
+    "spotlight_left_ids": [
+      "story-10",
+      "story-11",
+      "story-3",
+      "story-6"
+    ],
+    "spotlight_right_ids": [
+      "story-6",
+      "story-7",
+      "story-3",
+      "story-9"
+    ]
+  },
+  "sections": [
+    {
+      "code": "A2",
+      "dom_id": "sec-tech-news",
+      "profile_id": "tech-news",
+      "name": "科技新闻",
+      "item_ids": [
+        "story-1",
+        "story-2",
+        "story-3",
+        "story-4",
+        "story-5",
+        "story-6",
+        "story-7",
+        "story-8",
+        "story-9"
+      ]
+    },
+    {
+      "code": "A3",
+      "dom_id": "sec-tech-blog",
+      "profile_id": "tech-blog",
+      "name": "科技博客",
+      "item_ids": [
+        "story-10",
+        "story-11"
+      ]
+    },
+    {
+      "code": "A4",
+      "dom_id": "sec-finance-news",
+      "profile_id": "finance-news",
+      "name": "财经新闻",
+      "item_ids": [
+        "story-12",
+        "story-13",
+        "story-14",
+        "story-15",
+        "story-16"
+      ]
+    }
+  ],
+  "wire": [
+    {
+      "id": "wire-community",
+      "title": "社区热榜 · HN / Reddit",
+      "style": "numbered",
+      "item_ids": [
+        "story-1",
+        "story-3",
+        "story-6",
+        "story-7",
+        "story-8",
+        "story-9"
+      ]
+    },
+    {
+      "id": "wire-builders",
+      "title": "开源与社交 · GitHub / Bluesky / X",
+      "style": "badged",
+      "item_ids": []
+    },
+    {
+      "id": "wire-editorial",
+      "title": "论文、媒体与预测 · RSS / arXiv / Polymarket",
+      "style": "kicker",
+      "item_ids": [
+        "story-2",
+        "story-4",
+        "story-5",
+        "story-10",
+        "story-11",
+        "story-12",
+        "story-13",
+        "story-14"
+      ]
+    }
+  ],
+  "source_breakdown": [
+    {
+      "source_type": "hackernews",
+      "label": "Hacker News",
+      "count": 6,
+      "pct": 38
+    },
+    {
+      "source_type": "rss",
+      "label": "RSS 订阅",
+      "count": 6,
+      "pct": 38
+    },
+    {
+      "source_type": "telegram",
+      "label": "Telegram",
+      "count": 2,
+      "pct": 12
+    },
+    {
+      "source_type": "arxiv",
+      "label": "arXiv 论文",
+      "count": 2,
+      "pct": 12
+    }
+  ],
+  "top_tags": [
+    {
+      "tag": "AI",
+      "count": 6
+    },
+    {
+      "tag": "cryptography",
+      "count": 3
+    },
+    {
+      "tag": "open source",
+      "count": 3
+    },
+    {
+      "tag": "mathematics",
+      "count": 2
+    },
+    {
+      "tag": "research",
+      "count": 2
+    },
+    {
+      "tag": "machine learning",
+      "count": 2
+    },
+    {
+      "tag": "Algebraic Geometry",
+      "count": 1
+    },
+    {
+      "tag": "Mathematics",
+      "count": 1
+    },
+    {
+      "tag": "Singularities",
+      "count": 1
+    },
+    {
+      "tag": "Lean Prover",
+      "count": 1
+    },
+    {
+      "tag": "Research",
+      "count": 1
+    },
+    {
+      "tag": "topology",
+      "count": 1
+    },
+    {
+      "tag": "Poincaré conjecture",
+      "count": 1
+    },
+    {
+      "tag": "OpenAI",
+      "count": 1
+    },
+    {
+      "tag": "theoretical computer science",
+      "count": 1
+    },
+    {
+      "tag": "national security",
+      "count": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "story-1",
+      "item_id": "hackernews:story:50790089",
+      "rank": 1,
+      "group_index": 1,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "匿名 Lean 证明解决奇点问题",
+      "summary": "在代数几何领域，匿名研究者通过 Lean 证明解决了一个与奇点相关的长期未解问题。这一成果吸引了广泛的社区关注，标志着在这一领域的重要突破，尤其是该问题在过去 60 年中一直未能得到解决。",
+      "score": 9.0,
+      "score_display": "9.0",
+      "reason": "The content discusses a significant breakthrough in Algebraic Geometry regarding the resolution of singularities, a problem that has been open for 60 years and is historically linked to major mathematical achievements. The community's engagement reflects its importance and potential impact on the field.",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "domain": "math.ias.edu",
+      "discussion_url": "https://news.ycombinator.com/item?id=50790089",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "fireflysentinel",
+      "author": "fireflysentinel",
+      "category": "AI 资讯",
+      "published_at": "2026-12-07T01:58:58+00:00",
+      "time_display": "12月7日 01:58",
+      "tags": [
+        "Algebraic Geometry",
+        "Mathematics",
+        "Singularities",
+        "Lean Prover",
+        "Research"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "在代数几何领域，匿名研究者通过 Lean 证明解决了一个与奇点相关的长期未解问题。这一成果吸引了广泛的社区关注，标志着在这一领域的重要突破，尤其是该问题在过去 60 年中一直未能得到解决。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "解决奇点的证明在代数几何中是一个长期存在的问题，历史上与许多重要的数学成就相关联。这个问题已经开放了 60 年，之前的研究包括平田恵介因证明该问题的限制版本而获得的菲尔兹奖。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "解决奇点的证明在代数几何中是一个长期存在的问题，历史上与许多重要的数学成就相关联。这个问题已经开放了 60 年，之前的研究包括平田恵介因证明该问题的限制版本而获得的菲尔兹奖。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [
+        "146 热度",
+        "47 评论"
+      ],
+      "engagement_weight": 290,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-2",
+      "item_id": "rss:www.techmeme.com_feed.xml:4f1d7de8e18e40ac",
+      "rank": 2,
+      "group_index": 2,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "OpenAI 和 Anthropic 声称驳斥光滑 4D 庞加莱猜想",
+      "summary": "OpenAI 和 Anthropic 的 Levent Alpöge 声称在解决光滑 4D 庞加莱猜想方面取得了重大进展。这一长期存在的拓扑学问题的驳斥可能会对数学及相关领域产生深远影响。",
+      "score": 9.0,
+      "score_display": "9.0",
+      "reason": "The claim of refuting the smooth 4D Poincaré conjecture represents a significant breakthrough in topology, which could have far-reaching implications in mathematics and related fields, making it highly relevant for readers interested in advanced theoretical concepts.",
+      "url": "https://www.techmeme.com/261206/p17#a261206p17",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI 资讯",
+      "published_at": "2026-12-07T02:30:01+00:00",
+      "time_display": "12月7日 02:30",
+      "tags": [
+        "topology",
+        "Poincaré conjecture",
+        "OpenAI",
+        "mathematics",
+        "theoretical computer science"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "OpenAI 和 Anthropic 的 Levent Alpöge 声称在解决光滑 4D 庞加莱猜想方面取得了重大进展。这一长期存在的拓扑学问题的驳斥可能会对数学及相关领域产生深远影响。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "平滑四维庞加莱猜想是拓扑学中的一个重要问题，长期以来未被解决。OpenAI 和 Anthropic 的研究人员声称，他们的工作可能为这一猜想的证明提供了新的视角，尤其是在处理与四维流形相关的复杂性方面。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "平滑四维庞加莱猜想是拓扑学中的一个重要问题，长期以来未被解决。OpenAI 和 Anthropic 的研究人员声称，他们的工作可能为这一猜想的证明提供了新的视角，尤其是在处理与四维流形相关的复杂性方面。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "OpenAI claims another maths breakthrough as Poincaré ...",
+          "url": "https://www.nature.com/articles/d41586-026-03994-0",
+          "domain": "nature.com"
+        },
+        {
+          "id": "tool-1-2",
+          "title": "OpenAI Reports Six Manuscripts Disprove 4D Smooth Poincaré ...",
+          "url": "https://www.unite.ai/openai-reports-six-manuscripts-disprove-4d-smooth-poincare-conjecture/",
+          "domain": "unite.ai"
+        }
+      ],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-3",
+      "item_id": "hackernews:story:50787397",
+      "rank": 3,
+      "group_index": 3,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "NSA 考虑限制 AI 驱动的密码学研究",
+      "summary": "美国国家安全局（NSA）正在考虑对 AI 驱动的密码学研究实施限制，包括要求研究人员持有安全许可，并优先查看 AI 破解密码的研究成果。谷歌、OpenAI 和 Anthropic 已应 NSA 要求暂停相关研究。这一举措可能会对密码学和国家安全产生重大影响。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses the NSA's potential restrictions on AI-powered cryptography, which raises significant implications for the future of cryptography and national security, making it a timely and important development in the field.",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "domain": "reuters.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50787397",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "m-hodges",
+      "author": "m-hodges",
+      "category": "AI 资讯",
+      "published_at": "2026-12-06T20:29:13+00:00",
+      "time_display": "12月6日 20:29",
+      "tags": [
+        "cryptography",
+        "AI",
+        "national security",
+        "technology policy",
+        "software engineering"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "美国国家安全局（NSA）正在考虑对 AI 驱动的密码学研究实施限制，包括要求研究人员持有安全许可，并优先查看 AI 破解密码的研究成果。谷歌、OpenAI 和 Anthropic 已应 NSA 要求暂停相关研究。这一举措可能会对密码学和国家安全产生重大影响。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "美国国家安全局（NSA）在 1990 年代曾实施严格的密码技术限制，主要是针对加密技术的出口控制。此次考虑限制 AI 驱动的密码学研究，标志着 NSA 可能再次采取类似措施，以应对 AI 技术对现有加密方法的潜在威胁。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "如果 NSA 实施这些限制，可能会导致 AI 公司在密码学领域的研究和创新受到显著抑制，从而影响相关技术的发展和应用。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "[ComplexSystems]表示，这种情况让人想起 90 年代对加密的禁令，同时也对加密的未来感到悲观，认为可能会被新技术取代。其他评论者则对 NSA 的限制权威提出质疑，认为这可能会影响美国在全球的技术领导地位。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "美国国家安全局（NSA）在 1990 年代曾实施严格的密码技术限制，主要是针对加密技术的出口控制。此次考虑限制 AI 驱动的密码学研究，标志着 NSA 可能再次采取类似措施，以应对 AI 技术对现有加密方法的潜在威胁。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "如果 NSA 实施这些限制，可能会导致 AI 公司在密码学领域的研究和创新受到显著抑制，从而影响相关技术的发展和应用。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "[ComplexSystems]表示，这种情况让人想起 90 年代对加密的禁令，同时也对加密的未来感到悲观，认为可能会被新技术取代。其他评论者则对 NSA 的限制权威提出质疑，认为这可能会影响美国在全球的技术领导地位。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [
+        "200 热度",
+        "191 评论"
+      ],
+      "engagement_weight": 632,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-4",
+      "item_id": "rss:www.techmeme.com_feed.xml:01e495162407319f",
+      "rank": 4,
+      "group_index": 4,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "苹果考虑为 AI 智能体打造专属 App Store",
+      "summary": "苹果公司正在考虑为 AI 智能体创建一个专属的 App Store，并探索替代现有 TechWoven 技术的方案。这一战略转变表明苹果希望在 iOS 中更好地整合 AI 功能，可能会影响用户下载和使用应用的方式。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses significant developments at Apple regarding the integration of AI into iOS, including the potential creation of an App Store for AI agents and a replacement for existing technology, which could have a substantial impact on the software ecosystem.",
+      "url": "https://www.techmeme.com/261206/p7#a261206p7",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI 资讯",
+      "published_at": "2026-12-06T16:20:16+00:00",
+      "time_display": "12月6日 16:20",
+      "tags": [
+        "Apple",
+        "AI",
+        "iOS",
+        "App Store",
+        "TechWoven"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "苹果公司正在考虑为 AI 智能体创建一个专属的 App Store，并探索替代现有 TechWoven 技术的方案。这一战略转变表明苹果希望在 iOS 中更好地整合 AI 功能，可能会影响用户下载和使用应用的方式。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "苹果公司正在考虑为 AI 智能体创建一个专门的应用商店，并探索替代 TechWoven 的材料。这一讨论表明，苹果希望在 iOS 中更好地整合 AI 技术，以适应未来的市场需求。此前，苹果已经在 iOS 27 中内置了支持 AI 扩展的机制，显示出其在软件方面的战略调整。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "如果苹果成功推出 AI 智能体的 App Store，用户在下载应用时可能会自动安装相关的智能体，这将改变用户与应用的互动方式，并可能影响苹果现有的 App Store 商业模式。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "苹果公司正在考虑为 AI 智能体创建一个专门的应用商店，并探索替代 TechWoven 的材料。这一讨论表明，苹果希望在 iOS 中更好地整合 AI 技术，以适应未来的市场需求。此前，苹果已经在 iOS 27 中内置了支持 AI 扩展的机制，显示出其在软件方面的战略调整。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "如果苹果成功推出 AI 智能体的 App Store，用户在下载应用时可能会自动安装相关的智能体，这将改变用户与应用的互动方式，并可能影响苹果现有的 App Store 商业模式。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Apple reportedly discusses an App Store for AI agents ...",
+          "url": "https://letsdatascience.com/news/apple-reportedly-discusses-an-app-store-for-ai-agents-bloomb-852edbe1",
+          "domain": "letsdatascience.com"
+        },
+        {
+          "id": "tool-1-2",
+          "title": "Apple Discusses AI Agent App Store, Exploring Leather-Like ...",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
+          "domain": "bloomberg.com"
+        }
+      ],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-5",
+      "item_id": "telegram:zaihuapd:45606",
+      "rank": 5,
+      "group_index": 5,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "谷歌 DeepMind 开源 Formal Papers 进行形式化验证",
+      "summary": "谷歌 DeepMind 在 GitHub 上开源了 Formal Papers，这是一个针对 AI 生成学术论文的大规模形式化验证项目，包含 43 个仓库和近 28,000 个形式化代码。该项目的初始版本收录了数学和计算机科学领域的论文，其中 1,109 篇论文被标注为“关键结论被证伪”，DeepMind 预计这些论文中存在错误。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The release of DeepMind's Formal Papers represents a significant development in the field of formal verification, providing a valuable resource for researchers and practitioners in AI and computer science. The scale of the project and the inclusion of potentially erroneous conclusions highlight its importance for ongoing research and validation efforts.",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "domain": "github.com",
+      "discussion_url": null,
+      "source_type": "telegram",
+      "source_label": "Telegram",
+      "sub_source": "zaihuapd",
+      "author": "zaihuapd",
+      "category": "科技快讯",
+      "published_at": "2026-12-07T00:19:02+00:00",
+      "time_display": "12月7日 00:19",
+      "tags": [
+        "DeepMind",
+        "formal verification",
+        "AI",
+        "open source",
+        "research"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "谷歌 DeepMind 在 GitHub 上开源了 Formal Papers，这是一个针对 AI 生成学术论文的大规模形式化验证项目，包含 43 个仓库和近 28,000 个形式化代码。该项目的初始版本收录了数学和计算机科学领域的论文，其中 1,109 篇论文被标注为“关键结论被证伪”，DeepMind 预计这些论文中存在错误。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "DeepMind 的 Formal Papers 项目是一个大规模的形式化验证项目，旨在对 AI 生成的学术论文进行验证。该项目使用 Lean 4 作为验证工具，包含了大量的数学和计算机科学论文的形式化版本，提供了一个重要的资源以支持研究人员和从业者的工作。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "DeepMind 的 Formal Papers 项目是一个大规模的形式化验证项目，旨在对 AI 生成的学术论文进行验证。该项目使用 Lean 4 作为验证工具，包含了大量的数学和计算机科学论文的形式化版本，提供了一个重要的资源以支持研究人员和从业者的工作。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "GitHub - google-deepmind/formal-papers: Open collection of ...",
+          "url": "https://github.com/google-deepmind/formal-papers",
+          "domain": "github.com"
+        },
+        {
+          "id": "tool-1-2",
+          "title": "DeepMind formal-papers: Open Lean 4 Formalizations | explainx ...",
+          "url": "https://www.explainx.ai/blog/google-deepmind-formal-papers-paperlib-lean-december-2026",
+          "domain": "explainx.ai"
+        }
+      ],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-6",
+      "item_id": "hackernews:story:50784883",
+      "rank": 6,
+      "group_index": 6,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "开源模型作为数学研究助手的可靠性",
+      "summary": "这篇文章探讨了开源模型如何帮助数学家解决复杂问题，展示了显著的成果和社区讨论。文章强调了这些模型作为研究助手的潜力，尽管它可能并未代表该领域的重大转变。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses the application of open-source models in solving mathematical problems, presenting notable results and community insights that highlight the potential of these models as research assistants. The technical depth and relevance to AI and software engineering make it a valuable read, though it may not represent a groundbreaking shift in the field.",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "domain": "hy.tencent.ai",
+      "discussion_url": "https://news.ycombinator.com/item?id=50784883",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "iamjs",
+      "author": "iamjs",
+      "category": "AI 资讯",
+      "published_at": "2026-12-06T16:04:41+00:00",
+      "time_display": "12月6日 16:04",
+      "tags": [
+        "open source",
+        "artificial intelligence",
+        "machine learning",
+        "mathematics",
+        "research"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "这篇文章探讨了开源模型如何帮助数学家解决复杂问题，展示了显著的成果和社区讨论。文章强调了这些模型作为研究助手的潜力，尽管它可能并未代表该领域的重大转变。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "腾讯的 Hy4 模型是当前最强大的开源模型之一，旨在为数学研究提供支持。根据最近的评估，Hy4 在 140 个开放数学问题中解决了 65 个，包括一些长期未解的难题，如 Hammer 的点源 X 射线问题。这表明开源模型在数学研究中的潜力，尽管与顶级专有模型相比仍存在显著差距。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "开源模型的应用可能会改变数学研究的方式，使数学家能够更高效地解决问题，尤其是在处理复杂的数学难题时。用户需要关注这些模型的性能和适用性，以便有效利用它们的优势。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些评论者指出，尽管开源模型在解决数学问题方面表现出色，但其能力仍然受到模型规模和训练方法的限制。有人认为，Lean 作为反馈循环的核心，才是解决问题的关键，而不仅仅是模型本身。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "腾讯的 Hy4 模型是当前最强大的开源模型之一，旨在为数学研究提供支持。根据最近的评估，Hy4 在 140 个开放数学问题中解决了 65 个，包括一些长期未解的难题，如 Hammer 的点源 X 射线问题。这表明开源模型在数学研究中的潜力，尽管与顶级专有模型相比仍存在显著差距。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "开源模型的应用可能会改变数学研究的方式，使数学家能够更高效地解决问题，尤其是在处理复杂的数学难题时。用户需要关注这些模型的性能和适用性，以便有效利用它们的优势。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些评论者指出，尽管开源模型在解决数学问题方面表现出色，但其能力仍然受到模型规模和训练方法的限制。有人认为，Lean 作为反馈循环的核心，才是解决问题的关键，而不仅仅是模型本身。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Tencent Hy",
+          "url": "https://hy.tencent.ai/research/hy4",
+          "domain": "hy.tencent.ai"
+        },
+        {
+          "id": "tool-1-2",
+          "title": "Research - Tencent Hy",
+          "url": "https://tencent.ai/research",
+          "domain": "tencent.ai"
+        }
+      ],
+      "engagement": [
+        "820 热度",
+        "297 评论"
+      ],
+      "engagement_weight": 1464,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-7",
+      "item_id": "hackernews:story:50783316",
+      "rank": 7,
+      "group_index": 7,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "本地模型现在足够优秀",
+      "summary": "文章探讨了本地人工智能模型的进步，认为它们现在足以满足许多任务的需求，尤其是提到的 Qwen 3.8-27B 模型。社区讨论反映了对这些模型性能的有意义辩论，表明它们在实际应用中的有效性和可靠性。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses the growing capabilities of local models in AI, particularly highlighting specific models like Qwen 3.8-27B. The community engagement reflects a meaningful debate on the effectiveness and reliability of these models, which is relevant for readers interested in AI and machine learning advancements.",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "domain": "potluria.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50783316",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "potluri",
+      "author": "potluri",
+      "category": "AI 资讯",
+      "published_at": "2026-12-06T12:32:50+00:00",
+      "time_display": "12月6日 12:32",
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "Local Models",
+        "Community Discussion"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "文章探讨了本地人工智能模型的进步，认为它们现在足以满足许多任务的需求，尤其是提到的 Qwen 3.8-27B 模型。社区讨论反映了对这些模型性能的有意义辩论，表明它们在实际应用中的有效性和可靠性。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "近年来，随着本地人工智能模型的不断进步，许多用户开始认为这些模型在处理各种任务时已经足够强大。特别是像 Qwen 3.8-27B 这样的模型，因其开放权重和出色的性能而受到关注，推动了社区对本地模型有效性和可靠性的讨论。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "对于希望使用本地模型的用户来说，Qwen 3.8-27B 的表现可能会促使他们考虑购买硬件以支持本地部署，尽管社区中也有不同的使用体验和性能评估。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些用户分享了他们对 Qwen 3.8-27B 的使用体验，认为其在解决特定任务方面表现出色，但也有用户指出其性能在不同场景下可能不尽相同，强调了根据具体需求评估“足够好”的重要性。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "近年来，随着本地人工智能模型的不断进步，许多用户开始认为这些模型在处理各种任务时已经足够强大。特别是像 Qwen 3.8-27B 这样的模型，因其开放权重和出色的性能而受到关注，推动了社区对本地模型有效性和可靠性的讨论。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "对于希望使用本地模型的用户来说，Qwen 3.8-27B 的表现可能会促使他们考虑购买硬件以支持本地部署，尽管社区中也有不同的使用体验和性能评估。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些用户分享了他们对 Qwen 3.8-27B 的使用体验，认为其在解决特定任务方面表现出色，但也有用户指出其性能在不同场景下可能不尽相同，强调了根据具体需求评估“足够好”的重要性。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [
+        "541 热度",
+        "428 评论"
+      ],
+      "engagement_weight": 1447,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-8",
+      "item_id": "hackernews:story:50788025",
+      "rank": 8,
+      "group_index": 8,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "MediaTek MT7601U USB WiFi 卡的开源固件发布",
+      "summary": "MediaTek MT7601U USB WiFi 卡的开源固件现已发布，用户可以替换专有固件。这一变化促进了开源硬件的创新和社区的兴趣，尤其是对于希望使用开源解决方案的用户。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The release of open source firmware for MediaTek MT7601U USB WiFi cards represents an important development in the context of open source hardware and software, particularly for users looking to replace proprietary firmware. The community engagement indicates a significant interest in the implications of this work, especially regarding potential applications and future developments.",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "domain": "github.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50788025",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "mateusz6768",
+      "author": "mateusz6768",
+      "category": "AI 资讯",
+      "published_at": "2026-12-06T21:33:36+00:00",
+      "time_display": "12月6日 21:33",
+      "tags": [
+        "open source",
+        "firmware",
+        "WiFi",
+        "hardware",
+        "community"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "MediaTek MT7601U USB WiFi 卡的开源固件现已发布，用户可以替换专有固件。这一变化促进了开源硬件的创新和社区的兴趣，尤其是对于希望使用开源解决方案的用户。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "MediaTek MT7601U 是一款广泛使用的 USB WiFi 芯片，之前的固件通常是专有的，限制了用户的修改和创新。此次发布的开源固件使用户能够替换这些专有固件，从而促进了开源硬件和软件的发展，尤其是在需要替换固件以安装 Linux 的情况下。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一开源固件的发布使得用户能够在某些笔记本电脑上安装 Linux 时替换专有固件，从而提高了系统的兼容性和灵活性。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "[raybb] 提问是否可以在更新的芯片上实现类似功能，并讨论了在某些笔记本电脑上安装 Linux 时替换专有固件的可能性。其他用户则探讨了开源固件可能带来的创新项目。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "MediaTek MT7601U 是一款广泛使用的 USB WiFi 芯片，之前的固件通常是专有的，限制了用户的修改和创新。此次发布的开源固件使用户能够替换这些专有固件，从而促进了开源硬件和软件的发展，尤其是在需要替换固件以安装 Linux 的情况下。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一开源固件的发布使得用户能够在某些笔记本电脑上安装 Linux 时替换专有固件，从而提高了系统的兼容性和灵活性。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "[raybb] 提问是否可以在更新的芯片上实现类似功能，并讨论了在某些笔记本电脑上安装 Linux 时替换专有固件的可能性。其他用户则探讨了开源固件可能带来的创新项目。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Open source firmware for MediaTek MT 7601 U USB WiFi ...",
+          "url": "https://vk.ru/wall-238001904_10837",
+          "domain": "vk.ru"
+        }
+      ],
+      "engagement": [
+        "130 热度",
+        "35 评论"
+      ],
+      "engagement_weight": 250,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-9",
+      "item_id": "hackernews:story:50785772",
+      "rank": 9,
+      "group_index": 9,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "如何快速破解椭圆曲线？",
+      "summary": "这篇文章探讨了破解椭圆曲线的可行性，引发了关于密码安全的相关讨论。尽管没有具体的技术细节，但这一话题在密码学领域具有重要意义，可能会影响安全实践。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The content discusses the potential for breaking elliptic curves, which is a relevant topic in cryptography and could have significant implications for security practices. The community comments indicate a thoughtful discussion on the topic, suggesting that it is of interest to those in the field, though it may not represent a groundbreaking development.",
+      "url": "https://ecdlp.live/",
+      "domain": "ecdlp.live",
+      "discussion_url": "https://news.ycombinator.com/item?id=50785772",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "grittygrease",
+      "author": "grittygrease",
+      "category": "AI 资讯",
+      "published_at": "2026-12-06T17:44:04+00:00",
+      "time_display": "12月6日 17:44",
+      "tags": [
+        "cryptography",
+        "elliptic curves",
+        "security",
+        "AI",
+        "community discussion"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "这篇文章探讨了破解椭圆曲线的可行性，引发了关于密码安全的相关讨论。尽管没有具体的技术细节，但这一话题在密码学领域具有重要意义，可能会影响安全实践。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "近年来，椭圆曲线密码学（ECC）因其高效性和安全性而广泛应用于加密通信中。然而，随着量子计算和人工智能技术的发展，ECC 的安全性受到越来越多的关注。最近的报告显示，国家级行为者可能正在利用 AI 进行密码分析，威胁到广泛部署的椭圆曲线算法的安全性。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "评论中，Nick Sullivan 提到，可能会有一个展示 Python 代码破解模型曲线的新攻击的网站，这将非常有价值。其他评论者则表达了对文章标题的不同期待和对安全性的担忧，尤其是关于 BN254 的安全警告。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "近年来，椭圆曲线密码学（ECC）因其高效性和安全性而广泛应用于加密通信中。然而，随着量子计算和人工智能技术的发展，ECC 的安全性受到越来越多的关注。最近的报告显示，国家级行为者可能正在利用 AI 进行密码分析，威胁到广泛部署的椭圆曲线算法的安全性。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "评论中，Nick Sullivan 提到，可能会有一个展示 Python 代码破解模型曲线的新攻击的网站，这将非常有价值。其他评论者则表达了对文章标题的不同期待和对安全性的担忧，尤其是关于 BN254 的安全警告。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "NSA Urgent PQC Advisory 2026: Elliptic Curve Cryptography at ...",
+          "url": "https://aviatrix.ai/threat-research-center/nsa-post-quantum-cryptography-transition-elliptic-curve-2026/",
+          "domain": "aviatrix.ai"
+        }
+      ],
+      "engagement": [
+        "238 热度",
+        "69 评论"
+      ],
+      "engagement_weight": 426,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-10",
+      "item_id": "arxiv:paper:2612.07512v1",
+      "rank": 10,
+      "group_index": 1,
+      "profile_id": "tech-blog",
+      "profile_name": "科技博客",
+      "title": "Vision2Radio：基于多视图图像的无线电传播预测",
+      "summary": "Vision2Radio introduces a method for predicting radio propagation using multi-view images, significantly improving accuracy without extensive RF measurements.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article presents a novel approach to radio propagation prediction using multi-view images, demonstrating substantial technical depth and practical implications. It provides concrete implementation details and evidence of performance improvements over existing methods, making it useful for practitioners in related fields.",
+      "url": "https://arxiv.org/abs/2612.07512v1",
+      "domain": "arxiv.org",
+      "discussion_url": null,
+      "source_type": "arxiv",
+      "source_label": "arXiv 论文",
+      "sub_source": "arXiv (cs.CV)",
+      "author": "Chaozheng Wen, Chenghong Bian, Hongze Chen et al.",
+      "category": "前沿论文",
+      "published_at": "2026-12-04T13:59:27+00:00",
+      "time_display": "12月4日 13:59",
+      "tags": [
+        "radio propagation",
+        "machine learning",
+        "computer vision",
+        "signal processing"
+      ],
+      "blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "在新的室内环境中预测无线电传播通常需要大量的射频（RF）测量或详细的场景模型，这些模型包含电磁材料属性。虽然多视图照片更易获取，但它们只能提供几何形状的近似描述，并不能完全说明表面如何与无线电波相互作用。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "Vision2Radio 提出了一种从多视图 RGB 图像中学习预测无线电响应的方法，而无需显式估计电磁材料参数。其核心思想是将场景范围的传播建模与接收器中心的方向推理相结合。通过照片获得的几何形状和视觉特征形成了一种可重用的表示，依赖于发射器（TX）。接收器（RX）查询将这一全局上下文与按方向和距离组织的几何支持结合，以预测路径增益（PG）和归一化功率角谱（PAS）。跨场景训练使得在未见过的室内场景中进行预测成为可能，而无需目标场景的 RF 测量或参数更新。通过在 RX 位置重用表示，支持密集的三维无线电映射，而在推理时无需显式的传播路径追踪。在未见过的模拟场景中，Vision2Radio 相较于在相同视觉重建上运行的光线追踪，减少了约 42% 的 PG 平均绝对误差（MAE）。通过与真实世界 RF 测量的实验进一步评估了预训练传播模型的场景特定适应性。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "Vision2Radio 的方法展示了如何利用多视图图像进行无线电传播预测，显著提高了准确性，且无需大量的 RF 测量。这一创新为相关领域的实践者提供了新的思路，尤其是在室内无线电环境建模方面。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "在新的室内环境中预测无线电传播通常需要大量的射频（RF）测量或详细的场景模型，这些模型包含电磁材料属性。虽然多视图照片更易获取，但它们只能提供几何形状的近似描述，并不能完全说明表面如何与无线电波相互作用。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "Vision2Radio 提出了一种从多视图 RGB 图像中学习预测无线电响应的方法，而无需显式估计电磁材料参数。其核心思想是将场景范围的传播建模与接收器中心的方向推理相结合。通过照片获得的几何形状和视觉特征形成了一种可重用的表示，依赖于发射器（TX）。接收器（RX）查询将这一全局上下文与按方向和距离组织的几何支持结合，以预测路径增益（PG）和归一化功率角谱（PAS）。跨场景训练使得在未见过的室内场景中进行预测成为可能，而无需目标场景的 RF 测量或参数更新。通过在 RX 位置重用表示，支持密集的三维无线电映射，而在推理时无需显式的传播路径追踪。在未见过的模拟场景中，Vision2Radio 相较于在相同视觉重建上运行的光线追踪，减少了约 42% 的 PG 平均绝对误差（MAE）。通过与真实世界 RF 测量的实验进一步评估了预训练传播模型的场景特定适应性。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "Vision2Radio 的方法展示了如何利用多视图图像进行无线电传播预测，显著提高了准确性，且无需大量的 RF 测量。这一创新为相关领域的实践者提供了新的思路，尤其是在室内无线电环境建模方面。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-11",
+      "item_id": "arxiv:paper:2612.07500v1",
+      "rank": 11,
+      "group_index": 2,
+      "profile_id": "tech-blog",
+      "profile_name": "科技博客",
+      "title": "三种成本意识的 LLM 路由类型",
+      "summary": "The article categorizes cost-aware LLM routing into three types and proposes a unified evaluation framework, enhancing understanding of resource allocation in AI.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article provides substantial technical depth by categorizing cost-aware LLM routing into three distinct types and establishing a unified evaluation framework. It offers concrete implementation insights and addresses trade-offs in a systematic manner, making it useful for practitioners looking to optimize model selection based on economic considerations.",
+      "url": "https://arxiv.org/abs/2612.07500v1",
+      "domain": "arxiv.org",
+      "discussion_url": null,
+      "source_type": "arxiv",
+      "source_label": "arXiv 论文",
+      "sub_source": "arXiv (cs.AI)",
+      "author": "Guannan Lai, Gelin Bian, Jun-Peng Jiang et al.",
+      "category": "前沿论文",
+      "published_at": "2026-12-04T13:54:47+00:00",
+      "time_display": "12月4日 13:54",
+      "tags": [
+        "cost-aware AI",
+        "LLM routing",
+        "model selection",
+        "economic evaluation",
+        "resource optimization"
+      ],
+      "blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "在成本意识人工智能领域，实现以更少资源达到相当或更高的智能水平是核心目标。大型语言模型（LLM）路由通过动态模型选择，利用模型能力和推理成本的异质性，提供了一种简单经济的方式来追求这一目标。然而，现有的成本意识路由方法往往针对不同的经济需求，但使用相似的术语和评估指标，使得方法之间的公平比较变得困难。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "本文从经济角度出发，将成本意识的 LLM 路由分为三种基本类型：边际成本路由（MCR）、个体成本路由（ICR）和总成本路由（ACR）。MCR 在质量提升与额外成本之间进行权衡，ICR 在个体预算内寻求最佳响应质量，而 ACR 则在查询之间分配共享预算以实现最佳整体响应质量。我们建立了一个统一的评估框架，考虑预测准确性、质量与成本的权衡，以及针对每种路由类型量身定制的指标。通过对八种路由方法进行系统实验，使用财务成本和估计的能耗，我们展示了具有相似质量-成本边界的方法在满足特定成本目标方面可能存在显著差异。此外，我们还表征了三种路由类型的数学属性和关系，识别了它们的等价条件，并分析了预测错误如何影响路由决策。我们的工作旨在通过澄清基本问题，重构成本意识 LLM 路由领域，并指导路由方法的设计、选择和评估，以满足现实世界的需求。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "本文的核心论点是，通过明确成本意识 LLM 路由的基本类型和评估框架，可以更有效地优化模型选择，满足经济考虑下的资源分配需求。这一研究为实践者提供了重要的理论基础和实施洞见，推动了该领域的发展。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "在成本意识人工智能领域，实现以更少资源达到相当或更高的智能水平是核心目标。大型语言模型（LLM）路由通过动态模型选择，利用模型能力和推理成本的异质性，提供了一种简单经济的方式来追求这一目标。然而，现有的成本意识路由方法往往针对不同的经济需求，但使用相似的术语和评估指标，使得方法之间的公平比较变得困难。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "本文从经济角度出发，将成本意识的 LLM 路由分为三种基本类型：边际成本路由（MCR）、个体成本路由（ICR）和总成本路由（ACR）。MCR 在质量提升与额外成本之间进行权衡，ICR 在个体预算内寻求最佳响应质量，而 ACR 则在查询之间分配共享预算以实现最佳整体响应质量。我们建立了一个统一的评估框架，考虑预测准确性、质量与成本的权衡，以及针对每种路由类型量身定制的指标。通过对八种路由方法进行系统实验，使用财务成本和估计的能耗，我们展示了具有相似质量-成本边界的方法在满足特定成本目标方面可能存在显著差异。此外，我们还表征了三种路由类型的数学属性和关系，识别了它们的等价条件，并分析了预测错误如何影响路由决策。我们的工作旨在通过澄清基本问题，重构成本意识 LLM 路由领域，并指导路由方法的设计、选择和评估，以满足现实世界的需求。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "本文的核心论点是，通过明确成本意识 LLM 路由的基本类型和评估框架，可以更有效地优化模型选择，满足经济考虑下的资源分配需求。这一研究为实践者提供了重要的理论基础和实施洞见，推动了该领域的发展。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-12",
+      "item_id": "telegram:zaihuapd:45603",
+      "rank": 12,
+      "group_index": 1,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "梅赛德斯 - 奔驰与劳方达成初步协议：保留德国全部工厂，员工每周无偿多工作 2.5 小时",
+      "summary": "梅赛德斯-奔驰与劳方代表达成初步协议，保留所有德国工厂，员工每周无偿多工作 2.5 小时。该协议结束了双方围绕德国本土生产前景的长期僵局。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The agreement between Mercedes-Benz and labor representatives to retain all German factories and alter work hours has significant implications for the German automotive industry, reflecting broader economic challenges and potential shifts in labor relations.",
+      "url": "https://media.mercedes-benz.com/en/article/60bb540f-35c5-4ce1-9e84-b194aa1b812f",
+      "domain": "media.mercedes-benz.com",
+      "discussion_url": null,
+      "source_type": "telegram",
+      "source_label": "Telegram",
+      "sub_source": "zaihuapd",
+      "author": "zaihuapd",
+      "category": "科技快讯",
+      "published_at": "2026-12-06T13:46:48+00:00",
+      "time_display": "12月6日 13:46",
+      "tags": [
+        "Mercedes-Benz",
+        "labor relations",
+        "German automotive industry",
+        "economic impact",
+        "manufacturing"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "事件摘要",
+          "content": "梅赛德斯-奔驰与劳方代表达成初步协议，保留所有德国工厂，员工每周无偿多工作 2.5 小时。该协议结束了双方围绕德国本土生产前景的长期僵局。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "德国汽车制造业面临高成本和外部利润收缩的双重压力，传统的高成本制造模式已不再可行。此次协议是在奔驰管理层考虑关闭工厂的情况下达成的，旨在为德国制造业提供五年的转型缓冲期。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "德国汽车制造业面临高成本和外部利润收缩的双重压力，传统的高成本制造模式已不再可行。此次协议是在奔驰管理层考虑关闭工厂的情况下达成的，旨在为德国制造业提供五年的转型缓冲期。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-13",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=10000664:70247466591a1a0b",
+      "rank": 13,
+      "group_index": 2,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "中国 300 万家企业的财富继承规划",
+      "summary": "中国的胡润富豪榜发布了新一代企业家名单，预计未来十年将有 21 万亿人民币（约合 3.15 万亿美元）的财富在家庭之间传承，反映出对财富继承规划的日益关注。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses a significant trend in China's economy regarding wealth succession planning among family-owned businesses, which is relevant to a large number of companies and reflects broader economic implications. It highlights the urgency of this issue in the context of China's policy goals and the potential impact on wealth distribution.",
+      "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Finance",
+      "author": "CNBC Finance",
+      "category": "财经要闻",
+      "published_at": "2026-12-07T00:52:54+00:00",
+      "time_display": "12月7日 00:52",
+      "tags": [
+        "China",
+        "wealth succession",
+        "economy",
+        "business",
+        "policy"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "中国的胡润富豪榜发布了新一代企业家名单，预计未来十年将有 21 万亿人民币（约合 3.15 万亿美元）的财富在家庭之间传承，反映出对财富继承规划的日益关注。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "随着许多创始人进入六七十岁，家庭企业的继承问题变得更加紧迫，尤其是在中国尚未实施遗产税的情况下。中国政府强调“共同富裕”的政策目标，使得财富分配问题更加复杂。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "随着许多创始人进入六七十岁，家庭企业的继承问题变得更加紧迫，尤其是在中国尚未实施遗产税的情况下。中国政府强调“共同富裕”的政策目标，使得财富分配问题更加复杂。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-14",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:a0efe867e4d16c83",
+      "rank": 14,
+      "group_index": 3,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "美国股市开始 23/5 交易，向连续股票市场迈进",
+      "summary": "美国纳斯达克和 NYSE Arca 交易所开始实施 23/5 交易时间，显著延长了交易时间，增加了市场的可及性。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The transition to 23/5 trading represents a significant shift in U.S. equity markets, likely impacting how investors access and trade stocks, which is relevant for a large audience. It reflects broader trends in market accessibility and competition, but the immediate economic implications may be limited.",
+      "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "科技市场",
+      "published_at": "2026-12-06T14:19:33+00:00",
+      "time_display": "12月6日 14:19",
+      "tags": [
+        "U.S. stock market",
+        "trading hours",
+        "market accessibility",
+        "financial trends"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "美国纳斯达克和 NYSE Arca 交易所开始实施 23/5 交易时间，显著延长了交易时间，增加了市场的可及性。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "美国股市历史上通常在东部时间上午 9:30 至下午 4 点之间交易，此次变更将增加从晚上 9 点到凌晨 4 点的交易时段，交易将在晚上 8 点至 9 点暂停进行维护。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一变化可能使投资者能够更及时地响应市场动态，如突发新闻和公司财报，从而支持更连续的价格发现。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "美国股市历史上通常在东部时间上午 9:30 至下午 4 点之间交易，此次变更将增加从晚上 9 点到凌晨 4 点的交易时段，交易将在晚上 8 点至 9 点暂停进行维护。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一变化可能使投资者能够更及时地响应市场动态，如突发新闻和公司财报，从而支持更连续的价格发现。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-15",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:3dd06032e2a500bd",
+      "rank": 15,
+      "group_index": 4,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "OpenAI 与 Anthropic 加速防止密码攻击的努力",
+      "summary": "OpenAI 和 Anthropic 宣布将加速实施先进的密码标准，以应对最近发现的保护机密数据系统的弱点，计划在 2027 年上半年完成关键系统的迁移。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses significant developments in cryptography and AI that could impact cybersecurity and financial markets, particularly regarding bitcoin's price fluctuations due to public concerns about AI's capabilities. It highlights a joint response from major tech companies to a government warning, indicating a material effect on industry practices.",
+      "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "科技市场",
+      "published_at": "2026-12-06T10:24:14+00:00",
+      "time_display": "12月6日 10:24",
+      "tags": [
+        "cryptography",
+        "AI",
+        "quantum computing",
+        "cybersecurity",
+        "bitcoin"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "OpenAI 和 Anthropic 宣布将加速实施先进的密码标准，以应对最近发现的保护机密数据系统的弱点，计划在 2027 年上半年完成关键系统的迁移。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "这些公司在测试未发布的 AI 模型时发现了一些互联网密码保护的弱点，并已向美国政府报告了这些发现。由于公众对 AI 能力的担忧，比特币价格也受到影响，近期一度跌至 40,906.74 美元，较一个月前下降约 50%。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "由于对 AI 破解加密能力的担忧，比特币价格大幅下跌，影响了投资者信心和市场动态。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "这些公司在测试未发布的 AI 模型时发现了一些互联网密码保护的弱点，并已向美国政府报告了这些发现。由于公众对 AI 能力的担忧，比特币价格也受到影响，近期一度跌至 40,906.74 美元，较一个月前下降约 50%。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "由于对 AI 破解加密能力的担忧，比特币价格大幅下跌，影响了投资者信心和市场动态。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-16",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:b39033af4db28588",
+      "rank": 16,
+      "group_index": 5,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "人工智能正在改变工程行业的基础工作，能否帮助解决技能短缺问题？",
+      "summary": "人工智能正在改变工程师的工作方式，可能通过提升职业吸引力来缓解行业的技能短缺问题。根据英国工程与技术学会的 2025 年技能调查，76%的工程雇主表示在招聘特定技能时面临困难。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses the impact of AI on the engineering sector, particularly in addressing the skills shortage and changing job roles, which is relevant and important for understanding industry trends. It provides credible insights from industry experts and discusses the implications for attracting younger workers, making it materially useful.",
+      "url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "科技市场",
+      "published_at": "2026-12-06T06:00:01+00:00",
+      "time_display": "12月6日 06:00",
+      "tags": [
+        "AI in Engineering",
+        "Skills Shortage",
+        "Industry Trends",
+        "Workforce Development"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "人工智能正在改变工程师的工作方式，可能通过提升职业吸引力来缓解行业的技能短缺问题。根据英国工程与技术学会的 2025 年技能调查，76%的工程雇主表示在招聘特定技能时面临困难。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "工程行业面临技能短缺，许多年轻人对工程职业的了解不足，只有 36%的人表示对工程师的工作有一定了解。随着人工智能和数字双胞胎等技术的应用，行业希望以更具吸引力的方式展示工程职业。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "如果人工智能能够减轻工程师的基础工作负担，可能会使更多年轻人愿意进入这一行业，从而缓解技能短缺问题。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "工程行业面临技能短缺，许多年轻人对工程职业的了解不足，只有 36%的人表示对工程师的工作有一定了解。随着人工智能和数字双胞胎等技术的应用，行业希望以更具吸引力的方式展示工程职业。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "如果人工智能能够减轻工程师的基础工作负担，可能会使更多年轻人愿意进入这一行业，从而缓解技能短缺问题。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    }
+  ],
+  "editorial": {
+    "headline": "AI与数学的双重挑战",
+    "body": "近期，匿名研究者通过Lean证明解决了一个与奇点相关的长期未解问题，而OpenAI和Anthropic则声称在驳斥光滑4D庞加莱猜想方面取得了重大进展。这两项成果不仅展示了AI在数学领域的潜力，也引发了对其可靠性和应用的质疑。与此同时，NSA考虑限制AI驱动的密码学研究，强调了国家安全与技术创新之间的紧张关系。AI在推动数学研究进步的同时，是否会加剧对其监管的需求？这正是我们在快速发展的科技环境中必须面对的重要问题。",
+    "story_ids": [
+      "story-1",
+      "story-2",
+      "story-3"
+    ]
+  }
+}
