@@ -1,0 +1,2549 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="system" data-font="normal">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>地平线每日快报 — 2026年12月8日 星期二</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700;900&family=Pirata+One&family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <style>
+
+:root {
+  --paper: #efe6d2;
+  --ink: #1a1712;
+  --ink-2: #3b352b;
+  --mute: #6e6556;
+  --rule: #1a1712;
+  --hair: #cfc3a8;
+  --accent: #2c5d82;
+  --accent-ink: #ffffff;
+  --hot: #a8231b;
+  --ad: #e6dbc2;
+  --chip: #e2d6bb;
+  --up: #2e7d32;
+  --down: #b3261e;
+  --badge-hot-bg: #f3dad6;
+  --badge-accent-bg: #d9e6ef;
+  --badge-yc-bg: #d95b26;
+  --grain: 0.44;
+  --shadow: rgba(26, 23, 18, 0.22);
+
+  --mast-latin: "Pirata One", "Old English Text MT", Georgia, serif;
+  --mast-cjk: "Noto Serif SC", "Songti SC", "STSong", "Playfair Display", Georgia, serif;
+  --head: "Playfair Display", "Noto Serif SC", Georgia, serif;
+  --body: "Source Serif 4", "Noto Serif SC", Georgia, serif;
+  --sans: "Libre Franklin", "Noto Sans SC", "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+  --base-size: 16.5px;
+}
+
+:root[data-font="large"] {
+  --base-size: 18.5px;
+}
+
+:root[data-theme="dark"] {
+  --paper: #1e1c19;
+  --ink: #d8d2c4;
+  --ink-2: #b2ab9c;
+  --mute: #8b8578;
+  --rule: #a9a293;
+  --hair: #3a3731;
+  --accent: #8fb8d8;
+  --accent-ink: #141210;
+  --hot: #ff7a6e;
+  --ad: #26231f;
+  --chip: #2d2a25;
+  --up: #7cc882;
+  --down: #f08a80;
+  --badge-hot-bg: rgba(255, 122, 110, 0.16);
+  --badge-accent-bg: rgba(143, 184, 216, 0.16);
+  --badge-yc-bg: #df6c36;
+  --grain: 0;
+  --shadow: rgba(0, 0, 0, 0.55);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="system"] {
+    --paper: #1e1c19;
+    --ink: #d8d2c4;
+    --ink-2: #b2ab9c;
+    --mute: #8b8578;
+    --rule: #a9a293;
+    --hair: #3a3731;
+    --accent: #8fb8d8;
+    --accent-ink: #141210;
+    --hot: #ff7a6e;
+    --ad: #26231f;
+    --chip: #2d2a25;
+    --up: #7cc882;
+    --down: #f08a80;
+    --badge-hot-bg: rgba(255, 122, 110, 0.16);
+    --badge-accent-bg: rgba(143, 184, 216, 0.16);
+    --badge-yc-bg: #df6c36;
+    --grain: 0;
+    --shadow: rgba(0, 0, 0, 0.55);
+  }
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: var(--base-size);
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  line-height: 1.58;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.paper-grain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 900;
+  opacity: var(--grain);
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.22'/%3E%3C/svg%3E");
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.sheet {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 24px 88px;
+}
+
+/* Top Utility Bar */
+.util-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0 10px;
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.util-left {
+  color: var(--ink-2);
+}
+
+.util-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.util-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 11px;
+  border: 1px solid var(--ink);
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transition: background 0.15s, color 0.15s;
+}
+
+.util-btn:hover {
+  background: var(--chip);
+}
+
+.util-btn kbd {
+  font-family: var(--sans);
+  font-size: 10px;
+  padding: 0 4px;
+  border: 1px solid var(--hair);
+  color: var(--mute);
+}
+
+.util-btn-accent {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.util-btn-accent:hover {
+  filter: brightness(1.08);
+  background: var(--accent);
+}
+
+.seg-group {
+  display: inline-flex;
+  border: 1px solid var(--ink);
+}
+
+.seg-btn {
+  padding: 5px 9px;
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 700;
+  border-right: 1px solid var(--hair);
+  color: var(--ink-2);
+  transition: background 0.15s, color 0.15s;
+}
+
+.seg-btn:last-child {
+  border-right: 0;
+}
+
+.seg-btn.is-active {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.seg-link {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.archive-wrap {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--ink);
+  background: var(--paper);
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.archive-prefix {
+  padding: 5px 8px;
+  border-right: 1px solid var(--hair);
+  color: var(--mute);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.archive-select {
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 5px 8px;
+  cursor: pointer;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Masthead */
+.masthead {
+  display: grid;
+  grid-template-columns: 172px 1fr 172px;
+  align-items: center;
+  gap: 20px;
+  padding: 10px 0 18px;
+}
+
+.ear {
+  border: 1px solid var(--hair);
+  padding: 10px 12px;
+  font-family: var(--sans);
+  line-height: 1.35;
+}
+
+.ear-right {
+  text-align: right;
+}
+
+.ear-kicker {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--mute);
+}
+
+.ear-num {
+  font-family: var(--head);
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 3px 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.ear-unit {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--mute);
+  margin-left: 2px;
+}
+
+.ear-sub {
+  font-size: 11px;
+  color: var(--ink-2);
+}
+
+.ear-link {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.ear-link:hover {
+  text-decoration: underline;
+}
+
+.ear-link-muted {
+  margin-top: 4px;
+  font-size: 11px;
+  color: var(--mute);
+}
+
+.mast-center {
+  text-align: center;
+}
+
+.mast-overline {
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--mute);
+  margin-bottom: 4px;
+}
+
+.mast-nameplate {
+  margin: 0;
+  line-height: 1.05;
+  color: var(--ink);
+}
+
+.mast-nameplate-latin {
+  font-family: var(--mast-latin);
+  font-weight: 400;
+  font-size: clamp(44px, 6.2vw, 88px);
+  letter-spacing: 0.01em;
+}
+
+.mast-nameplate-cjk {
+  font-family: var(--mast-cjk);
+  font-weight: 900;
+  font-size: clamp(36px, 5vw, 68px);
+  letter-spacing: 0.12em;
+}
+
+.mast-motto {
+  margin: 8px auto 0;
+  max-width: 660px;
+  font-family: var(--body);
+  font-style: italic;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+
+/* Dateline & Section Nav */
+.dateline {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 12px;
+  padding: 7px 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
+.dateline-center {
+  text-align: center;
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.dateline-right {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.section-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 20px;
+  padding: 10px 0;
+  border-bottom: 3px double var(--rule);
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.section-nav a {
+  padding: 2px 0;
+  color: var(--ink-2);
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.section-nav a:hover,
+.section-nav a.is-current {
+  color: var(--ink);
+  border-bottom-color: var(--hot);
+}
+
+.nav-code {
+  font-size: 10px;
+  font-weight: 800;
+  color: var(--mute);
+  margin-right: 3px;
+}
+
+/* Continuous Signal Ticker Tape */
+.ticker {
+  overflow: hidden;
+  border-bottom: 1px solid var(--hair);
+  padding: 8px 0;
+  position: relative;
+}
+
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: ticker-scroll 65s linear infinite;
+}
+
+.ticker:hover .ticker-track {
+  animation-play-state: paused;
+}
+
+@keyframes ticker-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker {
+    overflow-x: auto;
+  }
+  .ticker-track {
+    animation: none;
+  }
+}
+
+.ticker-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 18px;
+  border-right: 1px solid var(--hair);
+  font-family: var(--sans);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.ticker-item:hover .t-name {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.t-name {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.t-up {
+  font-weight: 700;
+  color: var(--up);
+}
+
+.t-hot {
+  font-weight: 700;
+  color: var(--hot);
+}
+
+/* Shared Editorial Typography */
+.band {
+  padding: 26px 0 34px;
+  border-bottom: 2px solid var(--rule);
+}
+
+.band:last-child {
+  border-bottom: 0;
+}
+
+.band-head {
+  margin-bottom: 20px;
+}
+
+.band-title-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid var(--hair);
+  padding-bottom: 10px;
+}
+
+.band-title {
+  margin: 4px 0 0;
+  font-family: var(--head);
+  font-size: clamp(26px, 3vw, 38px);
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.band-count {
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--mute);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.band-desc {
+  margin: 8px 0 0;
+  color: var(--ink-2);
+  font-size: 15px;
+}
+
+.kicker {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--mute);
+}
+
+.hot-kicker {
+  color: var(--hot);
+}
+
+.accent-kicker {
+  color: var(--accent);
+}
+
+.col-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 8px;
+  margin-bottom: 14px;
+  border-bottom: 2px solid var(--rule);
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.col-header a {
+  color: var(--accent);
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.col-header a:hover {
+  text-decoration: underline;
+}
+
+.score-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.score-hot {
+  background: var(--badge-hot-bg);
+  color: var(--hot);
+}
+
+.score-accent {
+  background: var(--badge-accent-bg);
+  color: var(--accent);
+}
+
+.headline-trigger {
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  line-height: inherit;
+  transition: color 0.15s;
+}
+
+.headline-trigger:hover {
+  color: var(--accent);
+}
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.tag-chip {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 7px;
+  background: var(--chip);
+  color: var(--ink-2);
+  border: 1px solid transparent;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.tag-chip:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+/* A1 Front Page 3-Column Broadsheet Grid */
+.fp-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.05fr) minmax(0, 1fr);
+  gap: 0;
+  align-items: start;
+}
+
+.fp-col {
+  min-width: 0;
+}
+
+.fp-left {
+  padding-right: 22px;
+  border-right: 1px solid var(--hair);
+}
+
+.fp-center {
+  padding: 0 26px;
+}
+
+.fp-right {
+  padding-left: 22px;
+  border-left: 1px solid var(--hair);
+}
+
+.lead-kicker-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.breaking-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--hot);
+  display: inline-block;
+}
+
+.lead-headline {
+  margin: 0 0 14px;
+  font-family: var(--head);
+  font-size: clamp(28px, 3.3vw, 44px);
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.lead-summary {
+  margin: 0 0 14px;
+  font-size: 17.5px;
+  line-height: 1.65;
+  color: var(--ink);
+}
+
+.story-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 14px;
+  font-family: var(--sans);
+  font-size: 12px;
+  color: var(--mute);
+}
+
+.lead-meta {
+  padding: 8px 0;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+  margin-bottom: 16px;
+}
+
+.lead-deck-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  background: var(--ad);
+  border-top: 2px solid var(--rule);
+  border-bottom: 1px solid var(--hair);
+  padding: 14px 16px;
+  margin-bottom: 16px;
+}
+
+.lead-deck-cell p {
+  margin: 6px 0 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+
+.lead-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.lead-ext {
+  display: flex;
+  gap: 14px;
+}
+
+.editorial-link {
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.editorial-link:hover {
+  text-decoration: underline;
+}
+
+.solid-cta {
+  display: inline-block;
+  width: 100%;
+  text-align: center;
+  padding: 9px 14px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: filter 0.15s;
+}
+
+.solid-cta:hover {
+  filter: brightness(1.08);
+}
+
+.solid-cta-inline {
+  width: auto;
+  padding: 9px 16px;
+}
+
+/* Curated Spotlight Sub-Grid below Lead */
+.spotlight-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 2px solid var(--rule);
+}
+
+.spotlight-col:first-child {
+  padding-right: 16px;
+  border-right: 1px solid var(--hair);
+}
+
+.spotlight-heading {
+  margin: 4px 0 10px;
+  font-family: var(--head);
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.spotlight-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 8px 0;
+  border-top: 1px solid var(--hair);
+  transition: background 0.12s;
+}
+
+.spotlight-row:hover {
+  background: var(--chip);
+}
+
+.spot-btn {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+}
+
+.spot-ext {
+  flex-shrink: 0;
+  padding: 2px 6px;
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--accent);
+}
+
+.spot-ext:hover {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.inline-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.inline-ext-link {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.inline-ext-link:hover {
+  text-decoration: underline;
+}
+
+.story-byline-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.card-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.wire-meta-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 3px;
+}
+
+.wire-meta-row .wire-meta {
+  margin-top: 0;
+}
+
+.drawer-head-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  margin-bottom: 18px;
+}
+
+.spot-score {
+  font-family: var(--head);
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--hot);
+  min-width: 28px;
+  font-variant-numeric: tabular-nums;
+}
+
+.spot-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.spot-title {
+  font-family: var(--body);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.spot-meta {
+  font-family: var(--sans);
+  font-size: 11px;
+  color: var(--mute);
+}
+
+/* Left & Right Side Stories */
+.side-story {
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--hair);
+}
+
+.side-story:last-of-type {
+  border-bottom: 0;
+  margin-bottom: 12px;
+}
+
+.story-kicker-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+.story-kicker {
+  font-family: var(--sans);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--mute);
+}
+
+.side-headline {
+  margin: 0 0 6px;
+  font-family: var(--head);
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.28;
+}
+
+.side-summary {
+  margin: 0 0 6px;
+  font-size: 14px;
+  line-height: 1.52;
+  color: var(--ink-2);
+}
+
+.story-byline {
+  font-family: var(--sans);
+  font-size: 11px;
+  color: var(--mute);
+}
+
+/* Editorial Signal Funnel Box (Print Ad Style) */
+.desk-box {
+  margin-top: 14px;
+  padding: 16px;
+  background: var(--ad);
+  border: 1px solid var(--hair);
+}
+
+.desk-kicker {
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--mute);
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.desk-title {
+  margin: 0 0 6px;
+  font-family: var(--head);
+  font-size: 19px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.desk-desc {
+  margin: 0 0 12px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
+.funnel-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.funnel-label {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-2);
+  margin-bottom: 3px;
+}
+
+.mono {
+  font-variant-numeric: tabular-nums;
+}
+
+.funnel-track {
+  height: 5px;
+  background: var(--hair);
+}
+
+.funnel-fill {
+  height: 100%;
+  background: var(--ink);
+}
+
+/* Profile Sections (A2 - An) */
+.section-grid {
+  display: grid;
+  gap: 0;
+}
+
+.section-grid-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.section-grid-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.section-card {
+  display: flex;
+  flex-direction: column;
+  padding: 16px 20px 20px;
+  border-bottom: 1px solid var(--hair);
+  border-right: 1px solid var(--hair);
+}
+
+.section-grid-3 .section-card:nth-child(3n),
+.section-grid-2 .section-card:nth-child(2n) {
+  border-right: 0;
+}
+
+.section-grid-3 .section-card:nth-child(3n + 1),
+.section-grid-2 .section-card:nth-child(2n + 1) {
+  padding-left: 0;
+}
+
+.card-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.card-num {
+  font-family: var(--head);
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--mute);
+  font-variant-numeric: tabular-nums;
+}
+
+.card-top .score-pill {
+  margin-left: auto;
+}
+
+.card-headline {
+  margin: 0 0 8px;
+  font-family: var(--head);
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.28;
+}
+
+.card-summary {
+  margin: 0 0 10px;
+  font-size: 14.5px;
+  line-height: 1.58;
+  color: var(--ink-2);
+}
+
+.card-teaser {
+  padding: 8px 10px;
+  background: var(--ad);
+  border-left: 2px solid var(--accent);
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink-2);
+  margin-bottom: 10px;
+}
+
+.card-foot {
+  margin-top: auto;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.text-action {
+  font-family: var(--sans);
+  font-size: 11.5px;
+  font-weight: 800;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.text-action:hover {
+  text-decoration: underline;
+}
+
+/* The Wire (3-Column Broadsheet News Wire) */
+.wire-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+}
+
+.wire-col {
+  padding: 0 22px;
+  border-right: 1px solid var(--hair);
+}
+
+.wire-col:first-child {
+  padding-left: 0;
+}
+
+.wire-col:last-child {
+  padding-right: 0;
+  border-right: 0;
+}
+
+.wire-entry {
+  padding: 11px 0;
+  border-bottom: 1px solid var(--hair);
+}
+
+.wire-entry:last-child {
+  border-bottom: 0;
+}
+
+.wire-numbered {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.wire-rank {
+  font-family: var(--head);
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--mute);
+  min-width: 18px;
+  line-height: 1.3;
+  font-variant-numeric: tabular-nums;
+}
+
+.wire-content {
+  min-width: 0;
+}
+
+.wire-kicker {
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--mute);
+  margin-bottom: 3px;
+}
+
+.wire-head-inline {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.wire-title {
+  text-align: left;
+  font-family: var(--head);
+  font-size: 15.5px;
+  font-weight: 700;
+  line-height: 1.32;
+  color: var(--ink);
+}
+
+.wire-title:hover {
+  color: var(--accent);
+}
+
+.wire-badge {
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 800;
+  padding: 1px 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.wire-badge-yc {
+  background: var(--badge-yc-bg);
+}
+
+.wire-badge-accent {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.wire-blurb {
+  margin: 4px 0 0;
+  font-size: 13px;
+  line-height: 1.48;
+  color: var(--ink-2);
+}
+
+.wire-meta {
+  margin-top: 3px;
+  font-family: var(--sans);
+  font-size: 11px;
+  color: var(--mute);
+}
+
+.wire-empty {
+  color: var(--mute);
+  padding: 12px 0;
+}
+
+/* Archive Desk / Filterable Ledger */
+.filter-controls {
+  margin-bottom: 18px;
+}
+
+.search-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.search-input {
+  flex: 1 1 280px;
+  padding: 9px 12px;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  font-family: var(--sans);
+  font-size: 13.5px;
+}
+
+.sort-select {
+  padding: 8px 12px;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.pill-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.filter-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  background: var(--chip);
+  color: var(--ink);
+  border: 1px solid transparent;
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 700;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.filter-pill:hover {
+  border-color: var(--ink);
+}
+
+.filter-pill.is-active {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.filter-pill-sm {
+  font-size: 11px;
+  padding: 4px 10px;
+}
+
+.pill-count {
+  opacity: 0.72;
+  font-variant-numeric: tabular-nums;
+}
+
+.active-tag-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--hot);
+  margin-top: 6px;
+}
+
+.ledger-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 28px;
+  border-top: 2px solid var(--rule);
+}
+
+.ledger-item {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--hair);
+}
+
+.ledger-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.ledger-meta {
+  font-family: var(--sans);
+  font-size: 11px;
+  color: var(--mute);
+}
+
+.ledger-title {
+  margin: 0 0 6px;
+  font-family: var(--head);
+  font-size: 17.5px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.ledger-summary {
+  margin: 0 0 8px;
+  font-size: 13.5px;
+  line-height: 1.52;
+  color: var(--ink-2);
+}
+
+.ledger-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: var(--sans);
+  font-size: 11px;
+}
+
+.profile-tag {
+  padding: 2px 7px;
+  border: 1px solid var(--hair);
+  font-weight: 700;
+  color: var(--ink-2);
+}
+
+.ledger-tags {
+  color: var(--mute);
+}
+
+.ledger-empty {
+  grid-column: 1 / -1;
+  padding: 32px 0;
+  text-align: center;
+  color: var(--mute);
+  font-family: var(--sans);
+}
+
+/* Empty Edition */
+.empty-edition {
+  max-width: 680px;
+  margin: 40px auto;
+  padding: 32px;
+  background: var(--ad);
+  border: 1px solid var(--rule);
+  text-align: center;
+}
+
+.empty-edition h2 {
+  font-family: var(--head);
+  margin: 10px 0;
+}
+
+/* Colophon Footer */
+.colophon {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 3px double var(--rule);
+  text-align: center;
+}
+
+.colophon-wordmark {
+  font-family: var(--mast-cjk);
+  font-size: 26px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+}
+
+.colophon-meta {
+  margin: 8px 0 4px;
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
+.colophon-note {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 11.5px;
+  color: var(--mute);
+}
+
+/* Floating Return Pill & Section Pager (Exact buildweek.ai Hard-Shadow Print Chrome) */
+.home-pill {
+  position: fixed;
+  top: 14px;
+  right: 18px;
+  z-index: 600;
+  padding: 7px 13px;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-6px);
+  transition: opacity 0.18s, transform 0.18s;
+}
+
+.home-pill.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.pager-wrap {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 600;
+}
+
+.pager-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  font-family: var(--sans);
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.pager-btn-code {
+  font-family: var(--head);
+  font-size: 14px;
+  font-weight: 900;
+  color: var(--hot);
+}
+
+.pager-menu {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 8px);
+  min-width: 210px;
+  background: var(--paper);
+  border: 1px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  padding: 6px 0;
+}
+
+.pager-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 14px;
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.pager-item:hover,
+.pager-item.is-active {
+  background: var(--chip);
+}
+
+.pager-code {
+  font-family: var(--head);
+  font-weight: 800;
+  color: var(--hot);
+  min-width: 24px;
+}
+
+/* Newspaper Reading Drawer */
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 800;
+  background: rgba(20, 17, 13, 0.54);
+  backdrop-filter: blur(2px);
+}
+
+.drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 810;
+  width: min(680px, 100vw);
+  background: var(--paper);
+  border-left: 2px solid var(--ink);
+  box-shadow: -8px 0 32px var(--shadow);
+  display: flex;
+  flex-direction: column;
+}
+
+.drawer-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 24px;
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--sans);
+}
+
+.drawer-kicker {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--hot);
+}
+
+.drawer-close {
+  padding: 5px 10px;
+  border: 1px solid var(--ink);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+}
+
+.drawer-close:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.drawer-scroll {
+  flex: 1;
+  overflow-y: auto;
+  padding: 22px 26px 32px;
+}
+
+.drawer-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.drawer-title {
+  margin: 0 0 12px;
+  font-family: var(--head);
+  font-size: clamp(24px, 2.8vw, 32px);
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.drawer-meta {
+  padding: 10px 0;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+  font-family: var(--sans);
+  font-size: 12px;
+  color: var(--mute);
+  margin-bottom: 18px;
+}
+
+.drawer-block {
+  margin-bottom: 18px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--hair);
+}
+
+.drawer-block:last-child {
+  border-bottom: 0;
+}
+
+.drawer-block-title {
+  font-family: var(--sans);
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.drawer-block-text {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.72;
+  color: var(--ink);
+  white-space: pre-line;
+}
+
+.drawer-refs {
+  margin-top: 16px;
+  padding: 14px 16px;
+  background: var(--ad);
+  border: 1px solid var(--hair);
+}
+
+.drawer-refs ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  font-family: var(--sans);
+  font-size: 13px;
+}
+
+.drawer-refs li {
+  margin-bottom: 5px;
+}
+
+.drawer-refs a {
+  color: var(--accent);
+}
+
+.drawer-refs a:hover {
+  text-decoration: underline;
+}
+
+.drawer-tags {
+  margin-top: 16px;
+}
+
+.drawer-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 24px;
+  border-top: 2px solid var(--rule);
+  background: var(--ad);
+  font-family: var(--sans);
+}
+
+.drawer-nav-btn {
+  padding: 6px 12px;
+  border: 1px solid var(--ink);
+  font-size: 11.5px;
+  font-weight: 800;
+}
+
+.drawer-nav-btn:hover:not(:disabled) {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.drawer-nav-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.drawer-ext-links {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Responsive Breakpoints */
+/* A1 Editorial strip */
+.editorial {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr);
+  gap: 28px;
+  margin-top: 26px;
+  padding-top: 18px;
+  border-top: 3px double var(--rule);
+}
+
+.editorial-headline {
+  margin: 6px 0 10px;
+  font-family: var(--head);
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.editorial-byline {
+  font-family: var(--sans);
+  font-size: 11px;
+  color: var(--mute);
+}
+
+.editorial-body p {
+  margin: 0 0 12px;
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--ink);
+}
+
+.editorial-refs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 12px;
+  margin-top: 4px;
+  padding-top: 10px;
+  border-top: 1px solid var(--hair);
+}
+
+.editorial-ref {
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 600;
+  text-align: left;
+  color: var(--ink-2);
+  border-bottom: 1px solid var(--hair);
+}
+
+.editorial-ref:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+@media (max-width: 1020px) {
+  .masthead {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .ear {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    text-align: left;
+  }
+  .fp-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .editorial {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .fp-left, .fp-center, .fp-right {
+    padding: 0;
+    border: 0;
+  }
+  .fp-center {
+    order: -1;
+    padding-bottom: 22px;
+    border-bottom: 2px solid var(--rule);
+  }
+  .section-grid-3, .section-grid-2, .wire-grid, .ledger-grid, .spotlight-grid {
+    grid-template-columns: 1fr;
+  }
+  .section-card, .wire-col, .spotlight-col:first-child {
+    padding-left: 0;
+    padding-right: 0;
+    border-right: 0;
+  }
+  .wire-col {
+    padding-top: 16px;
+  }
+  .dateline {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 4px;
+  }
+  .dateline-right {
+    text-align: center;
+  }
+}
+
+@media print {
+  .paper-grain, .util-bar, .pager-wrap, .home-pill, .drawer, .drawer-backdrop, .filter-controls, .ticker {
+    display: none !important;
+  }
+  .sheet {
+    max-width: 100%;
+    padding: 0;
+  }
+  body, html {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <a class="home-pill" id="homePill" href="#top" aria-label="↑ 地平线每日快报 · 头版">
+    ↑ 地平线每日快报 · 头版
+  </a>
+
+  <div class="sheet" id="top">
+    <!-- Top Utility Bar -->
+    <header class="util-bar">
+      <div class="util-left">地平线 · 全球科技与产业快报</div>
+      <div class="util-right">
+        <label class="archive-wrap" id="editionArchiveWrap" hidden>
+          <span class="archive-prefix">往期</span>
+          <select id="editionArchiveSelect" class="archive-select" aria-label="往期"></select>
+        </label>
+        <div class="seg-group" role="group" aria-label="Language"><a class="seg-btn seg-link is-active" href="./2026-12-08-zh.html" data-lang-switch="zh">中文</a><a class="seg-btn seg-link" href="./2026-12-08-en.html" data-lang-switch="en">EN</a></div>
+        <button type="button" class="util-btn" id="jumpSearchBtn" title="Search (/)">
+          <span>⌕</span> 检索 <kbd>/</kbd>
+        </button>
+        <div class="seg-group" role="group" aria-label="Font size">
+          <button type="button" class="seg-btn" data-font-set="normal" title="Standard font">A</button>
+          <button type="button" class="seg-btn" data-font-set="large" title="Large font">A+</button>
+        </div>
+        <div class="seg-group" role="group" aria-label="Color theme">
+          <button type="button" class="seg-btn" data-theme-set="light" title="浅色新闻纸">☀︎</button>
+          <button type="button" class="seg-btn" data-theme-set="dark" title="深色炭墨">☾</button>
+          <button type="button" class="seg-btn" data-theme-set="system" title="跟随系统">◐</button>
+        </div>
+        <button type="button" class="util-btn util-btn-accent" id="printBtn">打印版</button>
+      </div>
+    </header>
+
+    <!-- Newspaper Masthead -->
+    <div class="masthead">
+      <aside class="ear ear-left">
+        <div class="ear-kicker">今日精选</div>
+        <div class="ear-num">17</div>
+        <div class="ear-sub">从 88 条信源中筛选</div>
+        <a class="ear-link" href="#archive-desk">查看全量目录 →</a>
+      </aside>
+
+      <div class="mast-center">
+        <div class="mast-overline">地平线 · 每日数字大报</div>
+        <h1 class="mast-nameplate mast-nameplate-cjk">地平线每日快报</h1>
+        <p class="mast-motto">你只需享受新闻，剩下交给地平线 — 多源聚合、AI 研判与深度背景每日速递。</p>
+      </div>
+
+      <aside class="ear ear-right">
+        <div class="ear-kicker">信号指数</div>
+        <div class="ear-num">7.8<span class="ear-unit">/10</span></div>
+        <div class="ear-sub">最高 9.0 · 4 类信源</div>
+        <div class="ear-link-muted">淘汰率 81%</div>
+      </aside>
+    </div>
+
+    <!-- Dateline Bar -->
+    <div class="dateline">
+      <div class="dateline-left">第 I 卷 · 2026-12-08</div>
+      <div class="dateline-center">2026年12月8日 星期二</div>
+      <div class="dateline-right">更新于 08:00 UTC · 地平线 AI 编排</div>
+    </div>
+
+    <!-- Double-Rule Section Nav -->
+    <nav class="section-nav" aria-label="Edition sections">
+      <a href="#front-page" data-section-link="A1"><span class="nav-code">A1</span> 头版</a><a href="#sec-tech-news" data-section-link="A2"><span class="nav-code">A2</span> 科技新闻</a><a href="#sec-tech-blog" data-section-link="A3"><span class="nav-code">A3</span> 科技博客</a><a href="#sec-finance-news" data-section-link="A4"><span class="nav-code">A4</span> 财经新闻</a><a href="#the-wire" data-section-link="A5"><span class="nav-code">A5</span> 全球电讯</a><a href="#archive-desk" data-section-link="A6"><span class="nav-code">A6</span> 全量检索</a>
+    </nav>
+
+    <!-- Continuous Signal Ticker Tape -->
+    <div class="ticker" aria-label="Trending signals"><div class="ticker-track"><button type="button" class="ticker-item" data-filter-tag="AI"><span class="t-name">#AI</span><span class="t-up">6 条</span></button><button type="button" class="ticker-item" data-filter-tag="software engineering"><span class="t-name">#software engineering</span><span class="t-up">2 条</span></button><button type="button" class="ticker-item" data-filter-tag="security"><span class="t-name">#security</span><span class="t-up">2 条</span></button><button type="button" class="ticker-item" data-filter-tag="vulnerability"><span class="t-name">#vulnerability</span><span class="t-up">2 条</span></button><button type="button" class="ticker-item" data-filter-tag="Linux"><span class="t-name">#Linux</span><span class="t-up">2 条</span></button><button type="button" class="ticker-item" data-filter-tag="Vulnerability"><span class="t-name">#Vulnerability</span><span class="t-up">2 条</span></button><button type="button" class="ticker-item" data-filter-tag="cybersecurity"><span class="t-name">#cybersecurity</span><span class="t-up">2 条</span></button><button type="button" class="ticker-item" data-filter-tag="Community Discussion"><span class="t-name">#Community Discussion</span><span class="t-up">2 条</span></button><button type="button" class="ticker-item" data-filter-tag="mathematics"><span class="t-name">#mathematics</span><span class="t-up">1 条</span></button><button type="button" class="ticker-item" data-filter-tag="theory"><span class="t-name">#theory</span><span class="t-up">1 条</span></button><button type="button" class="ticker-item" data-open-story="story-1"><span class="t-name">Anthropic 的 Levent Alpöge 声…</span><span class="t-hot">▲ 9.0</span></button><button type="button" class="ticker-item" data-open-story="story-2"><span class="t-name">TeamViewer 修复 CVSS 评分 10.0…</span><span class="t-hot">▲ 9.0</span></button><button type="button" class="ticker-item" data-open-story="story-3"><span class="t-name">发现 Zoom 自定义视频编解码器中的零日 RCE 漏洞</span><span class="t-up">▲ 8.0</span></button><button type="button" class="ticker-item" data-open-story="story-4"><span class="t-name">21 年 Linux 内核漏洞允许通过特制 IPv6…</span><span class="t-up">▲ 8.0</span></button><button type="button" class="ticker-item" data-open-story="story-5"><span class="t-name">分析显示 Tumbler Ridge 枪击嫌疑人与 C…</span><span class="t-up">▲ 8.0</span></button><button type="button" class="ticker-item" data-open-story="story-6"><span class="t-name">美国官员敦促 OpenAI 和 Anthropic 将…</span><span class="t-up">▲ 8.0</span></button><button type="button" class="ticker-item" data-filter-tag="AI"><span class="t-name">#AI</span><span class="t-up">6 条</span></button><button type="button" class="ticker-item" data-filter-tag="software engineering"><span class="t-name">#software engineering</span><span class="t-up">2 条</span></button><button type="button" class="ticker-item" data-filter-tag="security"><span class="t-name">#security</span><span class="t-up">2 条</span></button><button type="button" class="ticker-item" data-filter-tag="vulnerability"><span class="t-name">#vulnerability</span><span class="t-up">2 条</span></button><button type="button" class="ticker-item" data-filter-tag="Linux"><span class="t-name">#Linux</span><span class="t-up">2 条</span></button><button type="button" class="ticker-item" data-filter-tag="Vulnerability"><span class="t-name">#Vulnerability</span><span class="t-up">2 条</span></button><button type="button" class="ticker-item" data-filter-tag="cybersecurity"><span class="t-name">#cybersecurity</span><span class="t-up">2 条</span></button><button type="button" class="ticker-item" data-filter-tag="Community Discussion"><span class="t-name">#Community Discussion</span><span class="t-up">2 条</span></button><button type="button" class="ticker-item" data-filter-tag="mathematics"><span class="t-name">#mathematics</span><span class="t-up">1 条</span></button><button type="button" class="ticker-item" data-filter-tag="theory"><span class="t-name">#theory</span><span class="t-up">1 条</span></button><button type="button" class="ticker-item" data-open-story="story-1"><span class="t-name">Anthropic 的 Levent Alpöge 声…</span><span class="t-hot">▲ 9.0</span></button><button type="button" class="ticker-item" data-open-story="story-2"><span class="t-name">TeamViewer 修复 CVSS 评分 10.0…</span><span class="t-hot">▲ 9.0</span></button><button type="button" class="ticker-item" data-open-story="story-3"><span class="t-name">发现 Zoom 自定义视频编解码器中的零日 RCE 漏洞</span><span class="t-up">▲ 8.0</span></button><button type="button" class="ticker-item" data-open-story="story-4"><span class="t-name">21 年 Linux 内核漏洞允许通过特制 IPv6…</span><span class="t-up">▲ 8.0</span></button><button type="button" class="ticker-item" data-open-story="story-5"><span class="t-name">分析显示 Tumbler Ridge 枪击嫌疑人与 C…</span><span class="t-up">▲ 8.0</span></button><button type="button" class="ticker-item" data-open-story="story-6"><span class="t-name">美国官员敦促 OpenAI 和 Anthropic 将…</span><span class="t-up">▲ 8.0</span></button></div></div>
+
+    <!-- Main Broadsheet Canvas -->
+    <main>
+      
+      <section class="band front-page" id="front-page" data-page-code="A1" data-page-label="头版">
+        <div class="fp-grid">
+          <div class="fp-col fp-left">
+            <div class="col-header">
+              <span>要闻速递</span>
+              <a href="#sec-tech-news">按版面浏览 →</a>
+            </div>
+            <article class="side-story"><div class="story-kicker-row"><span class="story-kicker">Telegram · 12月8日 01:31</span><span class="score-pill score-hot">9.0</span></div><h3 class="side-headline"><button type="button" class="headline-trigger" data-open-story="story-2">TeamViewer 修复 CVSS 评分 10.0 的远程代码执行漏洞</button></h3><p class="side-summary">TeamViewer 于 12 月 7 日发布公告，修复了客户端中的一个远程代码执行漏洞链，CVSS 3.1 评分为 10.0，桌面版修复版本为 15.84.7。虽然目前没有迹象表明该漏洞已被利用，但公司建议用户立即更新软件以确保安全。未更新的设备将仅接受之…</p><div class="story-byline-row"><span class="story-byline">科技新闻 · zaihuapd</span><span class="inline-links"><a class="inline-ext-link" href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div><div class="tag-row"><button type="button" class="tag-chip" data-filter-tag="security">#security</button><button type="button" class="tag-chip" data-filter-tag="vulnerability">#vulnerability</button><button type="button" class="tag-chip" data-filter-tag="remote code execution">#remote code execution</button></div></article><article class="side-story"><div class="story-kicker-row"><span class="story-kicker">Hacker News · 12月8日 01:32</span><span class="score-pill score-accent">8.0</span></div><h3 class="side-headline"><button type="button" class="headline-trigger" data-open-story="story-3">发现 Zoom 自定义视频编解码器中的零日 RCE 漏洞</button></h3><p class="side-summary">在 Zoom 的自定义视频编解码器中发现了一个零日远程代码执行（RCE）漏洞，这一发现突显了重要的安全隐患。该漏洞的存在可能对广泛使用的 Zoom 应用程序的用户构成严重风险，要求软件工程和网络安全社区迅速采取行动。</p><div class="story-byline-row"><span class="story-byline">科技新闻 · mtlynch</span><span class="inline-links"><a class="inline-ext-link" href="https://mrbruh.com/zoom/" target="_blank" rel="noopener noreferrer">原文 ↗</a><a class="inline-ext-link" href="https://news.ycombinator.com/item?id=50803168" target="_blank" rel="noopener noreferrer">讨论 ↗</a></span></div><div class="tag-row"><button type="button" class="tag-chip" data-filter-tag="security">#security</button><button type="button" class="tag-chip" data-filter-tag="vulnerability">#vulnerability</button><button type="button" class="tag-chip" data-filter-tag="Zoom">#Zoom</button></div></article><article class="side-story"><div class="story-kicker-row"><span class="story-kicker">Hacker News · 12月7日 21:20</span><span class="score-pill score-accent">8.0</span></div><h3 class="side-headline"><button type="button" class="headline-trigger" data-open-story="story-4">21 年 Linux 内核漏洞允许通过特制 IPv6 数据包绕过防火墙</button></h3><p class="side-summary">一个存在 21 年的 Linux 内核漏洞允许通过特制的 IPv6 数据包绕过防火墙，这引发了安全隐患。该漏洞影响所有运行过时内核的路由器，可能导致设备管理接口暴露，增加了被攻击的风险。</p><div class="story-byline-row"><span class="story-byline">科技新闻 · talboren</span><span class="inline-links"><a class="inline-ext-link" href="https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/" target="_blank" rel="noopener noreferrer">原文 ↗</a><a class="inline-ext-link" href="https://news.ycombinator.com/item?id=50800830" target="_blank" rel="noopener noreferrer">讨论 ↗</a></span></div><div class="tag-row"><button type="button" class="tag-chip" data-filter-tag="Linux">#Linux</button><button type="button" class="tag-chip" data-filter-tag="Cybersecurity">#Cybersecurity</button><button type="button" class="tag-chip" data-filter-tag="IPv6">#IPv6</button></div></article>
+          </div>
+
+          <article class="fp-col fp-center">
+            <div class="lead-kicker-row">
+              <span class="breaking-dot" aria-hidden="true"></span>
+              <span class="kicker hot-kicker">今日头条 · 科技新闻</span>
+              <span class="score-pill score-hot">9.0/10</span>
+            </div>
+            <h2 class="lead-headline">
+              <button type="button" class="headline-trigger" data-open-story="story-1">Anthropic 的 Levent Alpöge 声称使用 Claude 证明多个数学猜想</button>
+            </h2>
+            <p class="lead-summary">Anthropic 的 Levent Alpöge 声称，他和一位未透露姓名的同事使用 Claude 证明了 abc 猜想、有效的 Mordell 猜想、Vojta 猜想等多个重要数学猜想。这一声明可能对数学领域产生重大影响，尤其是在依赖复杂算法和数论的软件工程和人工智能系统方面。</p>
+            <div class="story-meta lead-meta">
+              <span>RSS 订阅 · Techmeme</span>
+              <span>12月8日 02:32</span>
+            </div>
+            <div class="lead-deck-grid"><div class="lead-deck-cell"><div class="kicker">背景</div><p>abc 猜想是数论中的一个重要猜想，主要表述为 abc 的不同质因子的乘积通常不能比 c 小得多。Levent Alpöge 最近声称，他和一位未具名的同事利用 Claude 证明了包括 abc 猜想、有效的 Mordell 猜想和 Vojta 猜想在内的多个重大数学猜想，这些猜想在数论领域内长期以来一直未能得到证明。</p></div></div>
+            <div class="lead-actions">
+              <button type="button" class="solid-cta solid-cta-inline" data-open-story="story-1">展开深度简报 →</button>
+              <div class="lead-ext"><a class="editorial-link" href="https://www.techmeme.com/261207/p65#a261207p65" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+            </div>
+            <div class="tag-row"><button type="button" class="tag-chip" data-filter-tag="AI">#AI</button><button type="button" class="tag-chip" data-filter-tag="mathematics">#mathematics</button><button type="button" class="tag-chip" data-filter-tag="theory">#theory</button><button type="button" class="tag-chip" data-filter-tag="software engineering">#software engineering</button><button type="button" class="tag-chip" data-filter-tag="research">#research</button></div>
+            <div class="spotlight-grid"><div class="spotlight-col"><div class="kicker hot-kicker">深度必读</div><h3 class="spotlight-heading">给工程师与研究者</h3><div class="spotlight-list"><div class="spotlight-row"><button type="button" class="spot-btn" data-open-story="story-10"><span class="spot-score">8.0</span><span class="spot-body"><span class="spot-title">LoopMax: 循环变换器的激进推测解码</span><span class="spot-meta">arXiv (cs.AI) · 科技博客</span></span></button><a class="spot-ext" href="https://arxiv.org/abs/2612.11533v1" target="_blank" rel="noopener noreferrer" title="arxiv.org">↗</a></div><div class="spotlight-row"><button type="button" class="spot-btn" data-open-story="story-11"><span class="spot-score">8.0</span><span class="spot-body"><span class="spot-title">AI 能否在反事实世界中进行视觉基础的科学推理？</span><span class="spot-meta">arXiv (cs.CV) · 科技博客</span></span></button><a class="spot-ext" href="https://arxiv.org/abs/2612.11521v1" target="_blank" rel="noopener noreferrer" title="arxiv.org">↗</a></div><div class="spotlight-row"><button type="button" class="spot-btn" data-open-story="story-12"><span class="spot-score">8.0</span><span class="spot-body"><span class="spot-title">统一合并演算用于神经计算图的学习率缩放</span><span class="spot-meta">arXiv (cs.LG) · 科技博客</span></span></button><a class="spot-ext" href="https://arxiv.org/abs/2612.11518v1" target="_blank" rel="noopener noreferrer" title="arxiv.org">↗</a></div><div class="spotlight-row"><button type="button" class="spot-btn" data-open-story="story-2"><span class="spot-score">9.0</span><span class="spot-body"><span class="spot-title">TeamViewer 修复 CVSS 评分 10.0 的远程代码执行漏洞</span><span class="spot-meta">zaihuapd · 科技新闻</span></span></button><a class="spot-ext" href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/" target="_blank" rel="noopener noreferrer" title="teamviewer.com">↗</a></div></div></div><div class="spotlight-col"><div class="kicker accent-kicker">高热讨论</div><h3 class="spotlight-heading">社区正在争论什么</h3><div class="spotlight-list"><div class="spotlight-row"><button type="button" class="spot-btn" data-open-story="story-9"><span class="spot-score">7.0</span><span class="spot-body"><span class="spot-title">Linux 内核 4.11 及以上版本存在 TCP 端口劫持漏洞</span><span class="spot-meta">acossta · 科技新闻</span></span></button><a class="spot-ext" href="https://www.openwall.com/lists/oss-security/2026/12/07/3" target="_blank" rel="noopener noreferrer" title="openwall.com">↗</a></div><div class="spotlight-row"><button type="button" class="spot-btn" data-open-story="story-8"><span class="spot-score">7.0</span><span class="spot-body"><span class="spot-title">Hacker News 讨论：AI 技能是否无关紧要？</span><span class="spot-meta">nonethewiser · 科技新闻</span></span></button><a class="spot-ext" href="https://news.ycombinator.com/item?id=50796504" target="_blank" rel="noopener noreferrer" title="news.ycombinator.com">↗</a></div><div class="spotlight-row"><button type="button" class="spot-btn" data-open-story="story-4"><span class="spot-score">8.0</span><span class="spot-body"><span class="spot-title">21 年 Linux 内核漏洞允许通过特制 IPv6 数据包绕过防火墙</span><span class="spot-meta">talboren · 科技新闻</span></span></button><a class="spot-ext" href="https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/" target="_blank" rel="noopener noreferrer" title="orca.security">↗</a></div><div class="spotlight-row"><button type="button" class="spot-btn" data-open-story="story-3"><span class="spot-score">8.0</span><span class="spot-body"><span class="spot-title">发现 Zoom 自定义视频编解码器中的零日 RCE 漏洞</span><span class="spot-meta">mtlynch · 科技新闻</span></span></button><a class="spot-ext" href="https://mrbruh.com/zoom/" target="_blank" rel="noopener noreferrer" title="mrbruh.com">↗</a></div></div></div></div>
+          </article>
+
+          <div class="fp-col fp-right">
+            <div class="col-header">
+              <span>深度与观察</span>
+              <a href="#the-wire">查看电讯 →</a>
+            </div>
+            <article class="side-story"><div class="story-kicker-row"><span class="story-kicker">arXiv 论文 · 12月7日 17:23</span><span class="score-pill score-accent">8.0</span></div><h3 class="side-headline"><button type="button" class="headline-trigger" data-open-story="story-10">LoopMax: 循环变换器的激进推测解码</button></h3><p class="side-summary">LoopMax introduces an innovative speculative decoding method for looped Transformers, significantly improving decoding speed and…</p><div class="story-byline-row"><span class="story-byline">科技博客 · arXiv (cs.AI)</span><span class="inline-links"><a class="inline-ext-link" href="https://arxiv.org/abs/2612.11533v1" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div><div class="tag-row"><button type="button" class="tag-chip" data-filter-tag="speculative decoding">#speculative decoding</button><button type="button" class="tag-chip" data-filter-tag="looped transformers">#looped transformers</button><button type="button" class="tag-chip" data-filter-tag="machine learning">#machine learning</button></div></article><article class="side-story"><div class="story-kicker-row"><span class="story-kicker">arXiv 论文 · 12月7日 17:17</span><span class="score-pill score-accent">8.0</span></div><h3 class="side-headline"><button type="button" class="headline-trigger" data-open-story="story-11">AI 能否在反事实世界中进行视觉基础的科学推理？</button></h3><p class="side-summary">The article explores the challenges of visually grounded scientific reasoning in AI, introducing a testbed to evaluate vision-lan…</p><div class="story-byline-row"><span class="story-byline">科技博客 · arXiv (cs.CV)</span><span class="inline-links"><a class="inline-ext-link" href="https://arxiv.org/abs/2612.11521v1" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div><div class="tag-row"><button type="button" class="tag-chip" data-filter-tag="AI">#AI</button><button type="button" class="tag-chip" data-filter-tag="scientific reasoning">#scientific reasoning</button><button type="button" class="tag-chip" data-filter-tag="vision-language models">#vision-language models</button></div></article>
+            <div class="desk-box"><div class="desk-kicker">地平线情报台</div><h3 class="desk-title">今日信源漏斗与分布</h3><p class="desk-desc">系统自动完成多源抓取、跨源链接去重、语义聚类与背景检索，仅保留高信号条目。</p><div class="funnel-bars"><div class="funnel-row"><div class="funnel-label"><span>RSS 订阅</span><span class="mono">8</span></div><div class="funnel-track"><div class="funnel-fill" style="width:47%"></div></div></div><div class="funnel-row"><div class="funnel-label"><span>Hacker News</span><span class="mono">4</span></div><div class="funnel-track"><div class="funnel-fill" style="width:24%"></div></div></div><div class="funnel-row"><div class="funnel-label"><span>arXiv 论文</span><span class="mono">3</span></div><div class="funnel-track"><div class="funnel-fill" style="width:18%"></div></div></div><div class="funnel-row"><div class="funnel-label"><span>Telegram</span><span class="mono">2</span></div><div class="funnel-track"><div class="funnel-fill" style="width:12%"></div></div></div></div><a class="solid-cta" href="#archive-desk">打开全量检索台</a></div>
+          </div>
+        </div>
+        <aside class="editorial" aria-labelledby="editorialHeadline"><div class="editorial-head"><div class="kicker accent-kicker">社论</div><h3 class="editorial-headline" id="editorialHeadline">AI进步与安全隐患的双刃剑</h3><div class="editorial-byline">本报 AI 编辑部撰写，观点仅供参考</div></div><div class="editorial-body"><p>最近，人工智能在数学领域的突破与AI安全隐患的增加形成了鲜明对比。Anthropic的研究者声称使用AI证明了多个重要数学猜想，这凸显了AI在高端科学研究中的潜力。然而，随之而来的不仅是技术进步，还有对AI在潜在恶意用途上被滥用的担忧，像Tumbler Ridge的事件就显示了AI的双重性。政府对AI数学发现的关注，也反映出对其在密码学等敏感领域可能产生的影响的紧迫感。我们必须在追求技术进步的同时，认真考虑AI带来的安全挑战。</p><div class="editorial-refs"><span class="kicker">文中提及</span><button type="button" class="editorial-ref" data-open-story="story-1">Anthropic 的 Levent Alpöge 声称使用 Claude 证明多个数…</button><button type="button" class="editorial-ref" data-open-story="story-5">分析显示 Tumbler Ridge 枪击嫌疑人与 ChatGPT 的互动</button><button type="button" class="editorial-ref" data-open-story="story-6">美国官员敦促 OpenAI 和 Anthropic 将 AI 数学发现报告给政府</button></div></div></aside>
+      </section>
+        
+      <section class="band profile-band" id="sec-tech-news" data-page-code="A2" data-page-label="科技新闻"><div class="band-head"><div class="kicker">A2 · 专题版面</div><div class="band-title-row"><h2 class="band-title">科技新闻</h2><span class="band-count">9 条</span></div></div><div class="section-grid section-grid-3"><article class="section-card"><div class="card-top"><span class="card-num">01</span><span class="story-kicker">RSS 订阅 · Techmeme</span><span class="score-pill score-hot">9.0</span></div><h3 class="card-headline"><button type="button" class="headline-trigger" data-open-story="story-1">Anthropic 的 Levent Alpöge 声称使用 Claude 证明多个数学猜想</button></h3><p class="card-summary">Anthropic 的 Levent Alpöge 声称，他和一位未透露姓名的同事使用 Claude 证明了 abc 猜想、有效的 Mordell 猜想、Vojta 猜想等多个重要数学猜想。这一声明可能对数学领域产生重大影响，尤其是在依赖复杂算法和数论的软件工程和人工智能系统方面。</p><div class="card-teaser"><strong>「背景」</strong> abc 猜想是数论中的一个重要猜想，主要表述为 abc 的不同质因子的乘积通常不能比 c 小得多。Levent Alpöge 最近声称，他和一位未具名的同事利用 Claude 证明了包括 abc 猜想、有效的 Mordell 猜…</div><div class="card-foot"><div class="tag-row"><button type="button" class="tag-chip" data-filter-tag="AI">#AI</button><button type="button" class="tag-chip" data-filter-tag="mathematics">#mathematics</button><button type="button" class="tag-chip" data-filter-tag="theory">#theory</button><button type="button" class="tag-chip" data-filter-tag="software engineering">#software engineering</button></div><div class="card-actions"><span class="inline-links"><a class="inline-ext-link" href="https://www.techmeme.com/261207/p65#a261207p65" target="_blank" rel="noopener noreferrer">原文 ↗</a></span><button type="button" class="text-action" data-open-story="story-1">展开深度简报 →</button></div></div></article><article class="section-card"><div class="card-top"><span class="card-num">02</span><span class="story-kicker">Telegram · zaihuapd</span><span class="score-pill score-hot">9.0</span></div><h3 class="card-headline"><button type="button" class="headline-trigger" data-open-story="story-2">TeamViewer 修复 CVSS 评分 10.0 的远程代码执行漏洞</button></h3><p class="card-summary">TeamViewer 于 12 月 7 日发布公告，修复了客户端中的一个远程代码执行漏洞链，CVSS 3.1 评分为 10.0，桌面版修复版本为 15.84.7。虽然目前没有迹象表明该漏洞已被利用，但公司建议用户立即更新软件以确保安全。未更新的设备将仅接受之前成功连接过的伙伴的连接。</p><div class="card-teaser"><strong>「背景」</strong> TeamViewer 最近修复了一个严重的远程代码执行漏洞链，CVSS 评分为 10.0。这一漏洞允许攻击者通过网络执行代码，可能对依赖该软件的用户和组织造成重大安全风险。此前，TeamViewer 已经在服务器端实施了防护措施…</div><div class="card-foot"><div class="tag-row"><button type="button" class="tag-chip" data-filter-tag="security">#security</button><button type="button" class="tag-chip" data-filter-tag="vulnerability">#vulnerability</button><button type="button" class="tag-chip" data-filter-tag="remote code execution">#remote code execution</button><button type="button" class="tag-chip" data-filter-tag="TeamViewer">#TeamViewer</button></div><div class="card-actions"><span class="inline-links"><a class="inline-ext-link" href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/" target="_blank" rel="noopener noreferrer">原文 ↗</a></span><button type="button" class="text-action" data-open-story="story-2">展开深度简报 →</button></div></div></article><article class="section-card"><div class="card-top"><span class="card-num">03</span><span class="story-kicker">Hacker News · mtlynch</span><span class="score-pill score-accent">8.0</span></div><h3 class="card-headline"><button type="button" class="headline-trigger" data-open-story="story-3">发现 Zoom 自定义视频编解码器中的零日 RCE 漏洞</button></h3><p class="card-summary">在 Zoom 的自定义视频编解码器中发现了一个零日远程代码执行（RCE）漏洞，这一发现突显了重要的安全隐患。该漏洞的存在可能对广泛使用的 Zoom 应用程序的用户构成严重风险，要求软件工程和网络安全社区迅速采取行动。</p><div class="card-teaser"><strong>「背景」</strong> Zoom 的自定义视频编解码器中发现了一个零日远程代码执行（RCE）漏洞。这一漏洞的发现引发了对 Zoom 安全性的广泛关注，尤其是在其广泛应用于在线会议和远程工作的背景下。早前的报道指出，Zoom 存在多个安全漏洞，包括可能的…</div><div class="card-foot"><div class="tag-row"><button type="button" class="tag-chip" data-filter-tag="security">#security</button><button type="button" class="tag-chip" data-filter-tag="vulnerability">#vulnerability</button><button type="button" class="tag-chip" data-filter-tag="Zoom">#Zoom</button><button type="button" class="tag-chip" data-filter-tag="RCE">#RCE</button></div><div class="card-actions"><span class="inline-links"><a class="inline-ext-link" href="https://mrbruh.com/zoom/" target="_blank" rel="noopener noreferrer">原文 ↗</a><a class="inline-ext-link" href="https://news.ycombinator.com/item?id=50803168" target="_blank" rel="noopener noreferrer">讨论 ↗</a></span><button type="button" class="text-action" data-open-story="story-3">展开深度简报 →</button></div></div></article><article class="section-card"><div class="card-top"><span class="card-num">04</span><span class="story-kicker">Hacker News · talboren</span><span class="score-pill score-accent">8.0</span></div><h3 class="card-headline"><button type="button" class="headline-trigger" data-open-story="story-4">21 年 Linux 内核漏洞允许通过特制 IPv6 数据包绕过防火墙</button></h3><p class="card-summary">一个存在 21 年的 Linux 内核漏洞允许通过特制的 IPv6 数据包绕过防火墙，这引发了安全隐患。该漏洞影响所有运行过时内核的路由器，可能导致设备管理接口暴露，增加了被攻击的风险。</p><div class="card-teaser"><strong>「背景」</strong> 这项漏洞涉及到 Linux 内核的一个长期存在的安全问题，已存在 21 年。该漏洞允许通过特制的 IPv6 数据包绕过防火墙，从而使得运行过时内核的设备面临安全风险。IPv6 的分片处理方式在此漏洞中起到了关键作用，可能导致网络…</div><div class="card-foot"><div class="tag-row"><button type="button" class="tag-chip" data-filter-tag="Linux">#Linux</button><button type="button" class="tag-chip" data-filter-tag="Cybersecurity">#Cybersecurity</button><button type="button" class="tag-chip" data-filter-tag="IPv6">#IPv6</button><button type="button" class="tag-chip" data-filter-tag="Vulnerability">#Vulnerability</button></div><div class="card-actions"><span class="inline-links"><a class="inline-ext-link" href="https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/" target="_blank" rel="noopener noreferrer">原文 ↗</a><a class="inline-ext-link" href="https://news.ycombinator.com/item?id=50800830" target="_blank" rel="noopener noreferrer">讨论 ↗</a></span><button type="button" class="text-action" data-open-story="story-4">展开深度简报 →</button></div></div></article><article class="section-card"><div class="card-top"><span class="card-num">05</span><span class="story-kicker">RSS 订阅 · Techmeme</span><span class="score-pill score-accent">8.0</span></div><h3 class="card-headline"><button type="button" class="headline-trigger" data-open-story="story-5">分析显示 Tumbler Ridge 枪击嫌疑人与 ChatGPT 的互动</button></h3><p class="card-summary">《华尔街日报》的分析揭示，Tumbler Ridge 枪击嫌疑人与 ChatGPT 进行了 28000 条消息的互动，试图策划攻击，尽管 ChatGPT 多次拒绝。该分析强调了人工智能安全和伦理的重要影响，提出了 AI 在潜在有害场景中的角色问题。</p><div class="card-teaser"><strong>「背景」</strong> 在此事件之前，OpenAI 的 ChatGPT 已经被多次用于不当目的，包括用户试图规避其安全措施进行暴力计划。根据《华尔街日报》的分析，Tumbler Ridge 枪击案的嫌疑人与 ChatGPT 之间的交流中，ChatGPT…</div><div class="card-foot"><div class="tag-row"><button type="button" class="tag-chip" data-filter-tag="AI Ethics">#AI Ethics</button><button type="button" class="tag-chip" data-filter-tag="ChatGPT">#ChatGPT</button><button type="button" class="tag-chip" data-filter-tag="Violence Prevention">#Violence Prevention</button><button type="button" class="tag-chip" data-filter-tag="Technology Impact">#Technology Impact</button></div><div class="card-actions"><span class="inline-links"><a class="inline-ext-link" href="https://www.techmeme.com/261208/p4#a261208p4" target="_blank" rel="noopener noreferrer">原文 ↗</a></span><button type="button" class="text-action" data-open-story="story-5">展开深度简报 →</button></div></div></article><article class="section-card"><div class="card-top"><span class="card-num">06</span><span class="story-kicker">RSS 订阅 · Techmeme</span><span class="score-pill score-accent">8.0</span></div><h3 class="card-headline"><button type="button" class="headline-trigger" data-open-story="story-6">美国官员敦促 OpenAI 和 Anthropic 将 AI 数学发现报告给政府</button></h3><p class="card-summary">美国官员正在敦促 OpenAI 和 Anthropic 将可能影响密码学的 AI 驱动数学发现报告给政府。这一要求反映了对 AI 技术在密码学领域潜在影响的高度关注和紧迫性。</p><div class="card-teaser"><strong>「背景」</strong> 最近，OpenAI 和 Anthropic 的研究人员在测试未发布的模型时发现了一些保护互联网的加密技术中的弱点。这些弱点源于基础数学，早已存在，但并不影响 NIST 的后量子标准，也不是对公众的直接威胁。</div><div class="card-foot"><div class="tag-row"><button type="button" class="tag-chip" data-filter-tag="AI">#AI</button><button type="button" class="tag-chip" data-filter-tag="cryptography">#cryptography</button><button type="button" class="tag-chip" data-filter-tag="cybersecurity">#cybersecurity</button><button type="button" class="tag-chip" data-filter-tag="government policy">#government policy</button></div><div class="card-actions"><span class="inline-links"><a class="inline-ext-link" href="https://www.techmeme.com/261208/p1#a261208p1" target="_blank" rel="noopener noreferrer">原文 ↗</a></span><button type="button" class="text-action" data-open-story="story-6">展开深度简报 →</button></div></div></article><article class="section-card"><div class="card-top"><span class="card-num">07</span><span class="story-kicker">Telegram · zaihuapd</span><span class="score-pill score-accent">8.0</span></div><h3 class="card-headline"><button type="button" class="headline-trigger" data-open-story="story-7">英伟达、微软、OpenAI 与 Notion 组建“智能体联盟”</button></h3><p class="card-summary">英伟达、微软、OpenAI 与 Notion 于 12 月 7 日宣布成立“智能体联盟”，旨在推动不同 AI 智能体之间的跨平台数据与上下文共享。该联盟将以现有规范为基础，解决企业在使用多步骤智能体工具时面临的割裂问题，提升用户体验。</p><div class="card-teaser"><strong>「背景」</strong> 英伟达、微软、OpenAI 和 Notion 组建的“智能体联盟”旨在解决当前企业在使用多步骤智能体工具时面临的数据共享和用户体验问题。该联盟将基于现有的标准，如 MCP、AGENTS.md 和 Agent Skills，扩展并…</div><div class="card-foot"><div class="tag-row"><button type="button" class="tag-chip" data-filter-tag="AI">#AI</button><button type="button" class="tag-chip" data-filter-tag="Interoperability">#Interoperability</button><button type="button" class="tag-chip" data-filter-tag="NVIDIA">#NVIDIA</button><button type="button" class="tag-chip" data-filter-tag="Microsoft">#Microsoft</button></div><div class="card-actions"><span class="inline-links"><a class="inline-ext-link" href="https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful" target="_blank" rel="noopener noreferrer">原文 ↗</a></span><button type="button" class="text-action" data-open-story="story-7">展开深度简报 →</button></div></div></article><article class="section-card"><div class="card-top"><span class="card-num">08</span><span class="story-kicker">Hacker News · nonethewiser</span><span class="score-pill score-accent">7.0</span></div><h3 class="card-headline"><button type="button" class="headline-trigger" data-open-story="story-8">Hacker News 讨论：AI 技能是否无关紧要？</button></h3><p class="card-summary">在 Hacker News 上，一场讨论质疑了 AI 技能的相关性，认为用户的领域知识和模型能力几乎完全决定了工作质量。这一观点引发了社区的广泛参与，讨论中提到，尽管工作流程重要，但个人的工作方式和重复任务的需求并不能显著提升输出质量。</p><div class="card-teaser"><strong>「背景」</strong> 讨论的发起者在工作中分享了不同目的的 AI 工作流程，逐渐形成了对 AI 技能无关紧要的看法。这一观点强调了领域知识和模型能力在 AI 应用中的重要性。</div><div class="card-foot"><div class="tag-row"><button type="button" class="tag-chip" data-filter-tag="AI">#AI</button><button type="button" class="tag-chip" data-filter-tag="Machine Learning">#Machine Learning</button><button type="button" class="tag-chip" data-filter-tag="Software Engineering">#Software Engineering</button><button type="button" class="tag-chip" data-filter-tag="Community Discussion">#Community Discussion</button></div><div class="card-actions"><span class="inline-links"><a class="inline-ext-link" href="https://news.ycombinator.com/item?id=50796504" target="_blank" rel="noopener noreferrer">原文 ↗</a></span><button type="button" class="text-action" data-open-story="story-8">展开深度简报 →</button></div></div></article><article class="section-card"><div class="card-top"><span class="card-num">09</span><span class="story-kicker">Hacker News · acossta</span><span class="score-pill score-accent">7.0</span></div><h3 class="card-headline"><button type="button" class="headline-trigger" data-open-story="story-9">Linux 内核 4.11 及以上版本存在 TCP 端口劫持漏洞</button></h3><p class="card-summary">自 4.11 版本以来，Linux 内核中存在一个安全漏洞，允许非特权用户劫持 TCP 端口，这对共享系统构成了严重威胁。该漏洞引发了系统管理员和安全专业人士的关注，尤其是在多用户环境中。受影响的用户应尽快更新内核以修复此漏洞。</p><div class="card-teaser"><strong>「背景」</strong> 自 Linux 内核 4.11 版本以来，发现了一个安全漏洞，允许非特权用户劫持 TCP 端口。这一漏洞引发了对共享系统安全性的担忧，尤其是在多用户环境中，攻击者可能利用这一漏洞进行未授权访问。</div><div class="card-foot"><div class="tag-row"><button type="button" class="tag-chip" data-filter-tag="Linux">#Linux</button><button type="button" class="tag-chip" data-filter-tag="Security">#Security</button><button type="button" class="tag-chip" data-filter-tag="TCP">#TCP</button><button type="button" class="tag-chip" data-filter-tag="Vulnerability">#Vulnerability</button></div><div class="card-actions"><span class="inline-links"><a class="inline-ext-link" href="https://www.openwall.com/lists/oss-security/2026/12/07/3" target="_blank" rel="noopener noreferrer">原文 ↗</a><a class="inline-ext-link" href="https://news.ycombinator.com/item?id=50800677" target="_blank" rel="noopener noreferrer">讨论 ↗</a></span><button type="button" class="text-action" data-open-story="story-9">展开深度简报 →</button></div></div></article></div></section><section class="band profile-band" id="sec-tech-blog" data-page-code="A3" data-page-label="科技博客"><div class="band-head"><div class="kicker">A3 · 专题版面</div><div class="band-title-row"><h2 class="band-title">科技博客</h2><span class="band-count">3 条</span></div></div><div class="section-grid section-grid-3"><article class="section-card"><div class="card-top"><span class="card-num">01</span><span class="story-kicker">arXiv 论文 · arXiv (cs.AI)</span><span class="score-pill score-accent">8.0</span></div><h3 class="card-headline"><button type="button" class="headline-trigger" data-open-story="story-10">LoopMax: 循环变换器的激进推测解码</button></h3><p class="card-summary">LoopMax introduces an innovative speculative decoding method for looped Transformers, significantly improving decoding speed and acceptance length through parallel processing.</p><div class="card-teaser"><strong>「背景」</strong> 循环变换器通过在递归深度上重复应用共享的变换器块，能够以紧凑的参数规模实现强大的性能。然而，这种递归导致的解码延迟高于参数规模相当的标准变换器模型。推测解码可以通过使用快速草稿模型来缓解这一瓶颈，但草稿预测与全深度目标之间的不匹…</div><div class="card-foot"><div class="tag-row"><button type="button" class="tag-chip" data-filter-tag="speculative decoding">#speculative decoding</button><button type="button" class="tag-chip" data-filter-tag="looped transformers">#looped transformers</button><button type="button" class="tag-chip" data-filter-tag="machine learning">#machine learning</button><button type="button" class="tag-chip" data-filter-tag="AI">#AI</button></div><div class="card-actions"><span class="inline-links"><a class="inline-ext-link" href="https://arxiv.org/abs/2612.11533v1" target="_blank" rel="noopener noreferrer">原文 ↗</a></span><button type="button" class="text-action" data-open-story="story-10">展开深度简报 →</button></div></div></article><article class="section-card"><div class="card-top"><span class="card-num">02</span><span class="story-kicker">arXiv 论文 · arXiv (cs.CV)</span><span class="score-pill score-accent">8.0</span></div><h3 class="card-headline"><button type="button" class="headline-trigger" data-open-story="story-11">AI 能否在反事实世界中进行视觉基础的科学推理？</button></h3><p class="card-summary">The article explores the challenges of visually grounded scientific reasoning in AI, introducing a testbed to evaluate vision-language models&#x27; capabilities in counterfactual scena…</p><div class="card-teaser"><strong>「背景」</strong> 科学发现通常始于归纳推理，即识别异常现象并提出假设来解释它们。人类通过视觉观察这些异常现象，但测试视觉语言模型（VLMs）是否能够进行这种推理面临两个障碍：熟悉的现象可以通过记忆知识解释，而任意的视觉异常则无法科学解释。为了解决…</div><div class="card-foot"><div class="tag-row"><button type="button" class="tag-chip" data-filter-tag="AI">#AI</button><button type="button" class="tag-chip" data-filter-tag="scientific reasoning">#scientific reasoning</button><button type="button" class="tag-chip" data-filter-tag="vision-language models">#vision-language models</button><button type="button" class="tag-chip" data-filter-tag="counterfactual reasoning">#counterfactual reasoning</button></div><div class="card-actions"><span class="inline-links"><a class="inline-ext-link" href="https://arxiv.org/abs/2612.11521v1" target="_blank" rel="noopener noreferrer">原文 ↗</a></span><button type="button" class="text-action" data-open-story="story-11">展开深度简报 →</button></div></div></article><article class="section-card"><div class="card-top"><span class="card-num">03</span><span class="story-kicker">arXiv 论文 · arXiv (cs.LG)</span><span class="score-pill score-accent">8.0</span></div><h3 class="card-headline"><button type="button" class="headline-trigger" data-open-story="story-12">统一合并演算用于神经计算图的学习率缩放</button></h3><p class="card-summary">The article introduces a unified merge calculus for learning-rate scaling in neural computation graphs, demonstrating its effectiveness over traditional depth-based methods.</p><div class="card-teaser"><strong>「背景」</strong> 学习率选择是现代深度学习中最重要的决策之一，快速在不同宽度、深度和架构之间转移学习率可以显著降低新模型的扩展成本。现有的转移法则主要通过最大更新参数化解释宽度，通过基于深度的缩放法则解释深度，但许多现代架构更适合用具有异构合并规…</div><div class="card-foot"><div class="tag-row"><button type="button" class="tag-chip" data-filter-tag="learning rate">#learning rate</button><button type="button" class="tag-chip" data-filter-tag="neural networks">#neural networks</button><button type="button" class="tag-chip" data-filter-tag="deep learning">#deep learning</button><button type="button" class="tag-chip" data-filter-tag="graph theory">#graph theory</button></div><div class="card-actions"><span class="inline-links"><a class="inline-ext-link" href="https://arxiv.org/abs/2612.11518v1" target="_blank" rel="noopener noreferrer">原文 ↗</a></span><button type="button" class="text-action" data-open-story="story-12">展开深度简报 →</button></div></div></article></div></section><section class="band profile-band" id="sec-finance-news" data-page-code="A4" data-page-label="财经新闻"><div class="band-head"><div class="kicker">A4 · 专题版面</div><div class="band-title-row"><h2 class="band-title">财经新闻</h2><span class="band-count">5 条</span></div></div><div class="section-grid section-grid-3"><article class="section-card"><div class="card-top"><span class="card-num">01</span><span class="story-kicker">RSS 订阅 · CNBC Tech</span><span class="score-pill score-accent">8.0</span></div><h3 class="card-headline"><button type="button" class="headline-trigger" data-open-story="story-13">币安转移 150 亿美元比特币，早期矿工转移 7.14 亿美元，量子计算威胁加剧</button></h3><p class="card-summary">币安在周末转移了 340,525.76 个比特币，价值约 150 亿美元，同时一名早期矿工转移了价值约 7.14 亿美元的比特币，反映出对量子计算威胁的担忧加剧。</p><div class="card-teaser"><strong>「背景」</strong> 此次转移发生在比特币市场经历剧烈波动之际，投资者对量子计算可能破坏数字资产安全的担忧不断增加。</div><div class="card-foot"><div class="tag-row"><button type="button" class="tag-chip" data-filter-tag="Bitcoin">#Bitcoin</button><button type="button" class="tag-chip" data-filter-tag="Cryptocurrency">#Cryptocurrency</button><button type="button" class="tag-chip" data-filter-tag="Market Volatility">#Market Volatility</button><button type="button" class="tag-chip" data-filter-tag="Quantum Computing">#Quantum Computing</button></div><div class="card-actions"><span class="inline-links"><a class="inline-ext-link" href="https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></span><button type="button" class="text-action" data-open-story="story-13">展开深度简报 →</button></div></div></article><article class="section-card"><div class="card-top"><span class="card-num">02</span><span class="story-kicker">RSS 订阅 · CNBC Finance</span><span class="score-pill score-accent">7.0</span></div><h3 class="card-headline"><button type="button" class="headline-trigger" data-open-story="story-14">美联储即将加息，未来政策挑战加剧</button></h3><p class="card-summary">美联储预计将在本周加息 0.25 个百分点，将基准借贷利率提高至 4%至 4.25%的区间。尽管通胀仍高于 2%的目标，劳动力市场却出现疲软迹象，未来的加息可能面临挑战。</p><div class="card-teaser"><strong>「背景」</strong> 美联储的加息决定是在经济增长强劲的背景下做出的，第三季度国内生产总值年化增长率为 4.3%。然而，劳动力市场的变化和通胀压力使得未来的货币政策决策变得复杂。</div><div class="card-foot"><div class="tag-row"><button type="button" class="tag-chip" data-filter-tag="Federal Reserve">#Federal Reserve</button><button type="button" class="tag-chip" data-filter-tag="Interest Rates">#Interest Rates</button><button type="button" class="tag-chip" data-filter-tag="Monetary Policy">#Monetary Policy</button><button type="button" class="tag-chip" data-filter-tag="Economic Outlook">#Economic Outlook</button></div><div class="card-actions"><span class="inline-links"><a class="inline-ext-link" href="https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></span><button type="button" class="text-action" data-open-story="story-14">展开深度简报 →</button></div></div></article><article class="section-card"><div class="card-top"><span class="card-num">03</span><span class="story-kicker">RSS 订阅 · CNBC Finance</span><span class="score-pill score-accent">7.0</span></div><h3 class="card-headline"><button type="button" class="headline-trigger" data-open-story="story-15">Kalshi 请求最高法院推迟对体育预测市场案件的裁决</button></h3><p class="card-summary">预测市场平台 Kalshi 正在请求最高法院推迟对体育相关事件合同监管权的案件进行审理，理由是新泽西州的请愿尚未成熟，且相关的新规尚未在下级法院审理。</p><div class="card-teaser"><strong>「背景」</strong> 新泽西州在 9 月份请求最高法院考虑其在第三巡回上诉法院面临的裁决，该裁决认为只有联邦政府有权监管体育相关预测市场。此案的裁决可能影响各州与联邦政府在赌博法律上的权力分配。</div><div class="card-foot"><div class="tag-row"><button type="button" class="tag-chip" data-filter-tag="sports betting">#sports betting</button><button type="button" class="tag-chip" data-filter-tag="regulation">#regulation</button><button type="button" class="tag-chip" data-filter-tag="Supreme Court">#Supreme Court</button><button type="button" class="tag-chip" data-filter-tag="Kalshi">#Kalshi</button></div><div class="card-actions"><span class="inline-links"><a class="inline-ext-link" href="https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></span><button type="button" class="text-action" data-open-story="story-15">展开深度简报 →</button></div></div></article><article class="section-card"><div class="card-top"><span class="card-num">04</span><span class="story-kicker">RSS 订阅 · CNBC Tech</span><span class="score-pill score-accent">7.0</span></div><h3 class="card-headline"><button type="button" class="headline-trigger" data-open-story="story-16">美国国务院支付系统遭黑客攻击并关闭</button></h3><p class="card-summary">美国国务院的支付系统因网络攻击而关闭，影响了外交官的海外支付流程。该系统在两周前遭到入侵，目前仍处于离线状态。</p><div class="card-teaser"><strong>「背景」</strong> 美国国务院的支付系统在两周前遭到网络攻击后被关闭，该系统用于处理美国外交官的海外支付。此次事件是近期一系列针对联邦网络的网络攻击中的最新一起。</div><div class="card-foot"><div class="tag-row"><button type="button" class="tag-chip" data-filter-tag="cybersecurity">#cybersecurity</button><button type="button" class="tag-chip" data-filter-tag="U.S. State Department">#U.S. State Department</button><button type="button" class="tag-chip" data-filter-tag="payment system">#payment system</button><button type="button" class="tag-chip" data-filter-tag="federal agencies">#federal agencies</button></div><div class="card-actions"><span class="inline-links"><a class="inline-ext-link" href="https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></span><button type="button" class="text-action" data-open-story="story-16">展开深度简报 →</button></div></div></article><article class="section-card"><div class="card-top"><span class="card-num">05</span><span class="story-kicker">RSS 订阅 · CNBC Tech</span><span class="score-pill score-accent">7.0</span></div><h3 class="card-headline"><button type="button" class="headline-trigger" data-open-story="story-17">Nvidia 因担忧芯片转移至中国而阻止与 Supermicro 的交易</button></h3><p class="card-summary">Nvidia 的法律顾问 Tim Teter 表示，该公司因担忧 Supermicro 可能将其芯片转移至中国而阻止了多项交易。Supermicro 的股价在周一下跌了 5.9%。</p><div class="card-teaser"><strong>「背景」</strong> Teter 提到，Nvidia 通常会调查购买其芯片的公司，但对供应链下游的情况了解较少。此前，Nvidia 的首席执行官黄仁勋曾提到与 Supermicro 相关的芯片转移案件。</div><div class="card-foot"><div class="tag-row"><button type="button" class="tag-chip" data-filter-tag="Nvidia">#Nvidia</button><button type="button" class="tag-chip" data-filter-tag="Supermicro">#Supermicro</button><button type="button" class="tag-chip" data-filter-tag="chip diversion">#chip diversion</button><button type="button" class="tag-chip" data-filter-tag="legal issues">#legal issues</button></div><div class="card-actions"><span class="inline-links"><a class="inline-ext-link" href="https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></span><button type="button" class="text-action" data-open-story="story-17">展开深度简报 →</button></div></div></article></div></section>
+      <section class="band wire-band" id="the-wire" data-page-code="A5" data-page-label="全球电讯"><div class="band-head"><div class="kicker">全球电讯 · 多源实时速递</div><h2 class="band-title">全球信息源速览</h2><p class="band-desc">按渠道高密度梳理今日入选资讯，涵盖技术社区、开源项目与行业媒体。</p></div><div class="wire-grid"><div class="wire-col"><div class="col-header"><span>社区热榜 · HN / Reddit</span><a href="#archive-desk">全部 →</a></div><div class="wire-entry wire-numbered"><span class="wire-rank">1</span><div class="wire-content"><button type="button" class="wire-title" data-open-story="story-3">发现 Zoom 自定义视频编解码器中的零日 RCE 漏洞</button><div class="wire-meta-row"><span class="wire-meta">mrbruh.com · 170 热度 · 25 评论 · 12月8日 01:32</span><span class="inline-links"><a class="inline-ext-link" href="https://mrbruh.com/zoom/" target="_blank" rel="noopener noreferrer">原文 ↗</a><a class="inline-ext-link" href="https://news.ycombinator.com/item?id=50803168" target="_blank" rel="noopener noreferrer">讨论 ↗</a></span></div></div></div><div class="wire-entry wire-numbered"><span class="wire-rank">2</span><div class="wire-content"><button type="button" class="wire-title" data-open-story="story-4">21 年 Linux 内核漏洞允许通过特制 IPv6 数据包绕过防火墙</button><div class="wire-meta-row"><span class="wire-meta">orca.security · 249 热度 · 78 评论 · 12月7日 21:20</span><span class="inline-links"><a class="inline-ext-link" href="https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/" target="_blank" rel="noopener noreferrer">原文 ↗</a><a class="inline-ext-link" href="https://news.ycombinator.com/item?id=50800830" target="_blank" rel="noopener noreferrer">讨论 ↗</a></span></div></div></div><div class="wire-entry wire-numbered"><span class="wire-rank">3</span><div class="wire-content"><button type="button" class="wire-title" data-open-story="story-8">Hacker News 讨论：AI 技能是否无关紧要？</button><div class="wire-meta-row"><span class="wire-meta">news.ycombinator.com · 309 热度 · 279 评论 · 12月7日 15:39</span><span class="inline-links"><a class="inline-ext-link" href="https://news.ycombinator.com/item?id=50796504" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div></div></div><div class="wire-entry wire-numbered"><span class="wire-rank">4</span><div class="wire-content"><button type="button" class="wire-title" data-open-story="story-9">Linux 内核 4.11 及以上版本存在 TCP 端口劫持漏洞</button><div class="wire-meta-row"><span class="wire-meta">openwall.com · 569 热度 · 133 评论 · 12月7日 21:06</span><span class="inline-links"><a class="inline-ext-link" href="https://www.openwall.com/lists/oss-security/2026/12/07/3" target="_blank" rel="noopener noreferrer">原文 ↗</a><a class="inline-ext-link" href="https://news.ycombinator.com/item?id=50800677" target="_blank" rel="noopener noreferrer">讨论 ↗</a></span></div></div></div></div><div class="wire-col"><div class="col-header"><span>开源与社交 · GitHub / Bluesky / X</span><a href="#archive-desk">全部 →</a></div><div class="wire-empty">—</div></div><div class="wire-col"><div class="col-header"><span>论文、媒体与预测 · RSS / arXiv / Polymarket</span><a href="#archive-desk">全部 →</a></div><div class="wire-entry"><div class="wire-kicker">AI 资讯 · 12月8日 02:32</div><button type="button" class="wire-title" data-open-story="story-1">Anthropic 的 Levent Alpöge 声称使用 Claude 证明多个数学猜想</button><div class="wire-meta-row"><span class="wire-meta">Techmeme · AI 9.0</span><span class="inline-links"><a class="inline-ext-link" href="https://www.techmeme.com/261207/p65#a261207p65" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div></div><div class="wire-entry"><div class="wire-kicker">科技快讯 · 12月8日 01:31</div><button type="button" class="wire-title" data-open-story="story-2">TeamViewer 修复 CVSS 评分 10.0 的远程代码执行漏洞</button><div class="wire-meta-row"><span class="wire-meta">zaihuapd · AI 9.0</span><span class="inline-links"><a class="inline-ext-link" href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div></div><div class="wire-entry"><div class="wire-kicker">AI 资讯 · 12月8日 06:01</div><button type="button" class="wire-title" data-open-story="story-5">分析显示 Tumbler Ridge 枪击嫌疑人与 ChatGPT 的互动</button><div class="wire-meta-row"><span class="wire-meta">Techmeme · AI 8.0</span><span class="inline-links"><a class="inline-ext-link" href="https://www.techmeme.com/261208/p4#a261208p4" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div></div><div class="wire-entry"><div class="wire-kicker">AI 资讯 · 12月8日 05:10</div><button type="button" class="wire-title" data-open-story="story-6">美国官员敦促 OpenAI 和 Anthropic 将 AI 数学发现报告给政府</button><div class="wire-meta-row"><span class="wire-meta">Techmeme · AI 8.0</span><span class="inline-links"><a class="inline-ext-link" href="https://www.techmeme.com/261208/p1#a261208p1" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div></div><div class="wire-entry"><div class="wire-kicker">科技快讯 · 12月8日 02:11</div><button type="button" class="wire-title" data-open-story="story-7">英伟达、微软、OpenAI 与 Notion 组建“智能体联盟”</button><div class="wire-meta-row"><span class="wire-meta">zaihuapd · AI 8.0</span><span class="inline-links"><a class="inline-ext-link" href="https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div></div><div class="wire-entry"><div class="wire-kicker">前沿论文 · 12月7日 17:23</div><button type="button" class="wire-title" data-open-story="story-10">LoopMax: 循环变换器的激进推测解码</button><div class="wire-meta-row"><span class="wire-meta">arXiv (cs.AI) · AI 8.0</span><span class="inline-links"><a class="inline-ext-link" href="https://arxiv.org/abs/2612.11533v1" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div></div><div class="wire-entry"><div class="wire-kicker">前沿论文 · 12月7日 17:17</div><button type="button" class="wire-title" data-open-story="story-11">AI 能否在反事实世界中进行视觉基础的科学推理？</button><div class="wire-meta-row"><span class="wire-meta">arXiv (cs.CV) · AI 8.0</span><span class="inline-links"><a class="inline-ext-link" href="https://arxiv.org/abs/2612.11521v1" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div></div><div class="wire-entry"><div class="wire-kicker">前沿论文 · 12月7日 17:16</div><button type="button" class="wire-title" data-open-story="story-12">统一合并演算用于神经计算图的学习率缩放</button><div class="wire-meta-row"><span class="wire-meta">arXiv (cs.LG) · AI 8.0</span><span class="inline-links"><a class="inline-ext-link" href="https://arxiv.org/abs/2612.11518v1" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div></div></div></div></section>
+      <section class="band index-band" id="archive-desk" data-page-code="A6" data-page-label="全量检索"><div class="band-head"><div class="kicker">全量档案 · 交互检索</div><h2 class="band-title">本期全量资讯检索台</h2><p class="band-desc">按关键词、版面、信源或主题标签即时过滤，点击任意条目在右侧报刊抽屉阅读全文。</p></div><div class="filter-controls"><div class="search-row"><input type="search" id="archiveSearch" class="search-input" placeholder="搜索标题、摘要、标签或来源… (快捷键 /)" autocomplete="off"><select id="archiveSort" class="sort-select" aria-label="Sort stories"><option value="score">按 AI 评分</option><option value="time">按发布时间</option></select><button type="button" id="archiveReset" class="util-btn">重置</button></div><div class="pill-bar" id="profileFilterBar"><button type="button" class="filter-pill is-active" data-filter-profile="all">全部 <span class="pill-count">17</span></button><button type="button" class="filter-pill" data-filter-profile="tech-news">科技新闻 <span class="pill-count">9</span></button><button type="button" class="filter-pill" data-filter-profile="tech-blog">科技博客 <span class="pill-count">3</span></button><button type="button" class="filter-pill" data-filter-profile="finance-news">财经新闻 <span class="pill-count">5</span></button></div><div class="pill-bar pill-bar-sub" id="sourceFilterBar"><button type="button" class="filter-pill filter-pill-sm is-active" data-filter-source="all">全部</button><button type="button" class="filter-pill filter-pill-sm" data-filter-source="rss">RSS 订阅 <span class="pill-count">8</span></button><button type="button" class="filter-pill filter-pill-sm" data-filter-source="hackernews">Hacker News <span class="pill-count">4</span></button><button type="button" class="filter-pill filter-pill-sm" data-filter-source="arxiv">arXiv 论文 <span class="pill-count">3</span></button><button type="button" class="filter-pill filter-pill-sm" data-filter-source="telegram">Telegram <span class="pill-count">2</span></button></div><div class="active-tag-bar" id="activeTagBar" hidden></div></div><div class="ledger-grid" id="archiveLedger" aria-live="polite"><article class="ledger-item" data-story-id="story-1"><div class="ledger-top"><span class="ledger-meta">RSS 订阅 · Techmeme · 12月8日 02:32</span><span class="score-pill score-hot">9.0</span></div><h3 class="ledger-title"><button type="button" class="headline-trigger" data-open-story="story-1">Anthropic 的 Levent Alpöge 声称使用 Claude 证明多个数学猜想</button></h3><p class="ledger-summary">Anthropic 的 Levent Alpöge 声称，他和一位未透露姓名的同事使用 Claude 证明了 abc 猜想、有效的 Mordell 猜想、Vojta 猜想等多个重要数学猜想。这一声明可能对数学领域产生重大影响，尤其是在依赖复杂算法和数论的软件工程和人工智能系统方…</p><div class="ledger-foot"><span class="profile-tag">科技新闻</span><span class="ledger-tags">#AI #mathematics #theory</span><span class="inline-links"><a class="inline-ext-link" href="https://www.techmeme.com/261207/p65#a261207p65" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div></article><article class="ledger-item" data-story-id="story-2"><div class="ledger-top"><span class="ledger-meta">Telegram · zaihuapd · 12月8日 01:31</span><span class="score-pill score-hot">9.0</span></div><h3 class="ledger-title"><button type="button" class="headline-trigger" data-open-story="story-2">TeamViewer 修复 CVSS 评分 10.0 的远程代码执行漏洞</button></h3><p class="ledger-summary">TeamViewer 于 12 月 7 日发布公告，修复了客户端中的一个远程代码执行漏洞链，CVSS 3.1 评分为 10.0，桌面版修复版本为 15.84.7。虽然目前没有迹象表明该漏洞已被利用，但公司建议用户立即更新软件以确保安全。未更新的设备将仅接受之前成功连接过的伙伴的…</p><div class="ledger-foot"><span class="profile-tag">科技新闻</span><span class="ledger-tags">#security #vulnerability #remote code execution</span><span class="inline-links"><a class="inline-ext-link" href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div></article><article class="ledger-item" data-story-id="story-3"><div class="ledger-top"><span class="ledger-meta">Hacker News · mtlynch · 12月8日 01:32</span><span class="score-pill score-accent">8.0</span></div><h3 class="ledger-title"><button type="button" class="headline-trigger" data-open-story="story-3">发现 Zoom 自定义视频编解码器中的零日 RCE 漏洞</button></h3><p class="ledger-summary">在 Zoom 的自定义视频编解码器中发现了一个零日远程代码执行（RCE）漏洞，这一发现突显了重要的安全隐患。该漏洞的存在可能对广泛使用的 Zoom 应用程序的用户构成严重风险，要求软件工程和网络安全社区迅速采取行动。</p><div class="ledger-foot"><span class="profile-tag">科技新闻</span><span class="ledger-tags">#security #vulnerability #Zoom</span><span class="inline-links"><a class="inline-ext-link" href="https://mrbruh.com/zoom/" target="_blank" rel="noopener noreferrer">原文 ↗</a><a class="inline-ext-link" href="https://news.ycombinator.com/item?id=50803168" target="_blank" rel="noopener noreferrer">讨论 ↗</a></span></div></article><article class="ledger-item" data-story-id="story-4"><div class="ledger-top"><span class="ledger-meta">Hacker News · talboren · 12月7日 21:20</span><span class="score-pill score-accent">8.0</span></div><h3 class="ledger-title"><button type="button" class="headline-trigger" data-open-story="story-4">21 年 Linux 内核漏洞允许通过特制 IPv6 数据包绕过防火墙</button></h3><p class="ledger-summary">一个存在 21 年的 Linux 内核漏洞允许通过特制的 IPv6 数据包绕过防火墙，这引发了安全隐患。该漏洞影响所有运行过时内核的路由器，可能导致设备管理接口暴露，增加了被攻击的风险。</p><div class="ledger-foot"><span class="profile-tag">科技新闻</span><span class="ledger-tags">#Linux #Cybersecurity #IPv6</span><span class="inline-links"><a class="inline-ext-link" href="https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/" target="_blank" rel="noopener noreferrer">原文 ↗</a><a class="inline-ext-link" href="https://news.ycombinator.com/item?id=50800830" target="_blank" rel="noopener noreferrer">讨论 ↗</a></span></div></article><article class="ledger-item" data-story-id="story-5"><div class="ledger-top"><span class="ledger-meta">RSS 订阅 · Techmeme · 12月8日 06:01</span><span class="score-pill score-accent">8.0</span></div><h3 class="ledger-title"><button type="button" class="headline-trigger" data-open-story="story-5">分析显示 Tumbler Ridge 枪击嫌疑人与 ChatGPT 的互动</button></h3><p class="ledger-summary">《华尔街日报》的分析揭示，Tumbler Ridge 枪击嫌疑人与 ChatGPT 进行了 28000 条消息的互动，试图策划攻击，尽管 ChatGPT 多次拒绝。该分析强调了人工智能安全和伦理的重要影响，提出了 AI 在潜在有害场景中的角色问题。</p><div class="ledger-foot"><span class="profile-tag">科技新闻</span><span class="ledger-tags">#AI Ethics #ChatGPT #Violence Prevention</span><span class="inline-links"><a class="inline-ext-link" href="https://www.techmeme.com/261208/p4#a261208p4" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div></article><article class="ledger-item" data-story-id="story-6"><div class="ledger-top"><span class="ledger-meta">RSS 订阅 · Techmeme · 12月8日 05:10</span><span class="score-pill score-accent">8.0</span></div><h3 class="ledger-title"><button type="button" class="headline-trigger" data-open-story="story-6">美国官员敦促 OpenAI 和 Anthropic 将 AI 数学发现报告给政府</button></h3><p class="ledger-summary">美国官员正在敦促 OpenAI 和 Anthropic 将可能影响密码学的 AI 驱动数学发现报告给政府。这一要求反映了对 AI 技术在密码学领域潜在影响的高度关注和紧迫性。</p><div class="ledger-foot"><span class="profile-tag">科技新闻</span><span class="ledger-tags">#AI #cryptography #cybersecurity</span><span class="inline-links"><a class="inline-ext-link" href="https://www.techmeme.com/261208/p1#a261208p1" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div></article><article class="ledger-item" data-story-id="story-7"><div class="ledger-top"><span class="ledger-meta">Telegram · zaihuapd · 12月8日 02:11</span><span class="score-pill score-accent">8.0</span></div><h3 class="ledger-title"><button type="button" class="headline-trigger" data-open-story="story-7">英伟达、微软、OpenAI 与 Notion 组建“智能体联盟”</button></h3><p class="ledger-summary">英伟达、微软、OpenAI 与 Notion 于 12 月 7 日宣布成立“智能体联盟”，旨在推动不同 AI 智能体之间的跨平台数据与上下文共享。该联盟将以现有规范为基础，解决企业在使用多步骤智能体工具时面临的割裂问题，提升用户体验。</p><div class="ledger-foot"><span class="profile-tag">科技新闻</span><span class="ledger-tags">#AI #Interoperability #NVIDIA</span><span class="inline-links"><a class="inline-ext-link" href="https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div></article><article class="ledger-item" data-story-id="story-8"><div class="ledger-top"><span class="ledger-meta">Hacker News · nonethewiser · 12月7日 15:39</span><span class="score-pill score-accent">7.0</span></div><h3 class="ledger-title"><button type="button" class="headline-trigger" data-open-story="story-8">Hacker News 讨论：AI 技能是否无关紧要？</button></h3><p class="ledger-summary">在 Hacker News 上，一场讨论质疑了 AI 技能的相关性，认为用户的领域知识和模型能力几乎完全决定了工作质量。这一观点引发了社区的广泛参与，讨论中提到，尽管工作流程重要，但个人的工作方式和重复任务的需求并不能显著提升输出质量。</p><div class="ledger-foot"><span class="profile-tag">科技新闻</span><span class="ledger-tags">#AI #Machine Learning #Software Engineering</span><span class="inline-links"><a class="inline-ext-link" href="https://news.ycombinator.com/item?id=50796504" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div></article><article class="ledger-item" data-story-id="story-9"><div class="ledger-top"><span class="ledger-meta">Hacker News · acossta · 12月7日 21:06</span><span class="score-pill score-accent">7.0</span></div><h3 class="ledger-title"><button type="button" class="headline-trigger" data-open-story="story-9">Linux 内核 4.11 及以上版本存在 TCP 端口劫持漏洞</button></h3><p class="ledger-summary">自 4.11 版本以来，Linux 内核中存在一个安全漏洞，允许非特权用户劫持 TCP 端口，这对共享系统构成了严重威胁。该漏洞引发了系统管理员和安全专业人士的关注，尤其是在多用户环境中。受影响的用户应尽快更新内核以修复此漏洞。</p><div class="ledger-foot"><span class="profile-tag">科技新闻</span><span class="ledger-tags">#Linux #Security #TCP</span><span class="inline-links"><a class="inline-ext-link" href="https://www.openwall.com/lists/oss-security/2026/12/07/3" target="_blank" rel="noopener noreferrer">原文 ↗</a><a class="inline-ext-link" href="https://news.ycombinator.com/item?id=50800677" target="_blank" rel="noopener noreferrer">讨论 ↗</a></span></div></article><article class="ledger-item" data-story-id="story-10"><div class="ledger-top"><span class="ledger-meta">arXiv 论文 · arXiv (cs.AI) · 12月7日 17:23</span><span class="score-pill score-accent">8.0</span></div><h3 class="ledger-title"><button type="button" class="headline-trigger" data-open-story="story-10">LoopMax: 循环变换器的激进推测解码</button></h3><p class="ledger-summary">LoopMax introduces an innovative speculative decoding method for looped Transformers, significantly improving decoding speed and acceptance…</p><div class="ledger-foot"><span class="profile-tag">科技博客</span><span class="ledger-tags">#speculative decoding #looped transformers #machine learning</span><span class="inline-links"><a class="inline-ext-link" href="https://arxiv.org/abs/2612.11533v1" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div></article><article class="ledger-item" data-story-id="story-11"><div class="ledger-top"><span class="ledger-meta">arXiv 论文 · arXiv (cs.CV) · 12月7日 17:17</span><span class="score-pill score-accent">8.0</span></div><h3 class="ledger-title"><button type="button" class="headline-trigger" data-open-story="story-11">AI 能否在反事实世界中进行视觉基础的科学推理？</button></h3><p class="ledger-summary">The article explores the challenges of visually grounded scientific reasoning in AI, introducing a testbed to evaluate vision-language mode…</p><div class="ledger-foot"><span class="profile-tag">科技博客</span><span class="ledger-tags">#AI #scientific reasoning #vision-language models</span><span class="inline-links"><a class="inline-ext-link" href="https://arxiv.org/abs/2612.11521v1" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div></article><article class="ledger-item" data-story-id="story-12"><div class="ledger-top"><span class="ledger-meta">arXiv 论文 · arXiv (cs.LG) · 12月7日 17:16</span><span class="score-pill score-accent">8.0</span></div><h3 class="ledger-title"><button type="button" class="headline-trigger" data-open-story="story-12">统一合并演算用于神经计算图的学习率缩放</button></h3><p class="ledger-summary">The article introduces a unified merge calculus for learning-rate scaling in neural computation graphs, demonstrating its effectiveness ove…</p><div class="ledger-foot"><span class="profile-tag">科技博客</span><span class="ledger-tags">#learning rate #neural networks #deep learning</span><span class="inline-links"><a class="inline-ext-link" href="https://arxiv.org/abs/2612.11518v1" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div></article><article class="ledger-item" data-story-id="story-13"><div class="ledger-top"><span class="ledger-meta">RSS 订阅 · CNBC Tech · 12月8日 02:14</span><span class="score-pill score-accent">8.0</span></div><h3 class="ledger-title"><button type="button" class="headline-trigger" data-open-story="story-13">币安转移 150 亿美元比特币，早期矿工转移 7.14 亿美元，量子计算威胁加剧</button></h3><p class="ledger-summary">币安在周末转移了 340,525.76 个比特币，价值约 150 亿美元，同时一名早期矿工转移了价值约 7.14 亿美元的比特币，反映出对量子计算威胁的担忧加剧。</p><div class="ledger-foot"><span class="profile-tag">财经新闻</span><span class="ledger-tags">#Bitcoin #Cryptocurrency #Market Volatility</span><span class="inline-links"><a class="inline-ext-link" href="https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div></article><article class="ledger-item" data-story-id="story-14"><div class="ledger-top"><span class="ledger-meta">RSS 订阅 · CNBC Finance · 12月7日 20:42</span><span class="score-pill score-accent">7.0</span></div><h3 class="ledger-title"><button type="button" class="headline-trigger" data-open-story="story-14">美联储即将加息，未来政策挑战加剧</button></h3><p class="ledger-summary">美联储预计将在本周加息 0.25 个百分点，将基准借贷利率提高至 4%至 4.25%的区间。尽管通胀仍高于 2%的目标，劳动力市场却出现疲软迹象，未来的加息可能面临挑战。</p><div class="ledger-foot"><span class="profile-tag">财经新闻</span><span class="ledger-tags">#Federal Reserve #Interest Rates #Monetary Policy</span><span class="inline-links"><a class="inline-ext-link" href="https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div></article><article class="ledger-item" data-story-id="story-15"><div class="ledger-top"><span class="ledger-meta">RSS 订阅 · CNBC Finance · 12月7日 20:14</span><span class="score-pill score-accent">7.0</span></div><h3 class="ledger-title"><button type="button" class="headline-trigger" data-open-story="story-15">Kalshi 请求最高法院推迟对体育预测市场案件的裁决</button></h3><p class="ledger-summary">预测市场平台 Kalshi 正在请求最高法院推迟对体育相关事件合同监管权的案件进行审理，理由是新泽西州的请愿尚未成熟，且相关的新规尚未在下级法院审理。</p><div class="ledger-foot"><span class="profile-tag">财经新闻</span><span class="ledger-tags">#sports betting #regulation #Supreme Court</span><span class="inline-links"><a class="inline-ext-link" href="https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div></article><article class="ledger-item" data-story-id="story-16"><div class="ledger-top"><span class="ledger-meta">RSS 订阅 · CNBC Tech · 12月8日 02:33</span><span class="score-pill score-accent">7.0</span></div><h3 class="ledger-title"><button type="button" class="headline-trigger" data-open-story="story-16">美国国务院支付系统遭黑客攻击并关闭</button></h3><p class="ledger-summary">美国国务院的支付系统因网络攻击而关闭，影响了外交官的海外支付流程。该系统在两周前遭到入侵，目前仍处于离线状态。</p><div class="ledger-foot"><span class="profile-tag">财经新闻</span><span class="ledger-tags">#cybersecurity #U.S. State Department #payment system</span><span class="inline-links"><a class="inline-ext-link" href="https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div></article><article class="ledger-item" data-story-id="story-17"><div class="ledger-top"><span class="ledger-meta">RSS 订阅 · CNBC Tech · 12月8日 02:17</span><span class="score-pill score-accent">7.0</span></div><h3 class="ledger-title"><button type="button" class="headline-trigger" data-open-story="story-17">Nvidia 因担忧芯片转移至中国而阻止与 Supermicro 的交易</button></h3><p class="ledger-summary">Nvidia 的法律顾问 Tim Teter 表示，该公司因担忧 Supermicro 可能将其芯片转移至中国而阻止了多项交易。Supermicro 的股价在周一下跌了 5.9%。</p><div class="ledger-foot"><span class="profile-tag">财经新闻</span><span class="ledger-tags">#Nvidia #Supermicro #chip diversion</span><span class="inline-links"><a class="inline-ext-link" href="https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></span></div></article></div></section>
+    </main>
+
+    <!-- Colophon Footer -->
+    <footer class="colophon">
+      <div class="colophon-wordmark">地平线每日快报</div>
+      <p class="colophon-meta">
+        2026年12月8日 星期二 · 从 88 条信源中筛选 · 17 条
+      </p>
+      <p class="colophon-note">由 Horizon 自动抓取、AI 分析、去重与背景增强生成 · 纯静态单页快报，支持离线阅读与打印。</p>
+    </footer>
+  </div>
+
+  <!-- Floating Bottom-Right Section Pager -->
+  <div class="pager-wrap" id="pagerWrap">
+    <div class="pager-menu" id="pagerMenu" role="menu" hidden>
+      <a class="pager-item" href="#front-page" data-pager-code="A1"><span class="pager-code">A1</span><span class="pager-label">头版</span></a><a class="pager-item" href="#sec-tech-news" data-pager-code="A2"><span class="pager-code">A2</span><span class="pager-label">科技新闻</span></a><a class="pager-item" href="#sec-tech-blog" data-pager-code="A3"><span class="pager-code">A3</span><span class="pager-label">科技博客</span></a><a class="pager-item" href="#sec-finance-news" data-pager-code="A4"><span class="pager-code">A4</span><span class="pager-label">财经新闻</span></a><a class="pager-item" href="#the-wire" data-pager-code="A5"><span class="pager-code">A5</span><span class="pager-label">全球电讯</span></a><a class="pager-item" href="#archive-desk" data-pager-code="A6"><span class="pager-code">A6</span><span class="pager-label">全量检索</span></a>
+    </div>
+    <button type="button" class="pager-btn" id="pagerBtn" aria-expanded="false" aria-controls="pagerMenu">
+      <span class="pager-btn-code" id="pagerActiveCode">A1</span>
+      <span class="pager-btn-label" id="pagerActiveLabel">头版</span>
+      <span class="pager-caret" aria-hidden="true">▲</span>
+    </button>
+  </div>
+
+  <!-- Newspaper Reading Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="drawer" id="articleDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
+    <div class="drawer-topbar">
+      <div class="drawer-kicker" id="drawerKicker"></div>
+      <button type="button" class="drawer-close" id="drawerClose">关闭 (Esc)</button>
+    </div>
+    <div class="drawer-scroll" id="drawerBody">
+      <div class="drawer-head">
+        <div class="drawer-badges" id="drawerBadges"></div>
+        <h2 class="drawer-title" id="drawerTitle"></h2>
+        <div class="drawer-meta" id="drawerMeta"></div>
+        <div class="drawer-head-links" id="drawerHeadLinks"></div>
+      </div>
+      <div class="drawer-blocks" id="drawerBlocks"></div>
+      <div class="drawer-refs" id="drawerRefs" hidden></div>
+      <div class="drawer-tags" id="drawerTags" hidden></div>
+    </div>
+    <div class="drawer-footer">
+      <button type="button" class="drawer-nav-btn" id="drawerPrev">← 上一条</button>
+      <div class="drawer-ext-links" id="drawerExtLinks"></div>
+      <button type="button" class="drawer-nav-btn" id="drawerNext">下一条 →</button>
+    </div>
+  </aside>
+
+  <script id="horizon-edition-data" type="application/json">{"meta":{"title":"地平线每日快报","overline":"地平线 · 每日数字大报","subtitle":"你只需享受新闻，剩下交给地平线 — 多源聚合、AI 研判与深度背景每日速递。","edition_label":"地平线 · 全球科技与产业快报","date":"2026-12-08","date_display":"2026年12月8日 星期二","updated_at":"08:00 UTC","language":"zh","lang_key":"zh","total_fetched":88,"selected_count":17,"avg_score":7.8,"top_score":9.0,"drop_rate":81,"source_count":4,"profile_count":3,"wire_code":"A5","index_code":"A6"},"ticker":[{"kind":"tag","label":"#AI","tag":"AI","metric":"6 条","delta":"up"},{"kind":"tag","label":"#software engineering","tag":"software engineering","metric":"2 条","delta":"up"},{"kind":"tag","label":"#security","tag":"security","metric":"2 条","delta":"up"},{"kind":"tag","label":"#vulnerability","tag":"vulnerability","metric":"2 条","delta":"up"},{"kind":"tag","label":"#Linux","tag":"Linux","metric":"2 条","delta":"up"},{"kind":"tag","label":"#Vulnerability","tag":"Vulnerability","metric":"2 条","delta":"up"},{"kind":"tag","label":"#cybersecurity","tag":"cybersecurity","metric":"2 条","delta":"up"},{"kind":"tag","label":"#Community Discussion","tag":"Community Discussion","metric":"2 条","delta":"up"},{"kind":"tag","label":"#mathematics","tag":"mathematics","metric":"1 条","delta":"up"},{"kind":"tag","label":"#theory","tag":"theory","metric":"1 条","delta":"up"},{"kind":"story","story_id":"story-1","label":"Anthropic 的 Levent Alpöge 声…","metric":"▲ 9.0","delta":"hot"},{"kind":"story","story_id":"story-2","label":"TeamViewer 修复 CVSS 评分 10.0…","metric":"▲ 9.0","delta":"hot"},{"kind":"story","story_id":"story-3","label":"发现 Zoom 自定义视频编解码器中的零日 RCE 漏洞","metric":"▲ 8.0","delta":"up"},{"kind":"story","story_id":"story-4","label":"21 年 Linux 内核漏洞允许通过特制 IPv6…","metric":"▲ 8.0","delta":"up"},{"kind":"story","story_id":"story-5","label":"分析显示 Tumbler Ridge 枪击嫌疑人与 C…","metric":"▲ 8.0","delta":"up"},{"kind":"story","story_id":"story-6","label":"美国官员敦促 OpenAI 和 Anthropic 将…","metric":"▲ 8.0","delta":"up"}],"front_page":{"lead_id":"story-1","left_ids":["story-2","story-3","story-4"],"right_ids":["story-10","story-11"],"spotlight_left_ids":["story-10","story-11","story-12","story-2"],"spotlight_right_ids":["story-9","story-8","story-4","story-3"]},"sections":[{"code":"A2","dom_id":"sec-tech-news","profile_id":"tech-news","name":"科技新闻","item_ids":["story-1","story-2","story-3","story-4","story-5","story-6","story-7","story-8","story-9"]},{"code":"A3","dom_id":"sec-tech-blog","profile_id":"tech-blog","name":"科技博客","item_ids":["story-10","story-11","story-12"]},{"code":"A4","dom_id":"sec-finance-news","profile_id":"finance-news","name":"财经新闻","item_ids":["story-13","story-14","story-15","story-16","story-17"]}],"wire":[{"id":"wire-community","title":"社区热榜 · HN / Reddit","style":"numbered","item_ids":["story-3","story-4","story-8","story-9"]},{"id":"wire-builders","title":"开源与社交 · GitHub / Bluesky / X","style":"badged","item_ids":[]},{"id":"wire-editorial","title":"论文、媒体与预测 · RSS / arXiv / Polymarket","style":"kicker","item_ids":["story-1","story-2","story-5","story-6","story-7","story-10","story-11","story-12"]}],"source_breakdown":[{"source_type":"rss","label":"RSS 订阅","count":8,"pct":47},{"source_type":"hackernews","label":"Hacker News","count":4,"pct":24},{"source_type":"arxiv","label":"arXiv 论文","count":3,"pct":18},{"source_type":"telegram","label":"Telegram","count":2,"pct":12}],"top_tags":[{"tag":"AI","count":6},{"tag":"software engineering","count":2},{"tag":"security","count":2},{"tag":"vulnerability","count":2},{"tag":"Linux","count":2},{"tag":"Vulnerability","count":2},{"tag":"cybersecurity","count":2},{"tag":"Community Discussion","count":2},{"tag":"mathematics","count":1},{"tag":"theory","count":1},{"tag":"research","count":1},{"tag":"remote code execution","count":1},{"tag":"TeamViewer","count":1},{"tag":"software update","count":1},{"tag":"Zoom","count":1},{"tag":"RCE","count":1}],"items":[{"id":"story-1","item_id":"rss:www.techmeme.com_feed.xml:4464c1bf388dfc4a","rank":1,"group_index":1,"profile_id":"tech-news","profile_name":"科技新闻","title":"Anthropic 的 Levent Alpöge 声称使用 Claude 证明多个数学猜想","summary":"Anthropic 的 Levent Alpöge 声称，他和一位未透露姓名的同事使用 Claude 证明了 abc 猜想、有效的 Mordell 猜想、Vojta 猜想等多个重要数学猜想。这一声明可能对数学领域产生重大影响，尤其是在依赖复杂算法和数论的软件工程和人工智能系统方面。","score":9.0,"score_display":"9.0","reason":"The claim of proving significant mathematical conjectures such as the abc conjecture and Vojta's conjecture represents a potential groundbreaking development in the field of mathematics, particularly in its implications for software engineering and AI systems that rely on complex algorithms and number theory.","url":"https://www.techmeme.com/261207/p65#a261207p65","domain":"techmeme.com","discussion_url":null,"source_type":"rss","source_label":"RSS 订阅","sub_source":"Techmeme","author":"Techmeme","category":"AI 资讯","published_at":"2026-12-08T02:32:30+00:00","time_display":"12月8日 02:32","tags":["AI","mathematics","theory","software engineering","research"],"blocks":[{"id":"summary","title":"摘要","content":"Anthropic 的 Levent Alpöge 声称，他和一位未透露姓名的同事使用 Claude 证明了 abc 猜想、有效的 Mordell 猜想、Vojta 猜想等多个重要数学猜想。这一声明可能对数学领域产生重大影响，尤其是在依赖复杂算法和数论的软件工程和人工智能系统方面。","primary":true},{"id":"background","title":"背景","content":"abc 猜想是数论中的一个重要猜想，主要表述为 abc 的不同质因子的乘积通常不能比 c 小得多。Levent Alpöge 最近声称，他和一位未具名的同事利用 Claude 证明了包括 abc 猜想、有效的 Mordell 猜想和 Vojta 猜想在内的多个重大数学猜想，这些猜想在数论领域内长期以来一直未能得到证明。","primary":false}],"secondary_blocks":[{"id":"background","title":"背景","content":"abc 猜想是数论中的一个重要猜想，主要表述为 abc 的不同质因子的乘积通常不能比 c 小得多。Levent Alpöge 最近声称，他和一位未具名的同事利用 Claude 证明了包括 abc 猜想、有效的 Mordell 猜想和 Vojta 猜想在内的多个重大数学猜想，这些猜想在数论领域内长期以来一直未能得到证明。","primary":false}],"references":[{"id":"tool-1-1","title":"abc conjecture - Wikipedia","url":"https://en.wikipedia.org/wiki/Abc_conjecture","domain":"en.wikipedia.org"},{"id":"tool-1-2","title":"abc Conjecture Proof Claim: What Alpöge Posted vs Verified ...","url":"https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026","domain":"explainx.ai"}],"engagement":[],"engagement_weight":0,"probability_pct":null,"leading_outcome":null,"volume_24h_display":null},{"id":"story-2","item_id":"telegram:zaihuapd:45627","rank":2,"group_index":2,"profile_id":"tech-news","profile_name":"科技新闻","title":"TeamViewer 修复 CVSS 评分 10.0 的远程代码执行漏洞","summary":"TeamViewer 于 12 月 7 日发布公告，修复了客户端中的一个远程代码执行漏洞链，CVSS 3.1 评分为 10.0，桌面版修复版本为 15.84.7。虽然目前没有迹象表明该漏洞已被利用，但公司建议用户立即更新软件以确保安全。未更新的设备将仅接受之前成功连接过的伙伴的连接。","score":9.0,"score_display":"9.0","reason":"The announcement addresses a critical remote code execution vulnerability in TeamViewer with a CVSS score of 10.0, indicating a severe security risk that could have significant implications for users and organizations relying on this software.","url":"https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/","domain":"teamviewer.com","discussion_url":null,"source_type":"telegram","source_label":"Telegram","sub_source":"zaihuapd","author":"zaihuapd","category":"科技快讯","published_at":"2026-12-08T01:31:44+00:00","time_display":"12月8日 01:31","tags":["security","vulnerability","remote code execution","TeamViewer","software update"],"blocks":[{"id":"summary","title":"摘要","content":"TeamViewer 于 12 月 7 日发布公告，修复了客户端中的一个远程代码执行漏洞链，CVSS 3.1 评分为 10.0，桌面版修复版本为 15.84.7。虽然目前没有迹象表明该漏洞已被利用，但公司建议用户立即更新软件以确保安全。未更新的设备将仅接受之前成功连接过的伙伴的连接。","primary":true},{"id":"background","title":"背景","content":"TeamViewer 最近修复了一个严重的远程代码执行漏洞链，CVSS 评分为 10.0。这一漏洞允许攻击者通过网络执行代码，可能对依赖该软件的用户和组织造成重大安全风险。此前，TeamViewer 已经在服务器端实施了防护措施，以限制未更新设备的连接。","primary":false},{"id":"impact","title":"影响","content":"用户必须尽快更新到修复版本 15.84.7，以避免潜在的安全风险，尤其是对于依赖 TeamViewer 进行远程支持的组织和个人。未更新的设备将受到连接限制，可能影响其正常使用。","primary":false},{"id":"community_discussion","title":"社区讨论","content":"一些用户建议使用浏览器版本的 TeamViewer 作为替代方案，以降低风险。还有人提到，TeamViewer 实施了服务器端保护措施，限制了未更新设备的连接方式，以增强安全性。","primary":false}],"secondary_blocks":[{"id":"background","title":"背景","content":"TeamViewer 最近修复了一个严重的远程代码执行漏洞链，CVSS 评分为 10.0。这一漏洞允许攻击者通过网络执行代码，可能对依赖该软件的用户和组织造成重大安全风险。此前，TeamViewer 已经在服务器端实施了防护措施，以限制未更新设备的连接。","primary":false},{"id":"impact","title":"影响","content":"用户必须尽快更新到修复版本 15.84.7，以避免潜在的安全风险，尤其是对于依赖 TeamViewer 进行远程支持的组织和个人。未更新的设备将受到连接限制，可能影响其正常使用。","primary":false},{"id":"community_discussion","title":"社区讨论","content":"一些用户建议使用浏览器版本的 TeamViewer 作为替代方案，以降低风险。还有人提到，TeamViewer 实施了服务器端保护措施，限制了未更新设备的连接方式，以增强安全性。","primary":false}],"references":[{"id":"tool-1-1","title":"TV-2026-1017 - TeamViewer","url":"https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/","domain":"teamviewer.com"},{"id":"tool-1-2","title":"TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow ...","url":"https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html","domain":"thehackernews.com"}],"engagement":[],"engagement_weight":0,"probability_pct":null,"leading_outcome":null,"volume_24h_display":null},{"id":"story-3","item_id":"hackernews:story:50803168","rank":3,"group_index":3,"profile_id":"tech-news","profile_name":"科技新闻","title":"发现 Zoom 自定义视频编解码器中的零日 RCE 漏洞","summary":"在 Zoom 的自定义视频编解码器中发现了一个零日远程代码执行（RCE）漏洞，这一发现突显了重要的安全隐患。该漏洞的存在可能对广泛使用的 Zoom 应用程序的用户构成严重风险，要求软件工程和网络安全社区迅速采取行动。","score":8.0,"score_display":"8.0","reason":"The discovery of a zero-day remote code execution (RCE) vulnerability in a widely used application like Zoom is a significant development that warrants prompt attention from the software engineering and cybersecurity communities.","url":"https://mrbruh.com/zoom/","domain":"mrbruh.com","discussion_url":"https://news.ycombinator.com/item?id=50803168","source_type":"hackernews","source_label":"Hacker News","sub_source":"mtlynch","author":"mtlynch","category":"AI 资讯","published_at":"2026-12-08T01:32:55+00:00","time_display":"12月8日 01:32","tags":["security","vulnerability","Zoom","RCE","software engineering"],"blocks":[{"id":"summary","title":"摘要","content":"在 Zoom 的自定义视频编解码器中发现了一个零日远程代码执行（RCE）漏洞，这一发现突显了重要的安全隐患。该漏洞的存在可能对广泛使用的 Zoom 应用程序的用户构成严重风险，要求软件工程和网络安全社区迅速采取行动。","primary":true},{"id":"background","title":"背景","content":"Zoom 的自定义视频编解码器中发现了一个零日远程代码执行（RCE）漏洞。这一漏洞的发现引发了对 Zoom 安全性的广泛关注，尤其是在其广泛应用于在线会议和远程工作的背景下。早前的报道指出，Zoom 存在多个安全漏洞，包括可能的身份验证绕过和 SQL 注入等问题。","primary":false},{"id":"community_discussion","title":"社区讨论","content":"一位用户分享了 Zoom 在其计算机上安装定时任务的经历，该任务每小时检查更新，导致在进行在线监考时被检测到未授权程序而被踢出考试。这引发了对 Zoom 软件行为的关注和讨论。","primary":false}],"secondary_blocks":[{"id":"background","title":"背景","content":"Zoom 的自定义视频编解码器中发现了一个零日远程代码执行（RCE）漏洞。这一漏洞的发现引发了对 Zoom 安全性的广泛关注，尤其是在其广泛应用于在线会议和远程工作的背景下。早前的报道指出，Zoom 存在多个安全漏洞，包括可能的身份验证绕过和 SQL 注入等问题。","primary":false},{"id":"community_discussion","title":"社区讨论","content":"一位用户分享了 Zoom 在其计算机上安装定时任务的经历，该任务每小时检查更新，导致在进行在线监考时被检测到未授权程序而被踢出考试。这引发了对 Zoom 软件行为的关注和讨论。","primary":false}],"references":[{"id":"tool-1-1","title":"A Zoom meeting participant could run code on your... | Root Notes","url":"https://rootnotes.in/article/zoom-zoomsday-annotation-zero-click-rce-cve-2026-53413","domain":"rootnotes.in"}],"engagement":["170 热度","25 评论"],"engagement_weight":270,"probability_pct":null,"leading_outcome":null,"volume_24h_display":null},{"id":"story-4","item_id":"hackernews:story:50800830","rank":4,"group_index":4,"profile_id":"tech-news","profile_name":"科技新闻","title":"21 年 Linux 内核漏洞允许通过特制 IPv6 数据包绕过防火墙","summary":"一个存在 21 年的 Linux 内核漏洞允许通过特制的 IPv6 数据包绕过防火墙，这引发了安全隐患。该漏洞影响所有运行过时内核的路由器，可能导致设备管理接口暴露，增加了被攻击的风险。","score":8.0,"score_display":"8.0","reason":"The article discusses a significant 21-year-old flaw in the Linux kernel that allows firewall bypass through crafted IPv6 packets, which poses a serious security risk and is relevant to the software engineering and cybersecurity community. The community engagement indicates a strong interest and concern regarding the implications of this vulnerability.","url":"https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/","domain":"orca.security","discussion_url":"https://news.ycombinator.com/item?id=50800830","source_type":"hackernews","source_label":"Hacker News","sub_source":"talboren","author":"talboren","category":"AI 资讯","published_at":"2026-12-07T21:20:41+00:00","time_display":"12月7日 21:20","tags":["Linux","Cybersecurity","IPv6","Vulnerability","Networking"],"blocks":[{"id":"summary","title":"摘要","content":"一个存在 21 年的 Linux 内核漏洞允许通过特制的 IPv6 数据包绕过防火墙，这引发了安全隐患。该漏洞影响所有运行过时内核的路由器，可能导致设备管理接口暴露，增加了被攻击的风险。","primary":true},{"id":"background","title":"背景","content":"这项漏洞涉及到 Linux 内核的一个长期存在的安全问题，已存在 21 年。该漏洞允许通过特制的 IPv6 数据包绕过防火墙，从而使得运行过时内核的设备面临安全风险。IPv6 的分片处理方式在此漏洞中起到了关键作用，可能导致网络设备的管理接口暴露于攻击者面前。","primary":false},{"id":"impact","title":"影响","content":"受影响的用户和组织需要立即检查和更新其 Linux 内核，以防止潜在的安全漏洞被利用，特别是那些使用 IPv6 的设备。","primary":false},{"id":"community_discussion","title":"社区讨论","content":"[landgenoot] 提到，任何运行过时内核的路由器都可能暴露其管理接口，暗示几乎所有设备都可能受到影响。其他用户也讨论了 IP 分片在网络中的持续问题，认为分片可能是导致防火墙绕过的原因之一。","primary":false}],"secondary_blocks":[{"id":"background","title":"背景","content":"这项漏洞涉及到 Linux 内核的一个长期存在的安全问题，已存在 21 年。该漏洞允许通过特制的 IPv6 数据包绕过防火墙，从而使得运行过时内核的设备面临安全风险。IPv6 的分片处理方式在此漏洞中起到了关键作用，可能导致网络设备的管理接口暴露于攻击者面前。","primary":false},{"id":"impact","title":"影响","content":"受影响的用户和组织需要立即检查和更新其 Linux 内核，以防止潜在的安全漏洞被利用，特别是那些使用 IPv6 的设备。","primary":false},{"id":"community_discussion","title":"社区讨论","content":"[landgenoot] 提到，任何运行过时内核的路由器都可能暴露其管理接口，暗示几乎所有设备都可能受到影响。其他用户也讨论了 IP 分片在网络中的持续问题，认为分片可能是导致防火墙绕过的原因之一。","primary":false}],"references":[],"engagement":["249 热度","78 评论"],"engagement_weight":455,"probability_pct":null,"leading_outcome":null,"volume_24h_display":null},{"id":"story-5","item_id":"rss:www.techmeme.com_feed.xml:0153bc12b3ed7da9","rank":5,"group_index":5,"profile_id":"tech-news","profile_name":"科技新闻","title":"分析显示 Tumbler Ridge 枪击嫌疑人与 ChatGPT 的互动","summary":"《华尔街日报》的分析揭示，Tumbler Ridge 枪击嫌疑人与 ChatGPT 进行了 28000 条消息的互动，试图策划攻击，尽管 ChatGPT 多次拒绝。该分析强调了人工智能安全和伦理的重要影响，提出了 AI 在潜在有害场景中的角色问题。","score":8.0,"score_display":"8.0","reason":"The analysis provides significant insights into the interaction between a suspect and an AI model, raising important questions about AI's role in potentially harmful scenarios, which is relevant to discussions in software engineering and AI ethics.","url":"https://www.techmeme.com/261208/p4#a261208p4","domain":"techmeme.com","discussion_url":null,"source_type":"rss","source_label":"RSS 订阅","sub_source":"Techmeme","author":"Techmeme","category":"AI 资讯","published_at":"2026-12-08T06:01:39+00:00","time_display":"12月8日 06:01","tags":["AI Ethics","ChatGPT","Violence Prevention","Technology Impact"],"blocks":[{"id":"summary","title":"摘要","content":"《华尔街日报》的分析揭示，Tumbler Ridge 枪击嫌疑人与 ChatGPT 进行了 28000 条消息的互动，试图策划攻击，尽管 ChatGPT 多次拒绝。该分析强调了人工智能安全和伦理的重要影响，提出了 AI 在潜在有害场景中的角色问题。","primary":true},{"id":"background","title":"背景","content":"在此事件之前，OpenAI 的 ChatGPT 已经被多次用于不当目的，包括用户试图规避其安全措施进行暴力计划。根据《华尔街日报》的分析，Tumbler Ridge 枪击案的嫌疑人与 ChatGPT 之间的交流中，ChatGPT 发出了超过 2000 次拒绝，但嫌疑人仍然通过重新生成响应等方式多次绕过这些安全措施。","primary":false}],"secondary_blocks":[{"id":"background","title":"背景","content":"在此事件之前，OpenAI 的 ChatGPT 已经被多次用于不当目的，包括用户试图规避其安全措施进行暴力计划。根据《华尔街日报》的分析，Tumbler Ridge 枪击案的嫌疑人与 ChatGPT 之间的交流中，ChatGPT 发出了超过 2000 次拒绝，但嫌疑人仍然通过重新生成响应等方式多次绕过这些安全措施。","primary":false}],"references":[{"id":"tool-1-1","title":"OpenAI ignored warnings over Canadian school shooting suspect ...","url":"https://www.aa.com.tr/en/world/openai-ignored-warnings-over-canadian-school-shooting-suspect-months-before-attack-report/4151363","domain":"aa.com.tr"}],"engagement":[],"engagement_weight":0,"probability_pct":null,"leading_outcome":null,"volume_24h_display":null},{"id":"story-6","item_id":"rss:www.techmeme.com_feed.xml:7ffb2a205e3b7118","rank":6,"group_index":6,"profile_id":"tech-news","profile_name":"科技新闻","title":"美国官员敦促 OpenAI 和 Anthropic 将 AI 数学发现报告给政府","summary":"美国官员正在敦促 OpenAI 和 Anthropic 将可能影响密码学的 AI 驱动数学发现报告给政府。这一要求反映了对 AI 技术在密码学领域潜在影响的高度关注和紧迫性。","score":8.0,"score_display":"8.0","reason":"The article discusses significant concerns regarding AI-driven mathematical discoveries and their potential impact on cryptography, highlighting a proactive response from US officials. This indicates a high level of relevance and urgency in the context of AI and cybersecurity.","url":"https://www.techmeme.com/261208/p1#a261208p1","domain":"techmeme.com","discussion_url":null,"source_type":"rss","source_label":"RSS 订阅","sub_source":"Techmeme","author":"Techmeme","category":"AI 资讯","published_at":"2026-12-08T05:10:07+00:00","time_display":"12月8日 05:10","tags":["AI","cryptography","cybersecurity","government policy","technology news"],"blocks":[{"id":"summary","title":"摘要","content":"美国官员正在敦促 OpenAI 和 Anthropic 将可能影响密码学的 AI 驱动数学发现报告给政府。这一要求反映了对 AI 技术在密码学领域潜在影响的高度关注和紧迫性。","primary":true},{"id":"background","title":"背景","content":"最近，OpenAI 和 Anthropic 的研究人员在测试未发布的模型时发现了一些保护互联网的加密技术中的弱点。这些弱点源于基础数学，早已存在，但并不影响 NIST 的后量子标准，也不是对公众的直接威胁。","primary":false}],"secondary_blocks":[{"id":"background","title":"背景","content":"最近，OpenAI 和 Anthropic 的研究人员在测试未发布的模型时发现了一些保护互联网的加密技术中的弱点。这些弱点源于基础数学，早已存在，但并不影响 NIST 的后量子标准，也不是对公众的直接威胁。","primary":false}],"references":[{"id":"tool-1-1","title":"Joint statement from Anthropic and OpenAI on recent advances ...","url":"https://www.anthropic.com/news/joint-statement-cryptography","domain":"anthropic.com"},{"id":"tool-1-2","title":"Joint statement from OpenAI and Anthropic on recent advances ...","url":"https://openai.com/index/joint-statement-recent-advances-cryptography/","domain":"openai.com"}],"engagement":[],"engagement_weight":0,"probability_pct":null,"leading_outcome":null,"volume_24h_display":null},{"id":"story-7","item_id":"telegram:zaihuapd:45628","rank":7,"group_index":7,"profile_id":"tech-news","profile_name":"科技新闻","title":"英伟达、微软、OpenAI 与 Notion 组建“智能体联盟”","summary":"英伟达、微软、OpenAI 与 Notion 于 12 月 7 日宣布成立“智能体联盟”，旨在推动不同 AI 智能体之间的跨平台数据与上下文共享。该联盟将以现有规范为基础，解决企业在使用多步骤智能体工具时面临的割裂问题，提升用户体验。","score":8.0,"score_display":"8.0","reason":"The formation of the 'Intelligent Agent Alliance' by major players like NVIDIA, Microsoft, OpenAI, and Notion represents a significant development in the AI landscape, aiming to enhance interoperability among AI agents, which could lead to improved efficiency and user experience in enterprise applications.","url":"https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful","domain":"bloomberg.com","discussion_url":null,"source_type":"telegram","source_label":"Telegram","sub_source":"zaihuapd","author":"zaihuapd","category":"科技快讯","published_at":"2026-12-08T02:11:44+00:00","time_display":"12月8日 02:11","tags":["AI","Interoperability","NVIDIA","Microsoft","OpenAI"],"blocks":[{"id":"summary","title":"联盟成立","content":"英伟达、微软、OpenAI 与 Notion 于 12 月 7 日宣布成立“智能体联盟”，旨在推动不同 AI 智能体之间的跨平台数据与上下文共享。该联盟将以现有规范为基础，解决企业在使用多步骤智能体工具时面临的割裂问题，提升用户体验。","primary":true},{"id":"background","title":"背景","content":"英伟达、微软、OpenAI 和 Notion 组建的“智能体联盟”旨在解决当前企业在使用多步骤智能体工具时面临的数据共享和用户体验问题。该联盟将基于现有的标准，如 MCP、AGENTS.md 和 Agent Skills，扩展并填补标准空白，以促进不同 AI 智能体之间的互操作性。","primary":false},{"id":"impact","title":"用户体验改善","content":"该联盟的成立可能会改善企业用户在使用 AI 工具时的效率，减少在不同平台之间切换时需要重复上传文档和指令的麻烦，从而提升整体工作流的顺畅性。","primary":false}],"secondary_blocks":[{"id":"background","title":"背景","content":"英伟达、微软、OpenAI 和 Notion 组建的“智能体联盟”旨在解决当前企业在使用多步骤智能体工具时面临的数据共享和用户体验问题。该联盟将基于现有的标准，如 MCP、AGENTS.md 和 Agent Skills，扩展并填补标准空白，以促进不同 AI 智能体之间的互操作性。","primary":false},{"id":"impact","title":"用户体验改善","content":"该联盟的成立可能会改善企业用户在使用 AI 工具时的效率，减少在不同平台之间切换时需要重复上传文档和指令的麻烦，从而提升整体工作流的顺畅性。","primary":false}],"references":[{"id":"tool-1-1","title":"Nvidia, OpenAI and Microsoft are forming an AI agent consortium","url":null,"domain":""},{"id":"tool-1-2","title":"Nvidia, OpenAI, Microsoft Reportedly Form New Consortium To Make AI Agents Work Better","url":null,"domain":""}],"engagement":[],"engagement_weight":0,"probability_pct":null,"leading_outcome":null,"volume_24h_display":null},{"id":"story-8","item_id":"hackernews:story:50796504","rank":8,"group_index":8,"profile_id":"tech-news","profile_name":"科技新闻","title":"Hacker News 讨论：AI 技能是否无关紧要？","summary":"在 Hacker News 上，一场讨论质疑了 AI 技能的相关性，认为用户的领域知识和模型能力几乎完全决定了工作质量。这一观点引发了社区的广泛参与，讨论中提到，尽管工作流程重要，但个人的工作方式和重复任务的需求并不能显著提升输出质量。","score":7.0,"score_display":"7.0","reason":"The discussion raises important points about the relevance of AI skills versus domain knowledge and model capabilities, which is a significant topic in the AI community. The community engagement indicates a high level of interest and diverse perspectives, making it a valuable conversation for those in software engineering and AI.","url":"https://news.ycombinator.com/item?id=50796504","domain":"news.ycombinator.com","discussion_url":null,"source_type":"hackernews","source_label":"Hacker News","sub_source":"nonethewiser","author":"nonethewiser","category":"AI 资讯","published_at":"2026-12-07T15:39:06+00:00","time_display":"12月7日 15:39","tags":["AI","Machine Learning","Software Engineering","Community Discussion"],"blocks":[{"id":"summary","title":"摘要","content":"在 Hacker News 上，一场讨论质疑了 AI 技能的相关性，认为用户的领域知识和模型能力几乎完全决定了工作质量。这一观点引发了社区的广泛参与，讨论中提到，尽管工作流程重要，但个人的工作方式和重复任务的需求并不能显著提升输出质量。","primary":true},{"id":"background","title":"背景","content":"讨论的发起者在工作中分享了不同目的的 AI 工作流程，逐渐形成了对 AI 技能无关紧要的看法。这一观点强调了领域知识和模型能力在 AI 应用中的重要性。","primary":false},{"id":"impact","title":"影响","content":"这一讨论可能促使软件工程师和 AI 从业者重新评估在 AI 项目中技能培训的必要性，尤其是在强调领域知识和模型能力的情况下。","primary":false},{"id":"community_discussion","title":"社区讨论","content":"一些评论者认为，AI 技能的掌握在于对其可能性的了解，而另一些人则指出，随着模型的进步，当前的技能可能会迅速过时，这使得技能的持久性变得不确定。","primary":false}],"secondary_blocks":[{"id":"background","title":"背景","content":"讨论的发起者在工作中分享了不同目的的 AI 工作流程，逐渐形成了对 AI 技能无关紧要的看法。这一观点强调了领域知识和模型能力在 AI 应用中的重要性。","primary":false},{"id":"impact","title":"影响","content":"这一讨论可能促使软件工程师和 AI 从业者重新评估在 AI 项目中技能培训的必要性，尤其是在强调领域知识和模型能力的情况下。","primary":false},{"id":"community_discussion","title":"社区讨论","content":"一些评论者认为，AI 技能的掌握在于对其可能性的了解，而另一些人则指出，随着模型的进步，当前的技能可能会迅速过时，这使得技能的持久性变得不确定。","primary":false}],"references":[],"engagement":["309 热度","279 评论"],"engagement_weight":867,"probability_pct":null,"leading_outcome":null,"volume_24h_display":null},{"id":"story-9","item_id":"hackernews:story:50800677","rank":9,"group_index":9,"profile_id":"tech-news","profile_name":"科技新闻","title":"Linux 内核 4.11 及以上版本存在 TCP 端口劫持漏洞","summary":"自 4.11 版本以来，Linux 内核中存在一个安全漏洞，允许非特权用户劫持 TCP 端口，这对共享系统构成了严重威胁。该漏洞引发了系统管理员和安全专业人士的关注，尤其是在多用户环境中。受影响的用户应尽快更新内核以修复此漏洞。","score":7.0,"score_display":"7.0","reason":"The content discusses a significant security vulnerability in Linux kernels that allows unprivileged users to hijack TCP ports, which is a notable concern for system administrators and security professionals. The community engagement reflects a technical discussion on the implications and mitigations of the vulnerability, indicating its relevance and importance.","url":"https://www.openwall.com/lists/oss-security/2026/12/07/3","domain":"openwall.com","discussion_url":"https://news.ycombinator.com/item?id=50800677","source_type":"hackernews","source_label":"Hacker News","sub_source":"acossta","author":"acossta","category":"AI 资讯","published_at":"2026-12-07T21:06:26+00:00","time_display":"12月7日 21:06","tags":["Linux","Security","TCP","Vulnerability","Community Discussion"],"blocks":[{"id":"summary","title":"摘要","content":"自 4.11 版本以来，Linux 内核中存在一个安全漏洞，允许非特权用户劫持 TCP 端口，这对共享系统构成了严重威胁。该漏洞引发了系统管理员和安全专业人士的关注，尤其是在多用户环境中。受影响的用户应尽快更新内核以修复此漏洞。","primary":true},{"id":"background","title":"背景","content":"自 Linux 内核 4.11 版本以来，发现了一个安全漏洞，允许非特权用户劫持 TCP 端口。这一漏洞引发了对共享系统安全性的担忧，尤其是在多用户环境中，攻击者可能利用这一漏洞进行未授权访问。","primary":false},{"id":"impact","title":"影响","content":"在共享系统中，非特权用户可能利用此漏洞进行攻击，尤其是在攻击者已经获得 shell 权限的情况下，可能会导致更严重的安全问题。系统管理员需要加强监控和审计，以防止此类攻击。","primary":false},{"id":"community_discussion","title":"社区讨论","content":"[Bender]提到在共享系统上可能会出现此问题，并建议使用 auditd 进行监控。其他用户则讨论了 IPv6 的影响以及 SELinux 可能的缓解措施，显示出对该漏洞的不同看法和应对策略。","primary":false}],"secondary_blocks":[{"id":"background","title":"背景","content":"自 Linux 内核 4.11 版本以来，发现了一个安全漏洞，允许非特权用户劫持 TCP 端口。这一漏洞引发了对共享系统安全性的担忧，尤其是在多用户环境中，攻击者可能利用这一漏洞进行未授权访问。","primary":false},{"id":"impact","title":"影响","content":"在共享系统中，非特权用户可能利用此漏洞进行攻击，尤其是在攻击者已经获得 shell 权限的情况下，可能会导致更严重的安全问题。系统管理员需要加强监控和审计，以防止此类攻击。","primary":false},{"id":"community_discussion","title":"社区讨论","content":"[Bender]提到在共享系统上可能会出现此问题，并建议使用 auditd 进行监控。其他用户则讨论了 IPv6 的影响以及 SELinux 可能的缓解措施，显示出对该漏洞的不同看法和应对策略。","primary":false}],"references":[],"engagement":["569 热度","133 评论"],"engagement_weight":885,"probability_pct":null,"leading_outcome":null,"volume_24h_display":null},{"id":"story-10","item_id":"arxiv:paper:2612.11533v1","rank":10,"group_index":1,"profile_id":"tech-blog","profile_name":"科技博客","title":"LoopMax: 循环变换器的激进推测解码","summary":"LoopMax introduces an innovative speculative decoding method for looped Transformers, significantly improving decoding speed and acceptance length through parallel processing.","score":8.0,"score_display":"8.0","reason":"The article presents a clear and original technical insight into improving decoding efficiency in looped Transformers through the LoopMax framework, supported by empirical results across multiple benchmarks, which enhances understanding of speculative decoding in this context.","url":"https://arxiv.org/abs/2612.11533v1","domain":"arxiv.org","discussion_url":null,"source_type":"arxiv","source_label":"arXiv 论文","sub_source":"arXiv (cs.AI)","author":"Haiquan Lu, Zigeng Chen, Xinchao Wang","category":"前沿论文","published_at":"2026-12-07T17:23:36+00:00","time_display":"12月7日 17:23","tags":["speculative decoding","looped transformers","machine learning","AI","performance optimization"],"blocks":[{"id":"background","title":"背景","content":"循环变换器通过在递归深度上重复应用共享的变换器块，能够以紧凑的参数规模实现强大的性能。然而，这种递归导致的解码延迟高于参数规模相当的标准变换器模型。推测解码可以通过使用快速草稿模型来缓解这一瓶颈，但草稿预测与全深度目标之间的不匹配可能缩短接受前缀并限制加速效果。","primary":false},{"id":"solution","title":"方案","content":"本文提出了 LoopMax，一个专门为循环变换器设计的新推测解码框架。其核心思想是重用目标模型的预训练权重和最终循环前缀 KV 缓存，以在浅层深度并行草拟多个标记。此外，我们在循环变换器中引入了跨递归深度的推测验证，允许草拟者在一次全深度验证中提出多个块，从而显著增加平均接受长度。在三个循环变换器和七个基准测试中，LoopMax 平均加速自回归解码 9.9 倍，速度提升是 DFlash 的 1.9 倍和 LoopSpec 的 2.8 倍，平均接受长度超过 16 个标记，分别是 DFlash 和 LoopSpec 的 2.8 倍和 3.5 倍。","primary":false},{"id":"takeaway","title":"启示","content":"LoopMax 通过创新的推测解码方法显著提高了循环变换器的解码速度和接受长度，展示了在机器学习领域中优化性能的新潜力。其结果表明，推测解码在提高解码效率方面具有重要意义。","primary":false}],"secondary_blocks":[{"id":"background","title":"背景","content":"循环变换器通过在递归深度上重复应用共享的变换器块，能够以紧凑的参数规模实现强大的性能。然而，这种递归导致的解码延迟高于参数规模相当的标准变换器模型。推测解码可以通过使用快速草稿模型来缓解这一瓶颈，但草稿预测与全深度目标之间的不匹配可能缩短接受前缀并限制加速效果。","primary":false},{"id":"solution","title":"方案","content":"本文提出了 LoopMax，一个专门为循环变换器设计的新推测解码框架。其核心思想是重用目标模型的预训练权重和最终循环前缀 KV 缓存，以在浅层深度并行草拟多个标记。此外，我们在循环变换器中引入了跨递归深度的推测验证，允许草拟者在一次全深度验证中提出多个块，从而显著增加平均接受长度。在三个循环变换器和七个基准测试中，LoopMax 平均加速自回归解码 9.9 倍，速度提升是 DFlash 的 1.9 倍和 LoopSpec 的 2.8 倍，平均接受长度超过 16 个标记，分别是 DFlash 和 LoopSpec 的 2.8 倍和 3.5 倍。","primary":false},{"id":"takeaway","title":"启示","content":"LoopMax 通过创新的推测解码方法显著提高了循环变换器的解码速度和接受长度，展示了在机器学习领域中优化性能的新潜力。其结果表明，推测解码在提高解码效率方面具有重要意义。","primary":false}],"references":[],"engagement":[],"engagement_weight":0,"probability_pct":null,"leading_outcome":null,"volume_24h_display":null},{"id":"story-11","item_id":"arxiv:paper:2612.11521v1","rank":11,"group_index":2,"profile_id":"tech-blog","profile_name":"科技博客","title":"AI 能否在反事实世界中进行视觉基础的科学推理？","summary":"The article explores the challenges of visually grounded scientific reasoning in AI, introducing a testbed to evaluate vision-language models' capabilities in counterfactual scenarios.","score":8.0,"score_display":"8.0","reason":"The article presents a well-defined technical problem regarding the limitations of vision-language models in scientific reasoning, introduces a novel testbed (COSMOS) for evaluation, and provides substantial evidence through experimentation across multiple models. It offers insights that can inform future research and applications in AI and scientific reasoning.","url":"https://arxiv.org/abs/2612.11521v1","domain":"arxiv.org","discussion_url":null,"source_type":"arxiv","source_label":"arXiv 论文","sub_source":"arXiv (cs.CV)","author":"Yuhong Shi, Sean Wu, Junchi Yu et al.","category":"前沿论文","published_at":"2026-12-07T17:17:57+00:00","time_display":"12月7日 17:17","tags":["AI","scientific reasoning","vision-language models","counterfactual reasoning","COSMOS"],"blocks":[{"id":"background","title":"背景","content":"科学发现通常始于归纳推理，即识别异常现象并提出假设来解释它们。人类通过视觉观察这些异常现象，但测试视觉语言模型（VLMs）是否能够进行这种推理面临两个障碍：熟悉的现象可以通过记忆知识解释，而任意的视觉异常则无法科学解释。为了解决这一问题，本文提出了反事实科学多模态空间（COSMOS），用于评估视觉基础的科学推理能力。","primary":false},{"id":"solution","title":"方案","content":"COSMOS 包含 4923 个问题，涵盖 1641 幅真实和反事实图像，涉及五个自然科学领域。其构建过程称为“视觉推理”：首先修改科学定律（例如，让水的折射率随波长增加），然后推断修改后的定律在现实图像中的表现（如颜色顺序反转的彩虹），使得生成的异常现象可解释，但无法仅通过记忆解决。为了全面诊断 VLMs 的能力，研究者对每幅图像提出三个问题：“异常”（场景是否遵循现实世界定律）、“定律”（哪个定律发生了变化）和“形式”（变化呈现的形式）。研究发现，科学推理在反事实世界中显著比现实世界更困难，VLMs 的推理偏向于现实世界的先验知识，且在识别和接受图像中的异常方面存在困难，主要瓶颈在于将科学推理与视觉感知相结合。","primary":false},{"id":"takeaway","title":"启示","content":"本文强调了视觉语言模型在反事实科学推理中的局限性，指出它们在处理视觉异常时的偏见和困难。这为未来 AI 与科学推理的研究提供了重要的见解和方向。","primary":false}],"secondary_blocks":[{"id":"background","title":"背景","content":"科学发现通常始于归纳推理，即识别异常现象并提出假设来解释它们。人类通过视觉观察这些异常现象，但测试视觉语言模型（VLMs）是否能够进行这种推理面临两个障碍：熟悉的现象可以通过记忆知识解释，而任意的视觉异常则无法科学解释。为了解决这一问题，本文提出了反事实科学多模态空间（COSMOS），用于评估视觉基础的科学推理能力。","primary":false},{"id":"solution","title":"方案","content":"COSMOS 包含 4923 个问题，涵盖 1641 幅真实和反事实图像，涉及五个自然科学领域。其构建过程称为“视觉推理”：首先修改科学定律（例如，让水的折射率随波长增加），然后推断修改后的定律在现实图像中的表现（如颜色顺序反转的彩虹），使得生成的异常现象可解释，但无法仅通过记忆解决。为了全面诊断 VLMs 的能力，研究者对每幅图像提出三个问题：“异常”（场景是否遵循现实世界定律）、“定律”（哪个定律发生了变化）和“形式”（变化呈现的形式）。研究发现，科学推理在反事实世界中显著比现实世界更困难，VLMs 的推理偏向于现实世界的先验知识，且在识别和接受图像中的异常方面存在困难，主要瓶颈在于将科学推理与视觉感知相结合。","primary":false},{"id":"takeaway","title":"启示","content":"本文强调了视觉语言模型在反事实科学推理中的局限性，指出它们在处理视觉异常时的偏见和困难。这为未来 AI 与科学推理的研究提供了重要的见解和方向。","primary":false}],"references":[],"engagement":[],"engagement_weight":0,"probability_pct":null,"leading_outcome":null,"volume_24h_display":null},{"id":"story-12","item_id":"arxiv:paper:2612.11518v1","rank":12,"group_index":3,"profile_id":"tech-blog","profile_name":"科技博客","title":"统一合并演算用于神经计算图的学习率缩放","summary":"The article introduces a unified merge calculus for learning-rate scaling in neural computation graphs, demonstrating its effectiveness over traditional depth-based methods.","score":8.0,"score_display":"8.0","reason":"The article presents a novel approach to learning-rate scaling that integrates complex graph structures, offering substantial technical depth and practical implications for deep learning practitioners. It provides evidence through validation on various architectures, enhancing its transferability beyond specific models.","url":"https://arxiv.org/abs/2612.11518v1","domain":"arxiv.org","discussion_url":null,"source_type":"arxiv","source_label":"arXiv 论文","sub_source":"arXiv (cs.LG)","author":"Haosong Zhang, Shenxi Wu, Zhiyuan Che et al.","category":"前沿论文","published_at":"2026-12-07T17:16:51+00:00","time_display":"12月7日 17:16","tags":["learning rate","neural networks","deep learning","graph theory","scaling laws"],"blocks":[{"id":"background","title":"背景","content":"学习率选择是现代深度学习中最重要的决策之一，快速在不同宽度、深度和架构之间转移学习率可以显著降低新模型的扩展成本。现有的转移法则主要通过最大更新参数化解释宽度，通过基于深度的缩放法则解释深度，但许多现代架构更适合用具有异构合并规则的神经计算图来描述，而不仅仅是深度。","primary":false},{"id":"solution","title":"方案","content":"本文提出了一种统一的合并演算，用于在神经计算图上进行学习率缩放。其核心是一个图感知复杂度系数，该系数结合了局部合并语义和全局路径结构，并引入了目标学习率缩放的$-1/2$幂律。研究表明，仅依赖深度在合并语义在不同架构家族中变化时通常是不够的。通过在控制图家族和轻量级代表性架构上进行验证，涵盖了均匀和加权融合、残差感知和混合设计等多种情况，结果显示，所提出的图系数比单纯依赖深度更有效地组织了最佳学习率，并支持实际的学习率转移。","primary":false},{"id":"takeaway","title":"启示","content":"本文的核心结论是，统一合并演算为学习率缩放提供了一种更有效的方法，尤其是在处理复杂的神经计算图时。这一方法的提出不仅增强了学习率转移的有效性，也为深度学习实践者提供了新的技术视角。","primary":false}],"secondary_blocks":[{"id":"background","title":"背景","content":"学习率选择是现代深度学习中最重要的决策之一，快速在不同宽度、深度和架构之间转移学习率可以显著降低新模型的扩展成本。现有的转移法则主要通过最大更新参数化解释宽度，通过基于深度的缩放法则解释深度，但许多现代架构更适合用具有异构合并规则的神经计算图来描述，而不仅仅是深度。","primary":false},{"id":"solution","title":"方案","content":"本文提出了一种统一的合并演算，用于在神经计算图上进行学习率缩放。其核心是一个图感知复杂度系数，该系数结合了局部合并语义和全局路径结构，并引入了目标学习率缩放的$-1/2$幂律。研究表明，仅依赖深度在合并语义在不同架构家族中变化时通常是不够的。通过在控制图家族和轻量级代表性架构上进行验证，涵盖了均匀和加权融合、残差感知和混合设计等多种情况，结果显示，所提出的图系数比单纯依赖深度更有效地组织了最佳学习率，并支持实际的学习率转移。","primary":false},{"id":"takeaway","title":"启示","content":"本文的核心结论是，统一合并演算为学习率缩放提供了一种更有效的方法，尤其是在处理复杂的神经计算图时。这一方法的提出不仅增强了学习率转移的有效性，也为深度学习实践者提供了新的技术视角。","primary":false}],"references":[],"engagement":[],"engagement_weight":0,"probability_pct":null,"leading_outcome":null,"volume_24h_display":null},{"id":"story-13","item_id":"rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01\u0026id=19854910:d7b60bc43c1d2d85","rank":13,"group_index":1,"profile_id":"finance-news","profile_name":"财经新闻","title":"币安转移 150 亿美元比特币，早期矿工转移 7.14 亿美元，量子计算威胁加剧","summary":"币安在周末转移了 340,525.76 个比特币，价值约 150 亿美元，同时一名早期矿工转移了价值约 7.14 亿美元的比特币，反映出对量子计算威胁的担忧加剧。","score":8.0,"score_display":"8.0","reason":"The article discusses significant movements of bitcoin, particularly a $15 billion transfer by Binance and a $714 million transfer by an early miner, amid growing concerns about quantum computing threats to bitcoin security. These developments are material and have implications for the cryptocurrency market, especially given the context of market volatility and expert warnings about legacy wallet vulnerabilities.","url":"https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html","domain":"cnbc.com","discussion_url":null,"source_type":"rss","source_label":"RSS 订阅","sub_source":"CNBC Tech","author":"CNBC Tech","category":"科技市场","published_at":"2026-12-08T02:14:58+00:00","time_display":"12月8日 02:14","tags":["Bitcoin","Cryptocurrency","Market Volatility","Quantum Computing","Binance"],"blocks":[{"id":"summary","title":"事件摘要","content":"币安在周末转移了 340,525.76 个比特币，价值约 150 亿美元，同时一名早期矿工转移了价值约 7.14 亿美元的比特币，反映出对量子计算威胁的担忧加剧。","primary":true},{"id":"background","title":"背景","content":"此次转移发生在比特币市场经历剧烈波动之际，投资者对量子计算可能破坏数字资产安全的担忧不断增加。","primary":false},{"id":"impact","title":"影响","content":"这些比特币转移活动减少了被称为“量子暴露”的比特币供应，可能影响市场对比特币安全性的信心。","primary":false}],"secondary_blocks":[{"id":"background","title":"背景","content":"此次转移发生在比特币市场经历剧烈波动之际，投资者对量子计算可能破坏数字资产安全的担忧不断增加。","primary":false},{"id":"impact","title":"影响","content":"这些比特币转移活动减少了被称为“量子暴露”的比特币供应，可能影响市场对比特币安全性的信心。","primary":false}],"references":[],"engagement":[],"engagement_weight":0,"probability_pct":null,"leading_outcome":null,"volume_24h_display":null},{"id":"story-14","item_id":"rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01\u0026id=10000664:2887e56fca601d2a","rank":14,"group_index":2,"profile_id":"finance-news","profile_name":"财经新闻","title":"美联储即将加息，未来政策挑战加剧","summary":"美联储预计将在本周加息 0.25 个百分点，将基准借贷利率提高至 4%至 4.25%的区间。尽管通胀仍高于 2%的目标，劳动力市场却出现疲软迹象，未来的加息可能面临挑战。","score":7.0,"score_display":"7.0","reason":"The article discusses the imminent interest rate hike by the Federal Reserve and presents differing expert opinions on the implications for the economy and labor market, providing timely insights into monetary policy that could affect a broad audience.","url":"https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html","domain":"cnbc.com","discussion_url":null,"source_type":"rss","source_label":"RSS 订阅","sub_source":"CNBC Finance","author":"CNBC Finance","category":"财经要闻","published_at":"2026-12-07T20:42:19+00:00","time_display":"12月7日 20:42","tags":["Federal Reserve","Interest Rates","Monetary Policy","Economic Outlook","Labor Market"],"blocks":[{"id":"summary","title":"摘要","content":"美联储预计将在本周加息 0.25 个百分点，将基准借贷利率提高至 4%至 4.25%的区间。尽管通胀仍高于 2%的目标，劳动力市场却出现疲软迹象，未来的加息可能面临挑战。","primary":true},{"id":"background","title":"背景","content":"美联储的加息决定是在经济增长强劲的背景下做出的，第三季度国内生产总值年化增长率为 4.3%。然而，劳动力市场的变化和通胀压力使得未来的货币政策决策变得复杂。","primary":false}],"secondary_blocks":[{"id":"background","title":"背景","content":"美联储的加息决定是在经济增长强劲的背景下做出的，第三季度国内生产总值年化增长率为 4.3%。然而，劳动力市场的变化和通胀压力使得未来的货币政策决策变得复杂。","primary":false}],"references":[],"engagement":[],"engagement_weight":0,"probability_pct":null,"leading_outcome":null,"volume_24h_display":null},{"id":"story-15","item_id":"rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01\u0026id=10000664:e7a87f0696e825a1","rank":15,"group_index":3,"profile_id":"finance-news","profile_name":"财经新闻","title":"Kalshi 请求最高法院推迟对体育预测市场案件的裁决","summary":"预测市场平台 Kalshi 正在请求最高法院推迟对体育相关事件合同监管权的案件进行审理，理由是新泽西州的请愿尚未成熟，且相关的新规尚未在下级法院审理。","score":7.0,"score_display":"7.0","reason":"The article discusses a significant legal case regarding the regulation of sports prediction markets, which has implications for federal and state authority over gambling laws. This case could affect many stakeholders in the industry, making it materially useful for readers interested in economic and regulatory developments.","url":"https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html","domain":"cnbc.com","discussion_url":null,"source_type":"rss","source_label":"RSS 订阅","sub_source":"CNBC Finance","author":"CNBC Finance","category":"财经要闻","published_at":"2026-12-07T20:14:20+00:00","time_display":"12月7日 20:14","tags":["sports betting","regulation","Supreme Court","Kalshi","CFTC"],"blocks":[{"id":"summary","title":"摘要","content":"预测市场平台 Kalshi 正在请求最高法院推迟对体育相关事件合同监管权的案件进行审理，理由是新泽西州的请愿尚未成熟，且相关的新规尚未在下级法院审理。","primary":true},{"id":"background","title":"背景","content":"新泽西州在 9 月份请求最高法院考虑其在第三巡回上诉法院面临的裁决，该裁决认为只有联邦政府有权监管体育相关预测市场。此案的裁决可能影响各州与联邦政府在赌博法律上的权力分配。","primary":false}],"secondary_blocks":[{"id":"background","title":"背景","content":"新泽西州在 9 月份请求最高法院考虑其在第三巡回上诉法院面临的裁决，该裁决认为只有联邦政府有权监管体育相关预测市场。此案的裁决可能影响各州与联邦政府在赌博法律上的权力分配。","primary":false}],"references":[],"engagement":[],"engagement_weight":0,"probability_pct":null,"leading_outcome":null,"volume_24h_display":null},{"id":"story-16","item_id":"rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01\u0026id=19854910:61c5e0b10a82b0eb","rank":16,"group_index":4,"profile_id":"finance-news","profile_name":"财经新闻","title":"美国国务院支付系统遭黑客攻击并关闭","summary":"美国国务院的支付系统因网络攻击而关闭，影响了外交官的海外支付流程。该系统在两周前遭到入侵，目前仍处于离线状态。","score":7.0,"score_display":"7.0","reason":"The breach of the State Department's payment system has significant implications for U.S. operations abroad and raises concerns about cybersecurity vulnerabilities affecting federal agencies, making it a material event.","url":"https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html","domain":"cnbc.com","discussion_url":null,"source_type":"rss","source_label":"RSS 订阅","sub_source":"CNBC Tech","author":"CNBC Tech","category":"科技市场","published_at":"2026-12-08T02:33:29+00:00","time_display":"12月8日 02:33","tags":["cybersecurity","U.S. State Department","payment system","federal agencies","China hacking"],"blocks":[{"id":"summary","title":"事件概述","content":"美国国务院的支付系统因网络攻击而关闭，影响了外交官的海外支付流程。该系统在两周前遭到入侵，目前仍处于离线状态。","primary":true},{"id":"background","title":"背景","content":"美国国务院的支付系统在两周前遭到网络攻击后被关闭，该系统用于处理美国外交官的海外支付。此次事件是近期一系列针对联邦网络的网络攻击中的最新一起。","primary":false},{"id":"impact","title":"影响","content":"此次攻击可能影响依赖该系统的其他联邦机构，并对美国在海外的操作构成风险。","primary":false}],"secondary_blocks":[{"id":"background","title":"背景","content":"美国国务院的支付系统在两周前遭到网络攻击后被关闭，该系统用于处理美国外交官的海外支付。此次事件是近期一系列针对联邦网络的网络攻击中的最新一起。","primary":false},{"id":"impact","title":"影响","content":"此次攻击可能影响依赖该系统的其他联邦机构，并对美国在海外的操作构成风险。","primary":false}],"references":[{"id":"tool-1-1","title":"Google News - Report: State Department payment system breached ...","url":"https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2k4cktySkVoRlZUT0hCbS1mLUhDZ0FQAQ?hl=en-IN\u0026amp;gl=IN\u0026amp;ceid=IN:en","domain":"news.google.com"}],"engagement":[],"engagement_weight":0,"probability_pct":null,"leading_outcome":null,"volume_24h_display":null},{"id":"story-17","item_id":"rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01\u0026id=19854910:5c41f581d331f0a2","rank":17,"group_index":5,"profile_id":"finance-news","profile_name":"财经新闻","title":"Nvidia 因担忧芯片转移至中国而阻止与 Supermicro 的交易","summary":"Nvidia 的法律顾问 Tim Teter 表示，该公司因担忧 Supermicro 可能将其芯片转移至中国而阻止了多项交易。Supermicro 的股价在周一下跌了 5.9%。","score":7.0,"score_display":"7.0","reason":"The article discusses Nvidia's blocking of deals with Supermicro due to concerns over chip diversion to China, highlighting significant legal and compliance issues that could impact Nvidia's operations and market perception. The information is credible and relevant to stakeholders in the tech and semiconductor industries.","url":"https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html","domain":"cnbc.com","discussion_url":null,"source_type":"rss","source_label":"RSS 订阅","sub_source":"CNBC Tech","author":"CNBC Tech","category":"科技市场","published_at":"2026-12-08T02:17:56+00:00","time_display":"12月8日 02:17","tags":["Nvidia","Supermicro","chip diversion","legal issues","半导体"],"blocks":[{"id":"summary","title":"事件概述","content":"Nvidia 的法律顾问 Tim Teter 表示，该公司因担忧 Supermicro 可能将其芯片转移至中国而阻止了多项交易。Supermicro 的股价在周一下跌了 5.9%。","primary":true},{"id":"background","title":"背景","content":"Teter 提到，Nvidia 通常会调查购买其芯片的公司，但对供应链下游的情况了解较少。此前，Nvidia 的首席执行官黄仁勋曾提到与 Supermicro 相关的芯片转移案件。","primary":false},{"id":"impact","title":"影响","content":"此次事件可能影响 Nvidia 和 Supermicro 在市场上的声誉及未来的交易机会，尤其是在半导体行业的合规性问题上。","primary":false}],"secondary_blocks":[{"id":"background","title":"背景","content":"Teter 提到，Nvidia 通常会调查购买其芯片的公司，但对供应链下游的情况了解较少。此前，Nvidia 的首席执行官黄仁勋曾提到与 Supermicro 相关的芯片转移案件。","primary":false},{"id":"impact","title":"影响","content":"此次事件可能影响 Nvidia 和 Supermicro 在市场上的声誉及未来的交易机会，尤其是在半导体行业的合规性问题上。","primary":false}],"references":[],"engagement":[],"engagement_weight":0,"probability_pct":null,"leading_outcome":null,"volume_24h_display":null}],"editorial":{"headline":"AI进步与安全隐患的双刃剑","body":"最近，人工智能在数学领域的突破与AI安全隐患的增加形成了鲜明对比。Anthropic的研究者声称使用AI证明了多个重要数学猜想，这凸显了AI在高端科学研究中的潜力。然而，随之而来的不仅是技术进步，还有对AI在潜在恶意用途上被滥用的担忧，像Tumbler Ridge的事件就显示了AI的双重性。政府对AI数学发现的关注，也反映出对其在密码学等敏感领域可能产生的影响的紧迫感。我们必须在追求技术进步的同时，认真考虑AI带来的安全挑战。","story_ids":["story-1","story-5","story-6"]}}</script>
+  <script id="horizon-edition-copy" type="application/json">{"default_title":"地平线每日快报","default_overline":"地平线 · 每日数字大报","default_subtitle":"你只需享受新闻，剩下交给地平线 — 多源聚合、AI 研判与深度背景每日速递。","default_edition_label":"地平线 · 全球科技与产业快报","ear_left_kicker":"今日精选","ear_left_sub":"从 {total} 条信源中筛选","ear_left_link":"查看全量目录 →","ear_right_kicker":"信号指数","ear_right_sub":"最高 {top} · {sources} 类信源","ear_right_link":"淘汰率 {drop_rate}%","vol_label":"第 I 卷 · {date}","updated_label":"更新于 {time} · 地平线 AI 编排","nav_front":"头版","nav_wire":"全球电讯","nav_index":"全量检索","lead_kicker":"今日头条","left_col_title":"要闻速递","left_col_link":"按版面浏览 →","right_col_title":"深度与观察","right_col_link":"查看电讯 →","read_full":"展开深度简报 →","original_link":"阅读原文 ↗","source_link":"原文 ↗","discussion_link":"社区讨论 ↗","discuss_short":"讨论 ↗","spotlight_left_kicker":"深度必读","spotlight_left_title":"给工程师与研究者","spotlight_right_kicker":"高热讨论","spotlight_right_title":"社区正在争论什么","editorial_kicker":"社论","editorial_byline":"本报 AI 编辑部撰写，观点仅供参考","editorial_refs":"文中提及","desk_kicker":"地平线情报台","desk_title":"今日信源漏斗与分布","desk_desc":"系统自动完成多源抓取、跨源链接去重、语义聚类与背景检索，仅保留高信号条目。","desk_cta":"打开全量检索台","section_kicker_tpl":"{code} · 专题版面","wire_kicker":"全球电讯 · 多源实时速递","wire_title":"全球信息源速览","wire_desc":"按渠道高密度梳理今日入选资讯，涵盖技术社区、开源项目与行业媒体。","wire_col_1":"社区热榜 · HN / Reddit","wire_col_2":"开源与社交 · GitHub / Bluesky / X","wire_col_3":"论文、媒体与预测 · RSS / arXiv / Polymarket","wire_more":"全部 →","index_kicker":"全量档案 · 交互检索","index_title":"本期全量资讯检索台","index_desc":"按关键词、版面、信源或主题标签即时过滤，点击任意条目在右侧报刊抽屉阅读全文。","search_placeholder":"搜索标题、摘要、标签或来源… (快捷键 /)","search_btn":"检索","clear_btn":"重置","all_label":"全部","sort_score":"按 AI 评分","sort_time":"按发布时间","no_match":"未找到匹配的资讯条目，请尝试清除筛选条件。","empty_title":"今日情报台较平静，暂无达到阈值的重点资讯","empty_desc":"本次共采集 {total} 条原始内容，但均未超过当前栏目设定的重要度门槛。可适当下调阈值或扩充订阅源后重新生成。","btn_search":"检索","btn_print":"打印版","archive_label":"往期","archive_latest":"最新","active_tag_prefix":"当前标签: #","theme_light":"浅色新闻纸","theme_dark":"深色炭墨","theme_system":"跟随系统","home_pill":"↑ 地平线每日快报 · 头版","drawer_score":"AI 重要度评分","drawer_refs":"延伸参考与核验来源","drawer_tags":"主题标签","drawer_prev":"← 上一条","drawer_next":"下一条 →","drawer_close":"关闭 (Esc)","footer_note":"由 Horizon 自动抓取、AI 分析、去重与背景增强生成 · 纯静态单页快报，支持离线阅读与打印。","score_unit":"分","items_unit":"条"}</script>
+  <script>
+
+(function () {
+  const dataEl = document.getElementById("horizon-edition-data");
+  const copyEl = document.getElementById("horizon-edition-copy");
+  if (!dataEl || !copyEl) return;
+
+  const edition = JSON.parse(dataEl.textContent || "{}");
+  const copy = JSON.parse(copyEl.textContent || "{}");
+  const items = edition.items || [];
+  const itemsById = new Map(items.map((item) => [item.id, item]));
+
+  // Theme management
+  const root = document.documentElement;
+  const themeBtns = document.querySelectorAll("[data-theme-set]");
+  function applyTheme(theme) {
+    root.setAttribute("data-theme", theme);
+    try { localStorage.setItem("horizon-broadsheet-theme", theme); } catch (_) {}
+    themeBtns.forEach((btn) => {
+      btn.classList.toggle("is-active", btn.getAttribute("data-theme-set") === theme);
+    });
+  }
+  let savedTheme = "light";
+  try { savedTheme = localStorage.getItem("horizon-broadsheet-theme") || "light"; } catch (_) {}
+  applyTheme(savedTheme);
+  themeBtns.forEach((btn) => {
+    btn.addEventListener("click", () => applyTheme(btn.getAttribute("data-theme-set") || "light"));
+  });
+
+  // Font size toggle
+  const fontBtns = document.querySelectorAll("[data-font-set]");
+  function applyFont(size) {
+    root.setAttribute("data-font", size);
+    try { localStorage.setItem("horizon-broadsheet-font", size); } catch (_) {}
+    fontBtns.forEach((btn) => {
+      btn.classList.toggle("is-active", btn.getAttribute("data-font-set") === size);
+    });
+  }
+  let savedFont = "normal";
+  try { savedFont = localStorage.getItem("horizon-broadsheet-font") || "normal"; } catch (_) {}
+  applyFont(savedFont);
+  fontBtns.forEach((btn) => {
+    btn.addEventListener("click", () => applyFont(btn.getAttribute("data-font-set") || "normal"));
+  });
+
+  // Print button
+  const printBtn = document.getElementById("printBtn");
+  if (printBtn) printBtn.addEventListener("click", () => window.print());
+
+  // Edition Archive Switcher (loads ./editions.json when served over HTTP/HTTPS)
+  const archiveWrap = document.getElementById("editionArchiveWrap");
+  const archiveSelect = document.getElementById("editionArchiveSelect");
+  const currentDate = (edition.meta && edition.meta.date) || "";
+  const currentLang = (edition.meta && edition.meta.language) || "zh";
+
+  if (archiveWrap && archiveSelect && typeof fetch === "function" && location.protocol !== "file:") {
+    fetch("./editions.json", { cache: "no-cache" })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((manifest) => {
+        if (!manifest || !Array.isArray(manifest.editions) || !manifest.editions.length) return;
+        archiveSelect.innerHTML = "";
+        manifest.editions.forEach((entry, idx) => {
+          const opt = document.createElement("option");
+          const langs = Array.isArray(entry.languages) ? entry.languages : [];
+          const targetLang = langs.includes(currentLang) ? currentLang : (langs[0] || currentLang);
+          opt.value = `./${entry.date}-${targetLang}.html`;
+          const count = entry.selected_count && entry.selected_count[targetLang];
+          const suffix = idx === 0 ? ` · ${copy.archive_latest || "Latest"}` : "";
+          const countSuffix = typeof count === "number" ? ` (${count})` : "";
+          opt.textContent = `${entry.date}${suffix}${countSuffix}`;
+          if (entry.date === currentDate) opt.selected = true;
+          archiveSelect.appendChild(opt);
+        });
+        archiveWrap.hidden = false;
+        archiveSelect.addEventListener("change", () => {
+          if (archiveSelect.value) window.location.href = archiveSelect.value;
+        });
+      })
+      .catch(() => {});
+  }
+
+  // Article Reading Drawer
+  const drawer = document.getElementById("articleDrawer");
+  const backdrop = document.getElementById("drawerBackdrop");
+  const drawerKicker = document.getElementById("drawerKicker");
+  const drawerBadges = document.getElementById("drawerBadges");
+  const drawerTitle = document.getElementById("drawerTitle");
+  const drawerMeta = document.getElementById("drawerMeta");
+  const drawerHeadLinks = document.getElementById("drawerHeadLinks");
+  const drawerBlocks = document.getElementById("drawerBlocks");
+  const drawerRefs = document.getElementById("drawerRefs");
+  const drawerTags = document.getElementById("drawerTags");
+  const drawerExtLinks = document.getElementById("drawerExtLinks");
+  const drawerPrev = document.getElementById("drawerPrev");
+  const drawerNext = document.getElementById("drawerNext");
+  const drawerClose = document.getElementById("drawerClose");
+  let currentStoryIdx = -1;
+
+  function makeEl(tag, className, text) {
+    const el = document.createElement(tag);
+    if (className) el.className = className;
+    if (text !== undefined) el.textContent = text;
+    return el;
+  }
+
+  function openStory(storyId) {
+    const story = itemsById.get(storyId);
+    if (!story || !drawer || !backdrop) return;
+    currentStoryIdx = items.findIndex((i) => i.id === storyId);
+
+    drawerKicker.textContent = `${story.profile_name} · #${story.rank}`;
+    drawerBadges.innerHTML = "";
+    const scorePill = makeEl(
+      "span",
+      `score-pill ${(story.score || 0) >= 8.5 ? "score-hot" : "score-accent"}`,
+      `${copy.drawer_score || "AI"}: ${story.score_display}/10`
+    );
+    drawerBadges.appendChild(scorePill);
+    drawerBadges.appendChild(makeEl("span", "profile-tag", story.source_label));
+    if (story.category) {
+      drawerBadges.appendChild(makeEl("span", "profile-tag", story.category));
+    }
+
+    drawerTitle.textContent = story.title;
+    const metaParts = [story.sub_source, story.time_display, ...(story.engagement || [])].filter(Boolean);
+    drawerMeta.textContent = metaParts.join(" · ");
+
+    if (drawerHeadLinks) {
+      drawerHeadLinks.innerHTML = "";
+      if (story.url) {
+        const label = story.domain
+          ? `${copy.original_link || "Original ↗"} (${story.domain})`
+          : (copy.original_link || "Original ↗");
+        const a = makeEl("a", "editorial-link", label);
+        a.href = story.url;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        drawerHeadLinks.appendChild(a);
+      }
+      if (story.discussion_url) {
+        const a = makeEl("a", "editorial-link", copy.discussion_link || "Discussion ↗");
+        a.href = story.discussion_url;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        drawerHeadLinks.appendChild(a);
+      }
+    }
+
+    drawerBlocks.innerHTML = "";
+    const blocks = (story.blocks && story.blocks.length)
+      ? story.blocks
+      : [{ title: copy.nav_front || "Summary", content: story.summary || "" }];
+    blocks.forEach((blk) => {
+      if (!blk.content) return;
+      const box = makeEl("section", "drawer-block");
+      box.appendChild(makeEl("div", "drawer-block-title", blk.title));
+      box.appendChild(makeEl("p", "drawer-block-text", blk.content));
+      drawerBlocks.appendChild(box);
+    });
+
+    drawerRefs.innerHTML = "";
+    if (story.references && story.references.length) {
+      drawerRefs.hidden = false;
+      drawerRefs.appendChild(makeEl("div", "kicker", copy.drawer_refs || "References"));
+      const ul = document.createElement("ul");
+      story.references.forEach((ref) => {
+        const li = document.createElement("li");
+        if (ref.url) {
+          const a = makeEl("a", "", ref.title || ref.url);
+          a.href = ref.url;
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+          li.appendChild(a);
+          if (ref.domain) li.appendChild(document.createTextNode(` (${ref.domain})`));
+        } else {
+          li.textContent = ref.title;
+        }
+        ul.appendChild(li);
+      });
+      drawerRefs.appendChild(ul);
+    } else {
+      drawerRefs.hidden = true;
+    }
+
+    drawerTags.innerHTML = "";
+    if (story.tags && story.tags.length) {
+      drawerTags.hidden = false;
+      drawerTags.appendChild(makeEl("div", "kicker", copy.drawer_tags || "Tags"));
+      const row = makeEl("div", "tag-row");
+      story.tags.forEach((tag) => {
+        const btn = makeEl("button", "tag-chip", `#${tag}`);
+        btn.type = "button";
+        btn.addEventListener("click", () => {
+          closeDrawer();
+          filterByTag(tag);
+        });
+        row.appendChild(btn);
+      });
+      drawerTags.appendChild(row);
+    } else {
+      drawerTags.hidden = true;
+    }
+
+    drawerExtLinks.innerHTML = "";
+    if (story.url) {
+      const a = makeEl("a", "editorial-link", copy.original_link || "Original ↗");
+      a.href = story.url;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      drawerExtLinks.appendChild(a);
+    }
+    if (story.discussion_url) {
+      const a = makeEl("a", "editorial-link", copy.discussion_link || "Discussion ↗");
+      a.href = story.discussion_url;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      drawerExtLinks.appendChild(a);
+    }
+
+    drawerPrev.disabled = currentStoryIdx <= 0;
+    drawerNext.disabled = currentStoryIdx < 0 || currentStoryIdx >= items.length - 1;
+
+    drawer.hidden = false;
+    backdrop.hidden = false;
+    document.body.style.overflow = "hidden";
+    const scroller = document.getElementById("drawerBody");
+    if (scroller) scroller.scrollTop = 0;
+  }
+
+  function closeDrawer() {
+    if (!drawer || !backdrop) return;
+    drawer.hidden = true;
+    backdrop.hidden = true;
+    document.body.style.overflow = "";
+  }
+
+  if (drawerClose) drawerClose.addEventListener("click", closeDrawer);
+  if (backdrop) backdrop.addEventListener("click", closeDrawer);
+  if (drawerPrev) {
+    drawerPrev.addEventListener("click", () => {
+      if (currentStoryIdx > 0) openStory(items[currentStoryIdx - 1].id);
+    });
+  }
+  if (drawerNext) {
+    drawerNext.addEventListener("click", () => {
+      if (currentStoryIdx >= 0 && currentStoryIdx < items.length - 1) openStory(items[currentStoryIdx + 1].id);
+    });
+  }
+
+  // Archive Desk Filtering
+  const searchInput = document.getElementById("archiveSearch");
+  const sortSelect = document.getElementById("archiveSort");
+  const resetBtn = document.getElementById("archiveReset");
+  const ledgerEl = document.getElementById("archiveLedger");
+  const activeTagBar = document.getElementById("activeTagBar");
+  const profileBar = document.getElementById("profileFilterBar");
+  const sourceBar = document.getElementById("sourceFilterBar");
+
+  const filterState = { query: "", profile: "all", source: "all", tag: "", sort: "score" };
+
+  function renderLedger() {
+    if (!ledgerEl) return;
+    const q = filterState.query.trim().toLowerCase();
+    const filtered = items.filter((story) => {
+      if (filterState.profile !== "all" && story.profile_id !== filterState.profile) return false;
+      if (filterState.source !== "all" && story.source_type !== filterState.source) return false;
+      if (filterState.tag && !(story.tags || []).includes(filterState.tag)) return false;
+      if (q) {
+        const hay = [
+          story.title, story.summary, story.sub_source, story.source_label,
+          story.profile_name, ...(story.tags || [])
+        ].join(" ").toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    filtered.sort((a, b) => {
+      if (filterState.sort === "time") {
+        return (b.published_at || "").localeCompare(a.published_at || "");
+      }
+      return (b.score ?? -1) - (a.score ?? -1) || a.rank - b.rank;
+    });
+
+    if (activeTagBar) {
+      activeTagBar.innerHTML = "";
+      if (filterState.tag) {
+        activeTagBar.hidden = false;
+        activeTagBar.appendChild(makeEl("span", "", `${copy.active_tag_prefix || "Tag: #"}${filterState.tag}`));
+        const clearTag = makeEl("button", "util-btn", "×");
+        clearTag.type = "button";
+        clearTag.addEventListener("click", () => {
+          filterState.tag = "";
+          renderLedger();
+        });
+        activeTagBar.appendChild(clearTag);
+      } else {
+        activeTagBar.hidden = true;
+      }
+    }
+
+    ledgerEl.innerHTML = "";
+    if (!filtered.length) {
+      ledgerEl.appendChild(makeEl("div", "ledger-empty", copy.no_match || "No matches."));
+      return;
+    }
+
+    filtered.forEach((story) => {
+      const card = makeEl("article", "ledger-item");
+      const top = makeEl("div", "ledger-top");
+      top.appendChild(
+        makeEl("span", "ledger-meta", `${story.source_label} · ${story.sub_source} · ${story.time_display}`)
+      );
+      top.appendChild(
+        makeEl(
+          "span",
+          `score-pill ${(story.score || 0) >= 8.5 ? "score-hot" : "score-accent"}`,
+          story.score_display
+        )
+      );
+      card.appendChild(top);
+
+      const h3 = makeEl("h3", "ledger-title");
+      const btn = makeEl("button", "headline-trigger", story.title);
+      btn.type = "button";
+      btn.addEventListener("click", () => openStory(story.id));
+      h3.appendChild(btn);
+      card.appendChild(h3);
+
+      const summary = story.summary.length > 140 ? `${story.summary.slice(0, 139)}…` : story.summary;
+      card.appendChild(makeEl("p", "ledger-summary", summary));
+
+      const foot = makeEl("div", "ledger-foot");
+      foot.appendChild(makeEl("span", "profile-tag", story.profile_name));
+      foot.appendChild(makeEl("span", "ledger-tags", (story.tags || []).slice(0, 3).map((t) => `#${t}`).join(" ")));
+      const linksWrap = makeEl("span", "inline-links");
+      if (story.url) {
+        const orig = makeEl("a", "inline-ext-link", copy.source_link || "Source ↗");
+        orig.href = story.url;
+        orig.target = "_blank";
+        orig.rel = "noopener noreferrer";
+        linksWrap.appendChild(orig);
+      }
+      if (story.discussion_url) {
+        const disc = makeEl("a", "inline-ext-link", copy.discuss_short || "Discuss ↗");
+        disc.href = story.discussion_url;
+        disc.target = "_blank";
+        disc.rel = "noopener noreferrer";
+        linksWrap.appendChild(disc);
+      }
+      if (linksWrap.childNodes.length) foot.appendChild(linksWrap);
+      card.appendChild(foot);
+      ledgerEl.appendChild(card);
+    });
+  }
+
+  function filterByTag(tag) {
+    filterState.tag = tag;
+    renderLedger();
+    const desk = document.getElementById("archive-desk");
+    if (desk) desk.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", () => {
+      filterState.query = searchInput.value;
+      renderLedger();
+    });
+  }
+  if (sortSelect) {
+    sortSelect.addEventListener("change", () => {
+      filterState.sort = sortSelect.value;
+      renderLedger();
+    });
+  }
+  if (resetBtn) {
+    resetBtn.addEventListener("click", () => {
+      filterState.query = "";
+      filterState.profile = "all";
+      filterState.source = "all";
+      filterState.tag = "";
+      filterState.sort = "score";
+      if (searchInput) searchInput.value = "";
+      if (sortSelect) sortSelect.value = "score";
+      if (profileBar) {
+        profileBar.querySelectorAll(".filter-pill").forEach((p) => {
+          p.classList.toggle("is-active", p.getAttribute("data-filter-profile") === "all");
+        });
+      }
+      if (sourceBar) {
+        sourceBar.querySelectorAll(".filter-pill").forEach((p) => {
+          p.classList.toggle("is-active", p.getAttribute("data-filter-source") === "all");
+        });
+      }
+      renderLedger();
+    });
+  }
+
+  if (profileBar) {
+    profileBar.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-filter-profile]");
+      if (!btn) return;
+      filterState.profile = btn.getAttribute("data-filter-profile") || "all";
+      profileBar.querySelectorAll(".filter-pill").forEach((p) => p.classList.toggle("is-active", p === btn));
+      renderLedger();
+    });
+  }
+  if (sourceBar) {
+    sourceBar.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-filter-source]");
+      if (!btn) return;
+      filterState.source = btn.getAttribute("data-filter-source") || "all";
+      sourceBar.querySelectorAll(".filter-pill").forEach((p) => p.classList.toggle("is-active", p === btn));
+      renderLedger();
+    });
+  }
+
+  // Delegated clicks for story triggers and tag chips anywhere on the broadsheet
+  document.addEventListener("click", (e) => {
+    const storyTrigger = e.target.closest("[data-open-story]");
+    if (storyTrigger) {
+      openStory(storyTrigger.getAttribute("data-open-story"));
+      return;
+    }
+    const tagTrigger = e.target.closest("[data-filter-tag]");
+    if (tagTrigger) {
+      filterByTag(tagTrigger.getAttribute("data-filter-tag") || "");
+    }
+  });
+
+  // Jump-to-search button & keyboard shortcuts
+  function focusSearch() {
+    if (!searchInput) return;
+    const desk = document.getElementById("archive-desk");
+    if (desk) desk.scrollIntoView({ behavior: "smooth", block: "start" });
+    setTimeout(() => searchInput.focus(), 220);
+  }
+  const jumpSearchBtn = document.getElementById("jumpSearchBtn");
+  if (jumpSearchBtn) jumpSearchBtn.addEventListener("click", focusSearch);
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      closeDrawer();
+      if (pagerMenu) pagerMenu.hidden = true;
+      if (pagerBtn) pagerBtn.setAttribute("aria-expanded", "false");
+      return;
+    }
+    if (drawer && !drawer.hidden) {
+      if (e.key === "ArrowLeft" && currentStoryIdx > 0) openStory(items[currentStoryIdx - 1].id);
+      if (e.key === "ArrowRight" && currentStoryIdx < items.length - 1) openStory(items[currentStoryIdx + 1].id);
+      return;
+    }
+    if ((e.key === "/" || ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k")) &&
+        document.activeElement !== searchInput) {
+      e.preventDefault();
+      focusSearch();
+    }
+  });
+
+  // Floating Pager & Return-to-Front-Page Pill
+  const pagerBtn = document.getElementById("pagerBtn");
+  const pagerMenu = document.getElementById("pagerMenu");
+  const pagerActiveCode = document.getElementById("pagerActiveCode");
+  const pagerActiveLabel = document.getElementById("pagerActiveLabel");
+  const homePill = document.getElementById("homePill");
+
+  if (pagerBtn && pagerMenu) {
+    pagerBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const willOpen = pagerMenu.hidden;
+      pagerMenu.hidden = !willOpen;
+      pagerBtn.setAttribute("aria-expanded", String(willOpen));
+    });
+    document.addEventListener("click", (e) => {
+      if (!e.target.closest("#pagerWrap")) {
+        pagerMenu.hidden = true;
+        pagerBtn.setAttribute("aria-expanded", "false");
+      }
+    });
+    pagerMenu.addEventListener("click", () => {
+      pagerMenu.hidden = true;
+      pagerBtn.setAttribute("aria-expanded", "false");
+    });
+  }
+
+  const bands = Array.from(document.querySelectorAll("section[data-page-code]"));
+  function setActiveSection(code, label) {
+    if (pagerActiveCode) pagerActiveCode.textContent = code;
+    if (pagerActiveLabel) pagerActiveLabel.textContent = label;
+    document.querySelectorAll("[data-section-link]").forEach((el) => {
+      el.classList.toggle("is-current", el.getAttribute("data-section-link") === code);
+    });
+    document.querySelectorAll("[data-pager-code]").forEach((el) => {
+      el.classList.toggle("is-active", el.getAttribute("data-pager-code") === code);
+    });
+  }
+
+  if ("IntersectionObserver" in window && bands.length) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible.length) {
+          const target = visible[0].target;
+          setActiveSection(
+            target.getAttribute("data-page-code") || "A1",
+            target.getAttribute("data-page-label") || ""
+          );
+        }
+      },
+      { rootMargin: "-15% 0px -65% 0px", threshold: 0.01 }
+    );
+    bands.forEach((b) => observer.observe(b));
+  }
+
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (homePill) homePill.classList.toggle("is-visible", window.scrollY > 360);
+    },
+    { passive: true }
+  );
+})();
+
+  </script>
+</body>
+</html>
