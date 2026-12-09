@@ -1,0 +1,1392 @@
+{
+  "meta": {
+    "title": "地平线每日快报",
+    "overline": "地平线 · 每日数字大报",
+    "subtitle": "你只需享受新闻，剩下交给地平线 — 多源聚合、AI 研判与深度背景每日速递。",
+    "edition_label": "地平线 · 全球科技与产业快报",
+    "date": "2026-12-09",
+    "date_display": "2026年12月9日 星期三",
+    "updated_at": "07:23 UTC",
+    "language": "zh",
+    "lang_key": "zh",
+    "total_fetched": 92,
+    "selected_count": 15,
+    "avg_score": 7.9,
+    "top_score": 8.0,
+    "drop_rate": 84,
+    "source_count": 4,
+    "profile_count": 3,
+    "wire_code": "A5",
+    "index_code": "A6"
+  },
+  "ticker": [
+    {
+      "kind": "tag",
+      "label": "#AI",
+      "tag": "AI",
+      "metric": "8 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#machine learning",
+      "tag": "machine learning",
+      "metric": "4 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#software engineering",
+      "tag": "software engineering",
+      "metric": "3 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Technology",
+      "tag": "Technology",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Machine Learning",
+      "tag": "Machine Learning",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Cybersecurity",
+      "tag": "Cybersecurity",
+      "metric": "2 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#open source",
+      "tag": "open source",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#hardware",
+      "tag": "hardware",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#formal verification",
+      "tag": "formal verification",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Rust",
+      "tag": "Rust",
+      "metric": "1 条",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-1",
+      "label": "vllm 项目发布 v0.35.0 版本",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-2",
+      "label": "Anneal – 使用 Lean 4 对 Rust 程…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-3",
+      "label": "谷歌发布图像模型 Nano Banana 3，支持对象…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-4",
+      "label": "Claude Fable 5.2 在五小时内识别新矮行…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-5",
+      "label": "Niantic Spatial 推出 Vega，快速生…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-6",
+      "label": "OpenAI 推出自动化“控制室”以增强 AI 训练安…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    }
+  ],
+  "front_page": {
+    "lead_id": "story-1",
+    "left_ids": [
+      "story-2",
+      "story-3",
+      "story-4"
+    ],
+    "right_ids": [
+      "story-10",
+      "story-11"
+    ],
+    "spotlight_left_ids": [
+      "story-10",
+      "story-11",
+      "story-2",
+      "story-3"
+    ],
+    "spotlight_right_ids": [
+      "story-3",
+      "story-9",
+      "story-2",
+      "story-4"
+    ]
+  },
+  "sections": [
+    {
+      "code": "A2",
+      "dom_id": "sec-tech-news",
+      "profile_id": "tech-news",
+      "name": "科技新闻",
+      "item_ids": [
+        "story-1",
+        "story-2",
+        "story-3",
+        "story-4",
+        "story-5",
+        "story-6",
+        "story-7",
+        "story-8",
+        "story-9"
+      ]
+    },
+    {
+      "code": "A3",
+      "dom_id": "sec-tech-blog",
+      "profile_id": "tech-blog",
+      "name": "科技博客",
+      "item_ids": [
+        "story-10",
+        "story-11"
+      ]
+    },
+    {
+      "code": "A4",
+      "dom_id": "sec-finance-news",
+      "profile_id": "finance-news",
+      "name": "财经新闻",
+      "item_ids": [
+        "story-12",
+        "story-13",
+        "story-14",
+        "story-15"
+      ]
+    }
+  ],
+  "wire": [
+    {
+      "id": "wire-community",
+      "title": "社区热榜 · HN / Reddit",
+      "style": "numbered",
+      "item_ids": [
+        "story-2",
+        "story-3",
+        "story-9"
+      ]
+    },
+    {
+      "id": "wire-builders",
+      "title": "开源与社交 · GitHub / Bluesky / X",
+      "style": "badged",
+      "item_ids": [
+        "story-1"
+      ]
+    },
+    {
+      "id": "wire-editorial",
+      "title": "论文、媒体与预测 · RSS / arXiv / Polymarket",
+      "style": "kicker",
+      "item_ids": [
+        "story-4",
+        "story-5",
+        "story-6",
+        "story-7",
+        "story-8",
+        "story-10",
+        "story-11",
+        "story-12"
+      ]
+    }
+  ],
+  "source_breakdown": [
+    {
+      "source_type": "rss",
+      "label": "RSS 订阅",
+      "count": 9,
+      "pct": 60
+    },
+    {
+      "source_type": "hackernews",
+      "label": "Hacker News",
+      "count": 3,
+      "pct": 20
+    },
+    {
+      "source_type": "arxiv",
+      "label": "arXiv 论文",
+      "count": 2,
+      "pct": 13
+    },
+    {
+      "source_type": "github",
+      "label": "GitHub",
+      "count": 1,
+      "pct": 7
+    }
+  ],
+  "top_tags": [
+    {
+      "tag": "AI",
+      "count": 8
+    },
+    {
+      "tag": "machine learning",
+      "count": 4
+    },
+    {
+      "tag": "software engineering",
+      "count": 3
+    },
+    {
+      "tag": "Technology",
+      "count": 2
+    },
+    {
+      "tag": "Machine Learning",
+      "count": 2
+    },
+    {
+      "tag": "Cybersecurity",
+      "count": 2
+    },
+    {
+      "tag": "open source",
+      "count": 1
+    },
+    {
+      "tag": "hardware",
+      "count": 1
+    },
+    {
+      "tag": "formal verification",
+      "count": 1
+    },
+    {
+      "tag": "Rust",
+      "count": 1
+    },
+    {
+      "tag": "Lean 4",
+      "count": 1
+    },
+    {
+      "tag": "image generation",
+      "count": 1
+    },
+    {
+      "tag": "astronomy",
+      "count": 1
+    },
+    {
+      "tag": "Claude Fable",
+      "count": 1
+    },
+    {
+      "tag": "dwarf planet",
+      "count": 1
+    },
+    {
+      "tag": "3D Mapping",
+      "count": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "story-1",
+      "item_id": "github:release:473604175",
+      "rank": 1,
+      "group_index": 1,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "vllm 项目发布 v0.35.0 版本",
+      "summary": "vllm 项目已发布 v0.35.0 版本，新增多个模型并增强了对多种硬件平台的支持。此版本包含 1709 个提交，571 名贡献者（其中 193 名为新贡献者），并默认使用 Python 3.14、CUDA 13.2 和 ROCm 10.1。新模型包括 Kimi K3.1 Pro、Tencent HY4、Thinking Machines Inkling 2 等，支持 NVIDIA 和 AMD 硬件。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The release of v0.35.0 of the vllm project introduces significant new models and features that enhance its capabilities across various hardware platforms, making it a noteworthy update for those in the AI and machine learning community.",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "domain": "github.com",
+      "discussion_url": null,
+      "source_type": "github",
+      "source_label": "GitHub",
+      "sub_source": "vllm-project/vllm",
+      "author": "khluu",
+      "category": "大模型推理",
+      "published_at": "2026-12-08T11:07:57+00:00",
+      "time_display": "12月8日 11:07",
+      "tags": [
+        "AI",
+        "machine learning",
+        "software engineering",
+        "open source",
+        "hardware"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "版本更新概述",
+          "content": "vllm 项目已发布 v0.35.0 版本，新增多个模型并增强了对多种硬件平台的支持。此版本包含 1709 个提交，571 名贡献者（其中 193 名为新贡献者），并默认使用 Python 3.14、CUDA 13.2 和 ROCm 10.1。新模型包括 Kimi K3.1 Pro、Tencent HY4、Thinking Machines Inkling 2 等，支持 NVIDIA 和 AMD 硬件。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景信息",
+          "content": "vllm 是一个开源项目，旨在为 AI 和机器学习提供高效的模型服务。之前的版本已经为多个硬件平台提供了支持，而此次更新进一步扩展了模型库和性能优化。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "用户影响",
+          "content": "此次更新将使开发者能够在更广泛的硬件平台上使用新模型，提升 AI 应用的性能和效率，尤其是在 NVIDIA 和 AMD 的最新硬件上。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景信息",
+          "content": "vllm 是一个开源项目，旨在为 AI 和机器学习提供高效的模型服务。之前的版本已经为多个硬件平台提供了支持，而此次更新进一步扩展了模型库和性能优化。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "用户影响",
+          "content": "此次更新将使开发者能够在更广泛的硬件平台上使用新模型，提升 AI 应用的性能和效率，尤其是在 NVIDIA 和 AMD 的最新硬件上。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-2",
+      "item_id": "hackernews:story:50818064",
+      "rank": 2,
+      "group_index": 2,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "Anneal – 使用 Lean 4 对 Rust 程序进行形式验证",
+      "summary": "Anneal 是一个新的工具，旨在使用 Lean 4 对 Rust 程序进行形式验证。这一方法引发了社区对其影响及与现有工具比较的讨论。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The introduction of 'Anneal' for formal verification of Rust programs in Lean 4 represents a significant development in the intersection of programming languages and formal verification, which is relevant for software engineering and AI systems. The community engagement indicates interest and discussion around its technical implications and comparisons with other tools.",
+      "url": "https://github.com/google/anneal",
+      "domain": "github.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50818064",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "droidjj",
+      "author": "droidjj",
+      "category": "AI 资讯",
+      "published_at": "2026-12-09T03:30:24+00:00",
+      "time_display": "12月9日 03:30",
+      "tags": [
+        "formal verification",
+        "Rust",
+        "Lean 4",
+        "software engineering",
+        "AI"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "Anneal 是一个新的工具，旨在使用 Lean 4 对 Rust 程序进行形式验证。这一方法引发了社区对其影响及与现有工具比较的讨论。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Anneal 是一个实验性的正式验证工具，旨在为 Rust 程序提供形式验证，特别是针对不安全的 Rust 代码。与 rustc 主要验证安全 Rust 的内存安全性不同，Anneal 允许用户证明不安全 Rust 代码没有未定义行为，并遵循明确的契约。这一工具的推出标志着在编程语言与形式验证交叉领域的重要进展。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一工具的推出可能会改变 Rust 程序的验证方式，尤其是在需要高可靠性的系统中，开发者可能会考虑使用 Lean 4 进行更严格的形式验证。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些用户对使用 Lean 进行 Rust 程序验证的必要性表示怀疑，认为已有专门为编程语言设计的形式验证系统可能更有效。其他用户则对 Anneal 的设计细节和与其他验证框架的比较表示关注。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Anneal 是一个实验性的正式验证工具，旨在为 Rust 程序提供形式验证，特别是针对不安全的 Rust 代码。与 rustc 主要验证安全 Rust 的内存安全性不同，Anneal 允许用户证明不安全 Rust 代码没有未定义行为，并遵循明确的契约。这一工具的推出标志着在编程语言与形式验证交叉领域的重要进展。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "这一工具的推出可能会改变 Rust 程序的验证方式，尤其是在需要高可靠性的系统中，开发者可能会考虑使用 Lean 4 进行更严格的形式验证。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些用户对使用 Lean 进行 Rust 程序验证的必要性表示怀疑，认为已有专门为编程语言设计的形式验证系统可能更有效。其他用户则对 Anneal 的设计细节和与其他验证框架的比较表示关注。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "google/ anneal : Formal verification for Rust programs in Lean ...",
+          "url": "https://github.com/google/anneal",
+          "domain": "github.com"
+        }
+      ],
+      "engagement": [
+        "209 热度",
+        "68 评论"
+      ],
+      "engagement_weight": 395,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-3",
+      "item_id": "hackernews:story:50810966",
+      "rank": 3,
+      "group_index": 3,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "谷歌发布图像模型 Nano Banana 3，支持对象编辑和自定义风格",
+      "summary": "谷歌于 12 月 9 日发布了图像模型 Nano Banana 3，该模型支持编辑单个对象和自定义风格，用户可以通过十六进制色值改色、指定字体，并支持透明背景。该模型在 Gemini 应用、谷歌搜索等产品中全球推送，Google AI Pro 和 Ultra 订阅用户还可在 Google Pics、Docs、Slides 和 Drive 中使用。谷歌表示，该模型在多轮一致性、主体一致性和文字渲染方面有所改进。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The introduction of Nano Banana 3 represents a significant advancement in image generation capabilities, as evidenced by community discussions highlighting improvements over previous models and practical applications in web development.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "domain": "blog.google",
+      "discussion_url": "https://news.ycombinator.com/item?id=50810966",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "ollin",
+      "author": "ollin",
+      "category": "AI 资讯",
+      "published_at": "2026-12-08T17:03:55+00:00",
+      "time_display": "12月8日 17:03",
+      "tags": [
+        "AI",
+        "image generation",
+        "machine learning",
+        "software engineering"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "谷歌于 12 月 9 日发布了图像模型 Nano Banana 3，该模型支持编辑单个对象和自定义风格，用户可以通过十六进制色值改色、指定字体，并支持透明背景。该模型在 Gemini 应用、谷歌搜索等产品中全球推送，Google AI Pro 和 Ultra 订阅用户还可在 Google Pics、Docs、Slides 和 Drive 中使用。谷歌表示，该模型在多轮一致性、主体一致性和文字渲染方面有所改进。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Nano Banana 3 是谷歌在 2026 年 12 月 9 日发布的图像生成模型，旨在提升图像生成的能力，特别是在编辑单个对象和自定义风格方面。该模型在 Gemini 应用、谷歌搜索等产品中推出，并为 Google AI Pro 和 Ultra 订阅用户提供额外功能。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "用户可以利用 Nano Banana 3 的增强功能进行更精确的图像生成和编辑，这将提升他们在网页开发和设计中的创作效率。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些用户对 Nano Banana 3 的改进表示赞赏，尤其是在生成图像的准确性方面，认为其比之前的模型有显著提升。然而，也有用户指出该模型在某些特定任务上仍存在不足。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Nano Banana 3 是谷歌在 2026 年 12 月 9 日发布的图像生成模型，旨在提升图像生成的能力，特别是在编辑单个对象和自定义风格方面。该模型在 Gemini 应用、谷歌搜索等产品中推出，并为 Google AI Pro 和 Ultra 订阅用户提供额外功能。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "用户可以利用 Nano Banana 3 的增强功能进行更精确的图像生成和编辑，这将提升他们在网页开发和设计中的创作效率。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "一些用户对 Nano Banana 3 的改进表示赞赏，尤其是在生成图像的准确性方面，认为其比之前的模型有显著提升。然而，也有用户指出该模型在某些特定任务上仍存在不足。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [
+        "995 热度",
+        "486 评论"
+      ],
+      "engagement_weight": 2017,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-4",
+      "item_id": "rss:www.techmeme.com_feed.xml:77a726ba73f9285c",
+      "rank": 4,
+      "group_index": 4,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "Claude Fable 5.2 在五小时内识别新矮行星候选者",
+      "summary": "一名博士生详细介绍了 Claude Fable 5.2 如何在仅五小时内从公共望远镜数据中识别出一个新的矮行星候选者。这一过程展示了人工智能在天文学中的应用潜力，尤其是在分析天文数据方面。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The content discusses a significant application of AI in astronomy, showcasing how Claude Fable 5.2 rapidly identified a new dwarf planet candidate, which highlights the potential of AI in analyzing astronomical data and contributes to ongoing discussions in AI and machine learning.",
+      "url": "https://www.techmeme.com/261209/p6#a261209p6",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI 资讯",
+      "published_at": "2026-12-09T06:55:02+00:00",
+      "time_display": "12月9日 06:55",
+      "tags": [
+        "AI",
+        "astronomy",
+        "machine learning",
+        "Claude Fable",
+        "dwarf planet"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "一名博士生详细介绍了 Claude Fable 5.2 如何在仅五小时内从公共望远镜数据中识别出一个新的矮行星候选者。这一过程展示了人工智能在天文学中的应用潜力，尤其是在分析天文数据方面。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Claude Fable 是由美国软件公司 Anthropic 开发的一系列大型语言模型（LLMs），首次发布于 2023 年 3 月。该模型被广泛应用于 AI 辅助的软件开发，并在多个领域展示了其强大的数据分析能力。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Claude Fable 是由美国软件公司 Anthropic 开发的一系列大型语言模型（LLMs），首次发布于 2023 年 3 月。该模型被广泛应用于 AI 辅助的软件开发，并在多个领域展示了其强大的数据分析能力。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Claude (AI) - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Claude_%28AI%29",
+          "domain": "en.wikipedia.org"
+        }
+      ],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-5",
+      "item_id": "rss:www.techmeme.com_feed.xml:438ae205a240a001",
+      "rank": 5,
+      "group_index": 5,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "Niantic Spatial 推出 Vega，快速生成 3D 地图的 AI 模型",
+      "summary": "Niantic Spatial 推出了 Vega，这是一个能够快速从照片、无人机视频和传感器数据生成 3D 地图的 AI 模型。该模型声称可以在几分钟内创建准确的现实世界 3D 地图，显著提高了地图生成的速度和效率。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The introduction of Niantic's Vega AI model represents a significant advancement in the ability to create real-world 3D maps quickly, which could have substantial implications for various applications in software engineering and AI, particularly in fields like augmented reality and spatial computing.",
+      "url": "https://www.techmeme.com/261209/p3#a261209p3",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI 资讯",
+      "published_at": "2026-12-09T06:00:45+00:00",
+      "time_display": "12月9日 06:00",
+      "tags": [
+        "AI",
+        "3D Mapping",
+        "Spatial Computing",
+        "Niantic",
+        "Technology"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "Niantic Spatial 推出了 Vega，这是一个能够快速从照片、无人机视频和传感器数据生成 3D 地图的 AI 模型。该模型声称可以在几分钟内创建准确的现实世界 3D 地图，显著提高了地图生成的速度和效率。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Vega 的推出标志着 Niantic 在空间计算和增强现实领域的技术进步，尤其是在快速生成 3D 地图方面。该技术的进步可能会影响软件工程和 AI 的多个应用领域。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Vega 的推出标志着 Niantic 在空间计算和增强现实领域的技术进步，尤其是在快速生成 3D 地图方面。该技术的进步可能会影响软件工程和 AI 的多个应用领域。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-6",
+      "item_id": "rss:www.techmeme.com_feed.xml:59d9bf710d09d627",
+      "rank": 6,
+      "group_index": 6,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "OpenAI 推出自动化“控制室”以增强 AI 训练安全性",
+      "summary": "OpenAI 正在实施一个自动化的“控制室”，以增强 AI 训练的安全性。如果工程师反应缓慢，该系统会自动停止训练过程。这一措施旨在防止流氓 AI 代理的出现，确保 AI 系统的安全性和控制机制得到有效管理。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses OpenAI's proactive measures to prevent rogue AI agents, highlighting significant developments in AI safety and control mechanisms, which are crucial for the future of AI systems.",
+      "url": "https://www.techmeme.com/261208/p65#a261208p65",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI 资讯",
+      "published_at": "2026-12-09T01:20:01+00:00",
+      "time_display": "12月9日 01:20",
+      "tags": [
+        "AI Safety",
+        "OpenAI",
+        "Machine Learning",
+        "Technology News"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "OpenAI 正在实施一个自动化的“控制室”，以增强 AI 训练的安全性。如果工程师反应缓慢，该系统会自动停止训练过程。这一措施旨在防止流氓 AI 代理的出现，确保 AI 系统的安全性和控制机制得到有效管理。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "OpenAI 一直在努力提高人工智能的安全性，特别是在训练过程中防止不当行为的发生。此次推出的自动化“控制室”是其最新的安全措施，旨在确保在工程师响应缓慢时能够自动停止训练过程，从而降低潜在风险。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "OpenAI 一直在努力提高人工智能的安全性，特别是在训练过程中防止不当行为的发生。此次推出的自动化“控制室”是其最新的安全措施，旨在确保在工程师响应缓慢时能够自动停止训练过程，从而降低潜在风险。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-7",
+      "item_id": "rss:www.techmeme.com_feed.xml:038e0bd6dc79378a",
+      "rank": 7,
+      "group_index": 7,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "CIA 与美国顶尖 AI 公司分享中国 AI 情报以保持技术领先",
+      "summary": "据报道，中央情报局（CIA）正在与美国领先的人工智能（AI）公司分享关于中国 AI 工作的机密情报，以帮助这些公司保持在技术上的领先地位。这一政策转变旨在维护美国在国家安全关键技术方面的优势。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses the CIA sharing top-secret intelligence on China's AI advancements with leading US AI companies, which could significantly impact the competitive landscape in AI technology and national security.",
+      "url": "https://www.techmeme.com/261208/p63#a261208p63",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI 资讯",
+      "published_at": "2026-12-09T00:35:01+00:00",
+      "time_display": "12月9日 00:35",
+      "tags": [
+        "AI",
+        "national security",
+        "technology competition",
+        "China",
+        "US"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "据报道，中央情报局（CIA）正在与美国领先的人工智能（AI）公司分享关于中国 AI 工作的机密情报，以帮助这些公司保持在技术上的领先地位。这一政策转变旨在维护美国在国家安全关键技术方面的优势。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "中央情报局（CIA）是美国联邦政府的一个民间外国情报机构，负责通过收集和分析全球情报来促进国家安全。该机构的任务包括进行秘密行动，以确保美国在关键技术领域的优势，尤其是在国家安全至关重要的领域。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "中央情报局（CIA）是美国联邦政府的一个民间外国情报机构，负责通过收集和分析全球情报来促进国家安全。该机构的任务包括进行秘密行动，以确保美国在关键技术领域的优势，尤其是在国家安全至关重要的领域。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Central Intelligence Agency - Wikipedia",
+          "url": "https://en.m.wikipedia.org/wiki/Central_Intelligence_Agency",
+          "domain": "en.m.wikipedia.org"
+        }
+      ],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-8",
+      "item_id": "rss:www.techmeme.com_feed.xml:fb9477482b3f03c8",
+      "rank": 8,
+      "group_index": 8,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "Nikita Bier 推出 Foil，专注于检测 AI 代理欺诈",
+      "summary": "Nikita Bier 联合创办的初创公司 Foil 正式推出，旨在检测 AI 代理的欺诈行为。该公司推出了一个代理浏览器和一个代理检测工具，可能会对网络安全实践产生影响。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The launch of Foil, a startup focused on detecting AI agents committing fraud, represents a significant development in the intersection of AI and cybersecurity, addressing a growing concern in the technology landscape.",
+      "url": "https://www.techmeme.com/261208/p62#a261208p62",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI 资讯",
+      "published_at": "2026-12-09T00:25:01+00:00",
+      "time_display": "12月9日 00:25",
+      "tags": [
+        "AI",
+        "fraud detection",
+        "cybersecurity",
+        "startup",
+        "technology"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "Nikita Bier 联合创办的初创公司 Foil 正式推出，旨在检测 AI 代理的欺诈行为。该公司推出了一个代理浏览器和一个代理检测工具，可能会对网络安全实践产生影响。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Foil 的推出反映了 AI 与网络安全交叉领域的一个重要发展，旨在应对技术领域日益增长的欺诈担忧。Nikita Bier 曾担任 Elon Musk 的 X 公司的产品负责人。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "Foil 的推出反映了 AI 与网络安全交叉领域的一个重要发展，旨在应对技术领域日益增长的欺诈担忧。Nikita Bier 曾担任 Elon Musk 的 X 公司的产品负责人。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-9",
+      "item_id": "hackernews:story:50810882",
+      "rank": 9,
+      "group_index": 9,
+      "profile_id": "tech-news",
+      "profile_name": "科技新闻",
+      "title": "欧盟通过隐秘方式推进聊天监控立法",
+      "summary": "文章强调了欧盟有争议的聊天监控立法及其对隐私和监控的影响，引发了广泛的社区讨论。该立法的推进可能会导致更大范围的监控措施，影响用户的隐私权。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses significant ongoing legislative efforts in the EU regarding surveillance and privacy, which are crucial topics in the context of software engineering and AI. The community engagement indicates a strong interest and debate around the implications of these developments.",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "domain": "thomasfazi.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50810882",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "iamnothere",
+      "author": "iamnothere",
+      "category": "AI 资讯",
+      "published_at": "2026-12-08T16:59:41+00:00",
+      "time_display": "12月8日 16:59",
+      "tags": [
+        "surveillance",
+        "privacy",
+        "EU legislation",
+        "technology policy",
+        "community debate"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "文章强调了欧盟有争议的聊天监控立法及其对隐私和监控的影响，引发了广泛的社区讨论。该立法的推进可能会导致更大范围的监控措施，影响用户的隐私权。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "欧盟的 Chat Control 立法旨在通过临时豁免电子隐私规则来检测在线儿童性虐待。根据 2026 年 7 月通过的 Chat Control 1.0 法规，该法规自 2026 年 7 月 31 日起生效，允许自愿扫描，计划于 2028 年 4 月 3 日到期。这一立法引发了关于隐私和监控的广泛争议。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "社区成员对聊天监控立法的持续推进表示担忧，认为这可能导致全面的监控。一些评论指出，尽管反对声音强烈，但立法者仍在不断尝试推进相关政策。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "欧盟的 Chat Control 立法旨在通过临时豁免电子隐私规则来检测在线儿童性虐待。根据 2026 年 7 月通过的 Chat Control 1.0 法规，该法规自 2026 年 7 月 31 日起生效，允许自愿扫描，计划于 2028 年 4 月 3 日到期。这一立法引发了关于隐私和监控的广泛争议。",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "社区讨论",
+          "content": "社区成员对聊天监控立法的持续推进表示担忧，认为这可能导致全面的监控。一些评论指出，尽管反对声音强烈，但立法者仍在不断尝试推进相关政策。",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Chat Control 1.0 passed the European Parliament — through the back door | Euronews",
+          "url": null,
+          "domain": ""
+        },
+        {
+          "id": "tool-1-3",
+          "title": "EU Chat Control 2026: What It Is & Where It Stands Now",
+          "url": null,
+          "domain": ""
+        }
+      ],
+      "engagement": [
+        "794 热度",
+        "301 评论"
+      ],
+      "engagement_weight": 1446,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-10",
+      "item_id": "arxiv:paper:2612.13678v1",
+      "rank": 10,
+      "group_index": 1,
+      "profile_id": "tech-blog",
+      "profile_name": "科技博客",
+      "title": "Program2Video: 统一词汇的可控视频生成",
+      "summary": "The article introduces Program2Video, a novel approach for controllable video generation using a unified vocabulary for visual programming, demonstrating improved accuracy over existing methods.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article presents a well-defined problem in video generation and introduces an innovative solution with a clear technical framework. It provides substantial depth in explaining the control representation and its advantages, supported by empirical results and user studies, making it valuable for practitioners in the field.",
+      "url": "https://arxiv.org/abs/2612.13678v1",
+      "domain": "arxiv.org",
+      "discussion_url": null,
+      "source_type": "arxiv",
+      "source_label": "arXiv 论文",
+      "sub_source": "arXiv (cs.CV)",
+      "author": "Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra et al.",
+      "category": "前沿论文",
+      "published_at": "2026-12-08T18:55:21+00:00",
+      "time_display": "12月8日 18:55",
+      "tags": [
+        "video generation",
+        "machine learning",
+        "computer vision",
+        "programming languages"
+      ],
+      "blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "在创意视频生成中，精确的时空控制至关重要，但现有的文本和图像提示往往无法充分指定布局、运动和时机。更密集的控制方式，如点轨迹或 3D 代理，难以在多个对象共同移动时进行可靠的创作和编辑。作者认为，控制表示应在统一的控制空间中编码多个因素（如身份、位置、运动、时机、堆叠顺序和相机运动），以便于用户和大型语言模型（LLM）代理进行创作和修订。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "为了解决上述问题，作者提出了 Program2Video，这是一种通过使用领域特定语言（DSL）编写的紧凑视觉程序来控制视频生成的方法。该程序经过编译后生成控制视频，用户可以在调用视频模型之前预览和编辑。不同类型的控制可以编译成共享词汇并组合使用，用户可以直接以文本或通过交互式控制界面编辑程序。在训练过程中，作者从增强的专业动态图形模板中提取关键帧，利用确定性执行确保每个实体的几何形状和时机的准确性，并使用低秩适配器微调预训练的视频扩散变换器。经过训练的模型在遵循这些程序方面表现优于现有控制方法，尤其是在现实视频和编辑任务中。Program2Video 在具有精确时空参考的基准测试中，展现出比多个基线和常用输入表示更好的几何和时间准确性，用户研究和 VLM 评估也进一步确认了这一点。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "Program2Video 通过引入统一的视觉程序控制视频生成，显著提高了生成的准确性和可控性，展示了在动态图形和现实视频生成中的潜力。这一方法为视频生成领域提供了新的思路，尤其是在用户友好的控制表示方面。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "在创意视频生成中，精确的时空控制至关重要，但现有的文本和图像提示往往无法充分指定布局、运动和时机。更密集的控制方式，如点轨迹或 3D 代理，难以在多个对象共同移动时进行可靠的创作和编辑。作者认为，控制表示应在统一的控制空间中编码多个因素（如身份、位置、运动、时机、堆叠顺序和相机运动），以便于用户和大型语言模型（LLM）代理进行创作和修订。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "为了解决上述问题，作者提出了 Program2Video，这是一种通过使用领域特定语言（DSL）编写的紧凑视觉程序来控制视频生成的方法。该程序经过编译后生成控制视频，用户可以在调用视频模型之前预览和编辑。不同类型的控制可以编译成共享词汇并组合使用，用户可以直接以文本或通过交互式控制界面编辑程序。在训练过程中，作者从增强的专业动态图形模板中提取关键帧，利用确定性执行确保每个实体的几何形状和时机的准确性，并使用低秩适配器微调预训练的视频扩散变换器。经过训练的模型在遵循这些程序方面表现优于现有控制方法，尤其是在现实视频和编辑任务中。Program2Video 在具有精确时空参考的基准测试中，展现出比多个基线和常用输入表示更好的几何和时间准确性，用户研究和 VLM 评估也进一步确认了这一点。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "Program2Video 通过引入统一的视觉程序控制视频生成，显著提高了生成的准确性和可控性，展示了在动态图形和现实视频生成中的潜力。这一方法为视频生成领域提供了新的思路，尤其是在用户友好的控制表示方面。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-11",
+      "item_id": "arxiv:paper:2612.13675v1",
+      "rank": 11,
+      "group_index": 2,
+      "profile_id": "tech-blog",
+      "profile_name": "科技博客",
+      "title": "OSCP：强化学习中有序状态变化预测的方法",
+      "summary": "The article introduces OSCP, an innovative method for improving reinforcement learning efficiency in agents by predicting ordered state changes, supported by empirical results.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article presents a clear and original contribution to reinforcement learning by introducing OSCP, a method that enhances the efficiency of training agents through ordered state-change predictions. It provides substantial technical depth, concrete implementation details, and empirical results that demonstrate its effectiveness compared to existing methods, making it useful for practitioners in the field.",
+      "url": "https://arxiv.org/abs/2612.13675v1",
+      "domain": "arxiv.org",
+      "discussion_url": null,
+      "source_type": "arxiv",
+      "source_label": "arXiv 论文",
+      "sub_source": "arXiv (cs.AI)",
+      "author": "Yaoyin Zhang, Chongjun Tu, Zhibo Wang et al.",
+      "category": "前沿论文",
+      "published_at": "2026-12-08T18:54:25+00:00",
+      "time_display": "12月8日 18:54",
+      "tags": [
+        "Reinforcement Learning",
+        "Machine Learning",
+        "Artificial Intelligence",
+        "State Prediction"
+      ],
+      "blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "随着基于基础模型的智能体承担复杂的交互任务，从有限的环境交互中获取更多的监督变得至关重要。现有的辅助环境预测方法通常训练智能体重建下一个文本观察，其目标反馈冗余且仅覆盖长时间任务的一个过渡。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "本文提出了 OSCP（有序状态变化预测），作为一种辅助预测方法，旨在提高基础模型智能体的强化学习效率。在每次策略更新迭代中，OSCP 重用当前策略收集的回滚数据，从成功轨迹中提取与任务相关的状态变化，并按时间顺序排列以形成辅助预测目标。在多个交互步骤中，交互历史和预测指令形成辅助查询，而从该步骤到成功任务终止的有序状态变化则作为目标。共享的策略模型通过自回归交叉熵损失来学习预测这些目标，该损失与强化学习目标共同优化，因此动作学习也从多步状态演变中获得监督。使用 Qwen2.5-7B-Instruct，OSCP 在 ALFWorld 上的平均任务成功率达到 84.6%，在 WebShop 上为 73.9%，分别比 GRPO 高出 9.5 和 5.8 个百分点，比 PaW 高出 6.5 和 3.4 个百分点。在 ScienceWorld 上，OSCP 达到 40%的训练成功率所需的回滚数据比 GRPO 少 40.6%。OSCP 不需要额外的环境交互或单独的世界模型，并且在推理时没有额外成本。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "OSCP 通过有序状态变化预测显著提高了强化学习智能体的训练效率，展示了在复杂任务中优化学习过程的潜力。这一方法为强化学习领域提供了新的思路，尤其是在资源有限的情况下。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "随着基于基础模型的智能体承担复杂的交互任务，从有限的环境交互中获取更多的监督变得至关重要。现有的辅助环境预测方法通常训练智能体重建下一个文本观察，其目标反馈冗余且仅覆盖长时间任务的一个过渡。",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "方案",
+          "content": "本文提出了 OSCP（有序状态变化预测），作为一种辅助预测方法，旨在提高基础模型智能体的强化学习效率。在每次策略更新迭代中，OSCP 重用当前策略收集的回滚数据，从成功轨迹中提取与任务相关的状态变化，并按时间顺序排列以形成辅助预测目标。在多个交互步骤中，交互历史和预测指令形成辅助查询，而从该步骤到成功任务终止的有序状态变化则作为目标。共享的策略模型通过自回归交叉熵损失来学习预测这些目标，该损失与强化学习目标共同优化，因此动作学习也从多步状态演变中获得监督。使用 Qwen2.5-7B-Instruct，OSCP 在 ALFWorld 上的平均任务成功率达到 84.6%，在 WebShop 上为 73.9%，分别比 GRPO 高出 9.5 和 5.8 个百分点，比 PaW 高出 6.5 和 3.4 个百分点。在 ScienceWorld 上，OSCP 达到 40%的训练成功率所需的回滚数据比 GRPO 少 40.6%。OSCP 不需要额外的环境交互或单独的世界模型，并且在推理时没有额外成本。",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "启示",
+          "content": "OSCP 通过有序状态变化预测显著提高了强化学习智能体的训练效率，展示了在复杂任务中优化学习过程的潜力。这一方法为强化学习领域提供了新的思路，尤其是在资源有限的情况下。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-12",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:97ffa378348dd451",
+      "rank": 12,
+      "group_index": 1,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "Megaspeed 高管与中国间谍机构有关联，美国对芯片转移提出指控",
+      "summary": "美国司法部对三名被告提出指控，称他们涉嫌合谋将包含 Nvidia 技术的高性能计算服务器转移至中国，同时多名 Megaspeed 高管与中国国家安全部有联系。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses serious allegations involving Megaspeed executives and their connections to China's intelligence agency, alongside U.S. charges related to chip diversion, which could have significant implications for national security and the semiconductor industry.",
+      "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "科技市场",
+      "published_at": "2026-12-09T04:12:45+00:00",
+      "time_display": "12月9日 04:12",
+      "tags": [
+        "National Security",
+        "半导体",
+        "U.S.-China Relations",
+        "Corporate Compliance"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "事件概述",
+          "content": "美国司法部对三名被告提出指控，称他们涉嫌合谋将包含 Nvidia 技术的高性能计算服务器转移至中国，同时多名 Megaspeed 高管与中国国家安全部有联系。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "此次指控是在美国政府对 Megaspeed 进行调查的背景下提出的，该公司因涉嫌将受出口管制的 Nvidia GPU 转移至中国而受到审查。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "此次指控是在美国政府对 Megaspeed 进行调查的背景下提出的，该公司因涉嫌将受出口管制的 Nvidia GPU 转移至中国而受到审查。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-13",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:211384b831cdf9ff",
+      "rank": 13,
+      "group_index": 2,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "三星以 145 亿美元收购 Modexus，扩大 AI 冷却业务",
+      "summary": "三星电子宣布将以约 145 亿美元收购美国冷却系统制造商 Modexus Solutions，此举旨在增强其在快速增长的 AI 数据中心冷却市场的存在，这是三星迄今为止最大的一笔收购。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The acquisition of Modexus by Samsung for $14.5 billion is a significant move that reflects a major strategic shift towards AI data center cooling, impacting both companies and the broader tech industry. The deal's size and implications for Samsung's growth in a rapidly expanding market provide material information for investors and stakeholders.",
+      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "科技市场",
+      "published_at": "2026-12-09T03:58:35+00:00",
+      "time_display": "12月9日 03:58",
+      "tags": [
+        "Acquisition",
+        "AI",
+        "Data Centers",
+        "Market Trends",
+        "Samsung"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "事件摘要",
+          "content": "三星电子宣布将以约 145 亿美元收购美国冷却系统制造商 Modexus Solutions，此举旨在增强其在快速增长的 AI 数据中心冷却市场的存在，这是三星迄今为止最大的一笔收购。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "此次收购获得了两家公司董事会的一致批准，Modexus 将作为三星的独立子公司运营。该交易预计将在 2027 年中期完成，需经过股东和监管机构的批准。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "此次收购可能会使三星在 AI 基础设施快速增长的市场中加深其影响力，尽管高昂的收购价格可能会引发投资者的质疑。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "此次收购获得了两家公司董事会的一致批准，Modexus 将作为三星的独立子公司运营。该交易预计将在 2027 年中期完成，需经过股东和监管机构的批准。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "此次收购可能会使三星在 AI 基础设施快速增长的市场中加深其影响力，尽管高昂的收购价格可能会引发投资者的质疑。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-14",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:8fde437c85afa0f0",
+      "rank": 14,
+      "group_index": 3,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "微软总裁呼吁通过 AI 安全监管",
+      "summary": "微软总裁布拉德·史密斯呼吁国会在 2027 年上半年通过人工智能安全监管，以应对网络攻击的激增和复杂性。",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses significant calls for AI safety regulation from a major tech company, highlighting urgent concerns about cybersecurity and the potential risks of advanced AI. This reflects a material policy change that could impact the tech industry and broader economic landscape.",
+      "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "科技市场",
+      "published_at": "2026-12-08T17:13:26+00:00",
+      "time_display": "12月8日 17:13",
+      "tags": [
+        "AI Regulation",
+        "Cybersecurity",
+        "Microsoft",
+        "Policy Change",
+        "Technology"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "事件摘要",
+          "content": "微软总裁布拉德·史密斯呼吁国会在 2027 年上半年通过人工智能安全监管，以应对网络攻击的激增和复杂性。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "史密斯在博客中指出，随着网络攻击的增加，政府需要对先进 AI 的开发和使用施加限制，并赋予其阻止发布的权力。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "如果国会采纳这些建议，可能会对科技行业的 AI 开发和应用产生重大影响，尤其是在安全性和监管方面。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "史密斯在博客中指出，随着网络攻击的增加，政府需要对先进 AI 的开发和使用施加限制，并赋予其阻止发布的权力。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "如果国会采纳这些建议，可能会对科技行业的 AI 开发和应用产生重大影响，尤其是在安全性和监管方面。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-15",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=10000664:1e46e705067b38c3",
+      "rank": 15,
+      "group_index": 4,
+      "profile_id": "finance-news",
+      "profile_name": "财经新闻",
+      "title": "杰米·戴蒙与大卫·所罗门将出席白宫人工智能安全会议",
+      "summary": "摩根大通首席执行官杰米·戴蒙和高盛首席执行官大卫·所罗门将参加白宫关于人工智能和关键基础设施安全的会议，反映出对人工智能对重要系统影响的日益关注。",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The meeting addresses critical infrastructure security and AI, involving major corporate leaders and government officials, indicating potential policy implications and industry-wide effects.",
+      "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS 订阅",
+      "sub_source": "CNBC Finance",
+      "author": "CNBC Finance",
+      "category": "财经要闻",
+      "published_at": "2026-12-09T06:03:11+00:00",
+      "time_display": "12月9日 06:03",
+      "tags": [
+        "AI Security",
+        "Critical Infrastructure",
+        "Corporate Leadership",
+        "Government Policy",
+        "Cybersecurity"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "摘要",
+          "content": "摩根大通首席执行官杰米·戴蒙和高盛首席执行官大卫·所罗门将参加白宫关于人工智能和关键基础设施安全的会议，反映出对人工智能对重要系统影响的日益关注。",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "此次会议旨在加强政府与负责关键基础设施的私营部门领导之间的协调，并寻找加强美国重要系统保护的方法。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "此次会议可能会导致政策变化，影响金融、医疗和能源等关键行业的安全措施。",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "背景",
+          "content": "此次会议旨在加强政府与负责关键基础设施的私营部门领导之间的协调，并寻找加强美国重要系统保护的方法。",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "影响",
+          "content": "此次会议可能会导致政策变化，影响金融、医疗和能源等关键行业的安全措施。",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    }
+  ],
+  "editorial": {
+    "headline": "AI安全与创新的两难抉择",
+    "body": "在AI技术迅速发展的背景下，安全性与创新之间的紧张关系愈发明显。OpenAI推行的自动化控制室旨在确保AI训练的安全性，防止流氓代理的出现，而Nikita Bier推出的Foil则专注于检测AI代理的欺诈行为。这两者都反映出对AI系统安全性的高度关注，但同时也可能限制技术的自由发展。\n\n另一方面，像谷歌的Nano Banana 3和Niantic的Vega等新兴技术不断推动着AI的创新与应用。尽管这些技术在功能上日趋强大，但它们在实际应用中可能面临监管的阻碍。因此，如何在推动AI创新的同时，确保其安全性和道德性，将成为技术界亟待解决的难题。",
+    "story_ids": [
+      "story-6",
+      "story-8",
+      "story-3",
+      "story-5"
+    ]
+  }
+}

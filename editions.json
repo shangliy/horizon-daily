@@ -1,8 +1,27 @@
 {
-  "latest_date": "2026-12-08",
+  "latest_date": "2026-12-09",
   "default_language": "zh",
-  "updated_at": "2026-12-08T08:00:19Z",
+  "updated_at": "2026-12-09T07:23:35Z",
   "editions": [
+    {
+      "date": "2026-12-09",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "titles": {
+        "zh": "地平线每日快报",
+        "en": "Horizon Daily"
+      },
+      "selected_count": {
+        "zh": 15,
+        "en": 15
+      },
+      "top_headline": {
+        "zh": "vllm 项目发布 v0.35.0 版本",
+        "en": "vllm Project Releases Version 0.35.0 with New Models and Hardware Support"
+      }
+    },
     {
       "date": "2026-12-08",
       "languages": [

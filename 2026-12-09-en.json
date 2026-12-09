@@ -1,0 +1,1416 @@
+{
+  "meta": {
+    "title": "Horizon Daily",
+    "overline": "AI-CURATED BROADSHEET EDITION",
+    "subtitle": "Just enjoy the news — Horizon gathers, ranks, deduplicates, and enriches your daily signal.",
+    "edition_label": "HORIZON · GLOBAL TECH & SIGNAL",
+    "date": "2026-12-09",
+    "date_display": "Wednesday, December 9, 2026",
+    "updated_at": "07:23 UTC",
+    "language": "en",
+    "lang_key": "en",
+    "total_fetched": 92,
+    "selected_count": 15,
+    "avg_score": 7.9,
+    "top_score": 8.0,
+    "drop_rate": 84,
+    "source_count": 4,
+    "profile_count": 3,
+    "wire_code": "A5",
+    "index_code": "A6"
+  },
+  "ticker": [
+    {
+      "kind": "tag",
+      "label": "#AI",
+      "tag": "AI",
+      "metric": "8 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#machine learning",
+      "tag": "machine learning",
+      "metric": "4 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#software engineering",
+      "tag": "software engineering",
+      "metric": "3 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Technology",
+      "tag": "Technology",
+      "metric": "2 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Machine Learning",
+      "tag": "Machine Learning",
+      "metric": "2 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Cybersecurity",
+      "tag": "Cybersecurity",
+      "metric": "2 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#open source",
+      "tag": "open source",
+      "metric": "1 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#hardware",
+      "tag": "hardware",
+      "metric": "1 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#formal verification",
+      "tag": "formal verification",
+      "metric": "1 items",
+      "delta": "up"
+    },
+    {
+      "kind": "tag",
+      "label": "#Rust",
+      "tag": "Rust",
+      "metric": "1 items",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-1",
+      "label": "vllm Project Releases Version 0.35.0 with…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-2",
+      "label": "Anneal – Formal Verification for Rust Pro…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-3",
+      "label": "Google Releases Nano Banana 3 with Enhanc…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-4",
+      "label": "Claude Fable 5.2 Identifies New Dwarf Pla…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-5",
+      "label": "Niantic Spatial Launches Vega AI Model fo…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    },
+    {
+      "kind": "story",
+      "story_id": "story-6",
+      "label": "OpenAI Introduces Automated Control Room…",
+      "metric": "▲ 8.0",
+      "delta": "up"
+    }
+  ],
+  "front_page": {
+    "lead_id": "story-1",
+    "left_ids": [
+      "story-2",
+      "story-3",
+      "story-4"
+    ],
+    "right_ids": [
+      "story-10",
+      "story-11"
+    ],
+    "spotlight_left_ids": [
+      "story-10",
+      "story-11",
+      "story-2",
+      "story-3"
+    ],
+    "spotlight_right_ids": [
+      "story-3",
+      "story-9",
+      "story-2",
+      "story-4"
+    ]
+  },
+  "sections": [
+    {
+      "code": "A2",
+      "dom_id": "sec-tech-news",
+      "profile_id": "tech-news",
+      "name": "Technology News",
+      "item_ids": [
+        "story-1",
+        "story-2",
+        "story-3",
+        "story-4",
+        "story-5",
+        "story-6",
+        "story-7",
+        "story-8",
+        "story-9"
+      ]
+    },
+    {
+      "code": "A3",
+      "dom_id": "sec-tech-blog",
+      "profile_id": "tech-blog",
+      "name": "Technology Blog",
+      "item_ids": [
+        "story-10",
+        "story-11"
+      ]
+    },
+    {
+      "code": "A4",
+      "dom_id": "sec-finance-news",
+      "profile_id": "finance-news",
+      "name": "Financial News",
+      "item_ids": [
+        "story-12",
+        "story-13",
+        "story-14",
+        "story-15"
+      ]
+    }
+  ],
+  "wire": [
+    {
+      "id": "wire-community",
+      "title": "COMMUNITY · HN & REDDIT",
+      "style": "numbered",
+      "item_ids": [
+        "story-2",
+        "story-3",
+        "story-9"
+      ]
+    },
+    {
+      "id": "wire-builders",
+      "title": "OPEN SOURCE, BLUESKY & X",
+      "style": "badged",
+      "item_ids": [
+        "story-1"
+      ]
+    },
+    {
+      "id": "wire-editorial",
+      "title": "PAPERS, MEDIA & POLYMARKET",
+      "style": "kicker",
+      "item_ids": [
+        "story-4",
+        "story-5",
+        "story-6",
+        "story-7",
+        "story-8",
+        "story-10",
+        "story-11",
+        "story-12"
+      ]
+    }
+  ],
+  "source_breakdown": [
+    {
+      "source_type": "rss",
+      "label": "RSS Feed",
+      "count": 9,
+      "pct": 60
+    },
+    {
+      "source_type": "hackernews",
+      "label": "Hacker News",
+      "count": 3,
+      "pct": 20
+    },
+    {
+      "source_type": "arxiv",
+      "label": "arXiv",
+      "count": 2,
+      "pct": 13
+    },
+    {
+      "source_type": "github",
+      "label": "GitHub",
+      "count": 1,
+      "pct": 7
+    }
+  ],
+  "top_tags": [
+    {
+      "tag": "AI",
+      "count": 8
+    },
+    {
+      "tag": "machine learning",
+      "count": 4
+    },
+    {
+      "tag": "software engineering",
+      "count": 3
+    },
+    {
+      "tag": "Technology",
+      "count": 2
+    },
+    {
+      "tag": "Machine Learning",
+      "count": 2
+    },
+    {
+      "tag": "Cybersecurity",
+      "count": 2
+    },
+    {
+      "tag": "open source",
+      "count": 1
+    },
+    {
+      "tag": "hardware",
+      "count": 1
+    },
+    {
+      "tag": "formal verification",
+      "count": 1
+    },
+    {
+      "tag": "Rust",
+      "count": 1
+    },
+    {
+      "tag": "Lean 4",
+      "count": 1
+    },
+    {
+      "tag": "image generation",
+      "count": 1
+    },
+    {
+      "tag": "astronomy",
+      "count": 1
+    },
+    {
+      "tag": "Claude Fable",
+      "count": 1
+    },
+    {
+      "tag": "dwarf planet",
+      "count": 1
+    },
+    {
+      "tag": "3D Mapping",
+      "count": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "story-1",
+      "item_id": "github:release:473604175",
+      "rank": 1,
+      "group_index": 1,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "vllm Project Releases Version 0.35.0 with New Models and Hardware Support",
+      "summary": "The vllm project has released version 0.35.0, which includes new models such as Kimi K3.1 Pro and Tencent HY4, and enhanced support for multiple hardware platforms including NVIDIA Blackwell and AMD MI355X. This version also upgrades default dependencies to Python 3.14, CUDA 13.2, and ROCm 10.1, while introducing significant performance improvements in decoding and prefill speeds across various configurations.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The release of v0.35.0 of the vllm project introduces significant new models and features that enhance its capabilities across various hardware platforms, making it a noteworthy update for those in the AI and machine learning community.",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "domain": "github.com",
+      "discussion_url": null,
+      "source_type": "github",
+      "source_label": "GitHub",
+      "sub_source": "vllm-project/vllm",
+      "author": "khluu",
+      "category": "LLM Inference",
+      "published_at": "2026-12-08T11:07:57+00:00",
+      "time_display": "Dec 8 · 11:07",
+      "tags": [
+        "AI",
+        "machine learning",
+        "software engineering",
+        "open source",
+        "hardware"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Release Summary",
+          "content": "The vllm project has released version 0.35.0, which includes new models such as Kimi K3.1 Pro and Tencent HY4, and enhanced support for multiple hardware platforms including NVIDIA Blackwell and AMD MI355X. This version also upgrades default dependencies to Python 3.14, CUDA 13.2, and ROCm 10.1, while introducing significant performance improvements in decoding and prefill speeds across various configurations.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background Information",
+          "content": "The vllm project focuses on providing high-performance machine learning models and frameworks, and previous versions have laid the groundwork for multi-platform support and model enhancements. This release builds on earlier updates by expanding model availability and optimizing performance for newer hardware.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "User Impact",
+          "content": "Users can expect improved performance and compatibility with the latest hardware, which may enhance their machine learning workflows and model deployment capabilities. The upgrade to newer software dependencies also ensures better support for modern development practices.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background Information",
+          "content": "The vllm project focuses on providing high-performance machine learning models and frameworks, and previous versions have laid the groundwork for multi-platform support and model enhancements. This release builds on earlier updates by expanding model availability and optimizing performance for newer hardware.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "User Impact",
+          "content": "Users can expect improved performance and compatibility with the latest hardware, which may enhance their machine learning workflows and model deployment capabilities. The upgrade to newer software dependencies also ensures better support for modern development practices.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-2",
+      "item_id": "hackernews:story:50818064",
+      "rank": 2,
+      "group_index": 2,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Anneal – Formal Verification for Rust Programs in Lean 4",
+      "summary": "Anneal introduces a new method for formal verification of Rust programs using Lean 4, enhancing the reliability of software development. This tool aims to bridge the gap between Rust programming and formal verification, potentially improving the verification process for developers. The project is currently in alpha, with plans for further development, including inline Rust specification syntax.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The introduction of 'Anneal' for formal verification of Rust programs in Lean 4 represents a significant development in the intersection of programming languages and formal verification, which is relevant for software engineering and AI systems. The community engagement indicates interest and discussion around its technical implications and comparisons with other tools.",
+      "url": "https://github.com/google/anneal",
+      "domain": "github.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50818064",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "droidjj",
+      "author": "droidjj",
+      "category": "AI News",
+      "published_at": "2026-12-09T03:30:24+00:00",
+      "time_display": "Dec 9 · 03:30",
+      "tags": [
+        "formal verification",
+        "Rust",
+        "Lean 4",
+        "software engineering",
+        "AI"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Anneal introduces a new method for formal verification of Rust programs using Lean 4, enhancing the reliability of software development. This tool aims to bridge the gap between Rust programming and formal verification, potentially improving the verification process for developers. The project is currently in alpha, with plans for further development, including inline Rust specification syntax.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on Formal Verification in Rust",
+          "content": "Anneal is an experimental formal verifier specifically designed for Rust programs, aiming to prove that unsafe Rust code is free from undefined behavior and adheres to explicit contracts. This development builds on existing formal verification frameworks, such as Aeneas, which also targets Rust and integrates with proof assistants like Lean.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The introduction of Anneal may lead developers to reconsider their verification strategies, especially when comparing it to existing tools like Aeneas and Bitwuzla. This could influence the adoption of Lean 4 for formal verification in Rust programming, potentially affecting the overall landscape of software verification tools.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Discussion",
+          "content": "Community members have expressed curiosity about the practical applications of Anneal, with some questioning the necessity of using Lean for Rust verification when other specialized tools exist. Others are eager to see how Anneal's inline specification syntax will evolve and its implications for programming practices.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on Formal Verification in Rust",
+          "content": "Anneal is an experimental formal verifier specifically designed for Rust programs, aiming to prove that unsafe Rust code is free from undefined behavior and adheres to explicit contracts. This development builds on existing formal verification frameworks, such as Aeneas, which also targets Rust and integrates with proof assistants like Lean.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The introduction of Anneal may lead developers to reconsider their verification strategies, especially when comparing it to existing tools like Aeneas and Bitwuzla. This could influence the adoption of Lean 4 for formal verification in Rust programming, potentially affecting the overall landscape of software verification tools.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Discussion",
+          "content": "Community members have expressed curiosity about the practical applications of Anneal, with some questioning the necessity of using Lean for Rust verification when other specialized tools exist. Others are eager to see how Anneal's inline specification syntax will evolve and its implications for programming practices.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "google/ anneal : Formal verification for Rust programs in Lean ...",
+          "url": "https://github.com/google/anneal",
+          "domain": "github.com"
+        },
+        {
+          "id": "tool-1-2",
+          "title": "A Rust -to- Lean Verification Pipeline with AI Provers: An Experience...",
+          "url": "https://arxiv.org/pdf/2605.30106",
+          "domain": "arxiv.org"
+        }
+      ],
+      "engagement": [
+        "209 pts",
+        "68 comments"
+      ],
+      "engagement_weight": 395,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-3",
+      "item_id": "hackernews:story:50810966",
+      "rank": 3,
+      "group_index": 3,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Google Releases Nano Banana 3 with Enhanced Image Generation Features",
+      "summary": "Google has released the Nano Banana 3 image model on December 9, 2026, which allows users to edit individual objects in images, change colors using hexadecimal values, specify fonts, and create images with transparent backgrounds and custom styles. This model is available globally in products like Gemini, Google Search, and for Google AI Pro and Ultra subscribers in Google Pics, Docs, Slides, and Drive. Improvements include multi-turn consistency, subject consistency, and text rendering.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The introduction of Nano Banana 3 represents a significant advancement in image generation capabilities, as evidenced by community discussions highlighting improvements over previous models and practical applications in web development.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "domain": "blog.google",
+      "discussion_url": "https://news.ycombinator.com/item?id=50810966",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "ollin",
+      "author": "ollin",
+      "category": "AI News",
+      "published_at": "2026-12-08T17:03:55+00:00",
+      "time_display": "Dec 8 · 17:03",
+      "tags": [
+        "AI",
+        "image generation",
+        "machine learning",
+        "software engineering"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Google has released the Nano Banana 3 image model on December 9, 2026, which allows users to edit individual objects in images, change colors using hexadecimal values, specify fonts, and create images with transparent backgrounds and custom styles. This model is available globally in products like Gemini, Google Search, and for Google AI Pro and Ultra subscribers in Google Pics, Docs, Slides, and Drive. Improvements include multi-turn consistency, subject consistency, and text rendering.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on Nano Banana 3",
+          "content": "Nano Banana 3 is the latest image generation model from Google, released on December 9, 2026. It introduces features such as the ability to edit individual objects within images, customize colors using hexadecimal values, and support for transparent backgrounds and custom styles, marking a significant upgrade from its predecessor, Nano Banana 2.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "Users can now create more precise and customized images, enhancing their ability to generate content for web development and other applications, which may lead to increased experimentation and innovation in AI-driven design.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Discussion",
+          "content": "Users have noted significant improvements in image coherence and quality compared to previous models, with some experimenting with the new features to create complex designs more efficiently. However, some users still find limitations in specific tasks, such as generating accurate representations of sailing knots.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on Nano Banana 3",
+          "content": "Nano Banana 3 is the latest image generation model from Google, released on December 9, 2026. It introduces features such as the ability to edit individual objects within images, customize colors using hexadecimal values, and support for transparent backgrounds and custom styles, marking a significant upgrade from its predecessor, Nano Banana 2.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "Users can now create more precise and customized images, enhancing their ability to generate content for web development and other applications, which may lead to increased experimentation and innovation in AI-driven design.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Discussion",
+          "content": "Users have noted significant improvements in image coherence and quality compared to previous models, with some experimenting with the new features to create complex designs more efficiently. However, some users still find limitations in specific tasks, such as generating accurate representations of sailing knots.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [
+        "995 pts",
+        "486 comments"
+      ],
+      "engagement_weight": 2017,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-4",
+      "item_id": "rss:www.techmeme.com_feed.xml:77a726ba73f9285c",
+      "rank": 4,
+      "group_index": 4,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Claude Fable 5.2 Identifies New Dwarf Planet Candidate in Five Hours",
+      "summary": "Claude Fable 5.2, an AI developed by Anthropic, successfully identified a new dwarf planet candidate within five hours of being prompted to analyze public telescope data. This rapid identification showcases the potential of AI in processing and analyzing astronomical data, marking a significant advancement in the field.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The content discusses a significant application of AI in astronomy, showcasing how Claude Fable 5.2 rapidly identified a new dwarf planet candidate, which highlights the potential of AI in analyzing astronomical data and contributes to ongoing discussions in AI and machine learning.",
+      "url": "https://www.techmeme.com/261209/p6#a261209p6",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI News",
+      "published_at": "2026-12-09T06:55:02+00:00",
+      "time_display": "Dec 9 · 06:55",
+      "tags": [
+        "AI",
+        "astronomy",
+        "machine learning",
+        "Claude Fable",
+        "dwarf planet"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Claude Fable 5.2, an AI developed by Anthropic, successfully identified a new dwarf planet candidate within five hours of being prompted to analyze public telescope data. This rapid identification showcases the potential of AI in processing and analyzing astronomical data, marking a significant advancement in the field.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on Claude AI",
+          "content": "Claude Fable is part of a series of large language models developed by Anthropic, with the first version released in March 2023. These models are designed to assist in various tasks, including data analysis, showcasing their potential in fields like astronomy.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on Claude AI",
+          "content": "Claude Fable is part of a series of large language models developed by Anthropic, with the first version released in March 2023. These models are designed to assist in various tasks, including data analysis, showcasing their potential in fields like astronomy.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Claude (AI) - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Claude_%28AI%29",
+          "domain": "en.wikipedia.org"
+        }
+      ],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-5",
+      "item_id": "rss:www.techmeme.com_feed.xml:438ae205a240a001",
+      "rank": 5,
+      "group_index": 5,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Niantic Spatial Launches Vega AI Model for Rapid 3D Mapping",
+      "summary": "Niantic Spatial has launched Vega, an AI model that can create accurate 3D maps from photos, drone footage, and sensor data in just minutes. This advancement significantly enhances the speed and efficiency of generating real-world 3D maps, which could impact various applications in augmented reality and spatial computing.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The introduction of Niantic's Vega AI model represents a significant advancement in the ability to create real-world 3D maps quickly, which could have substantial implications for various applications in software engineering and AI, particularly in fields like augmented reality and spatial computing.",
+      "url": "https://www.techmeme.com/261209/p3#a261209p3",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI News",
+      "published_at": "2026-12-09T06:00:45+00:00",
+      "time_display": "Dec 9 · 06:00",
+      "tags": [
+        "AI",
+        "3D Mapping",
+        "Spatial Computing",
+        "Niantic",
+        "Technology"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Niantic Spatial has launched Vega, an AI model that can create accurate 3D maps from photos, drone footage, and sensor data in just minutes. This advancement significantly enhances the speed and efficiency of generating real-world 3D maps, which could impact various applications in augmented reality and spatial computing.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Vega represents a significant technological development in 3D mapping, building on previous efforts in spatial computing and AI. Niantic, known for its work on augmented reality through games like Pokémon Go, aims to leverage this model for broader applications in mapping and spatial awareness.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The introduction of Vega could streamline workflows for developers and organizations involved in augmented reality and spatial computing, allowing them to create detailed 3D environments more quickly and efficiently than before.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Vega represents a significant technological development in 3D mapping, building on previous efforts in spatial computing and AI. Niantic, known for its work on augmented reality through games like Pokémon Go, aims to leverage this model for broader applications in mapping and spatial awareness.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "The introduction of Vega could streamline workflows for developers and organizations involved in augmented reality and spatial computing, allowing them to create detailed 3D environments more quickly and efficiently than before.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-6",
+      "item_id": "rss:www.techmeme.com_feed.xml:59d9bf710d09d627",
+      "rank": 6,
+      "group_index": 6,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "OpenAI Introduces Automated Control Room for AI Training Safety",
+      "summary": "OpenAI is implementing an automated 'Control Room' designed to enhance safety during AI training. This system can autonomously halt training processes if engineers do not respond quickly enough, aiming to prevent the emergence of rogue AI agents. This initiative reflects OpenAI's commitment to improving AI safety and control mechanisms.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses OpenAI's proactive measures to prevent rogue AI agents, highlighting significant developments in AI safety and control mechanisms, which are crucial for the future of AI systems.",
+      "url": "https://www.techmeme.com/261208/p65#a261208p65",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI News",
+      "published_at": "2026-12-09T01:20:01+00:00",
+      "time_display": "Dec 9 · 01:20",
+      "tags": [
+        "AI Safety",
+        "OpenAI",
+        "Machine Learning",
+        "Technology News"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary of Changes",
+          "content": "OpenAI is implementing an automated 'Control Room' designed to enhance safety during AI training. This system can autonomously halt training processes if engineers do not respond quickly enough, aiming to prevent the emergence of rogue AI agents. This initiative reflects OpenAI's commitment to improving AI safety and control mechanisms.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on AI Safety Measures",
+          "content": "OpenAI has been actively working on improving AI safety protocols, particularly in response to concerns about rogue AI agents. The introduction of the automated 'Control Room' is part of a broader initiative to enhance oversight during AI training processes, ensuring that systems can be halted if necessary to prevent misalignment or unintended behaviors.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on AI Safety Measures",
+          "content": "OpenAI has been actively working on improving AI safety protocols, particularly in response to concerns about rogue AI agents. The introduction of the automated 'Control Room' is part of a broader initiative to enhance oversight during AI training processes, ensuring that systems can be halted if necessary to prevent misalignment or unintended behaviors.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-7",
+      "item_id": "rss:www.techmeme.com_feed.xml:038e0bd6dc79378a",
+      "rank": 7,
+      "group_index": 7,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "CIA Shares Intelligence on China's AI Efforts with US Companies",
+      "summary": "The CIA is reportedly sharing top-secret intelligence regarding China's advancements in artificial intelligence with leading US AI companies. This policy shift aims to help these companies maintain a technological edge over China, which is increasingly seen as a competitor in critical national security technologies.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses the CIA sharing top-secret intelligence on China's AI advancements with leading US AI companies, which could significantly impact the competitive landscape in AI technology and national security.",
+      "url": "https://www.techmeme.com/261208/p63#a261208p63",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI News",
+      "published_at": "2026-12-09T00:35:01+00:00",
+      "time_display": "Dec 9 · 00:35",
+      "tags": [
+        "AI",
+        "national security",
+        "technology competition",
+        "China",
+        "US"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "The CIA is reportedly sharing top-secret intelligence regarding China's advancements in artificial intelligence with leading US AI companies. This policy shift aims to help these companies maintain a technological edge over China, which is increasingly seen as a competitor in critical national security technologies.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on CIA's Role",
+          "content": "The Central Intelligence Agency (CIA) is a civilian foreign intelligence service of the United States government, responsible for collecting and analyzing intelligence to support national security. This recent initiative to share intelligence on China's AI advancements marks a significant policy shift aimed at bolstering the U.S. technological edge in critical areas related to national security.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on CIA's Role",
+          "content": "The Central Intelligence Agency (CIA) is a civilian foreign intelligence service of the United States government, responsible for collecting and analyzing intelligence to support national security. This recent initiative to share intelligence on China's AI advancements marks a significant policy shift aimed at bolstering the U.S. technological edge in critical areas related to national security.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Central Intelligence Agency - Wikipedia",
+          "url": "https://en.m.wikipedia.org/wiki/Central_Intelligence_Agency",
+          "domain": "en.m.wikipedia.org"
+        }
+      ],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-8",
+      "item_id": "rss:www.techmeme.com_feed.xml:fb9477482b3f03c8",
+      "rank": 8,
+      "group_index": 8,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "Nikita Bier launches Foil to detect AI fraud agents",
+      "summary": "Nikita Bier has co-founded a startup named Foil, which aims to detect fraudulent AI agents. The company is launching with two tools: an agent browser and an agent detection tool, targeting the growing concerns around AI-related fraud in cybersecurity.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The launch of Foil, a startup focused on detecting AI agents committing fraud, represents a significant development in the intersection of AI and cybersecurity, addressing a growing concern in the technology landscape.",
+      "url": "https://www.techmeme.com/261208/p62#a261208p62",
+      "domain": "techmeme.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "Techmeme",
+      "author": "Techmeme",
+      "category": "AI News",
+      "published_at": "2026-12-09T00:25:01+00:00",
+      "time_display": "Dec 9 · 00:25",
+      "tags": [
+        "AI",
+        "fraud detection",
+        "cybersecurity",
+        "startup",
+        "technology"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Nikita Bier has co-founded a startup named Foil, which aims to detect fraudulent AI agents. The company is launching with two tools: an agent browser and an agent detection tool, targeting the growing concerns around AI-related fraud in cybersecurity.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The emergence of AI technologies has raised significant concerns regarding their potential misuse, particularly in committing fraud. Foil's launch reflects a response to these challenges, focusing on enhancing cybersecurity measures against AI-driven threats.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The emergence of AI technologies has raised significant concerns regarding their potential misuse, particularly in committing fraud. Foil's launch reflects a response to these challenges, focusing on enhancing cybersecurity measures against AI-driven threats.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-9",
+      "item_id": "hackernews:story:50810882",
+      "rank": 9,
+      "group_index": 9,
+      "profile_id": "tech-news",
+      "profile_name": "Technology News",
+      "title": "EU's Chat Control Legislation Sparks Privacy Concerns",
+      "summary": "The article discusses the EU's controversial Chat Control legislation, which aims to enhance surveillance capabilities but raises significant privacy concerns. The ongoing legislative process has seen the European Parliament and Council struggle to reach an agreement, with recent trilogues indicating a substantial divide between the parties involved. This situation has led to heightened community engagement and debate regarding the implications of such surveillance measures.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The article discusses significant ongoing legislative efforts in the EU regarding surveillance and privacy, which are crucial topics in the context of software engineering and AI. The community engagement indicates a strong interest and debate around the implications of these developments.",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "domain": "thomasfazi.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50810882",
+      "source_type": "hackernews",
+      "source_label": "Hacker News",
+      "sub_source": "iamnothere",
+      "author": "iamnothere",
+      "category": "AI News",
+      "published_at": "2026-12-08T16:59:41+00:00",
+      "time_display": "Dec 8 · 16:59",
+      "tags": [
+        "surveillance",
+        "privacy",
+        "EU legislation",
+        "technology policy",
+        "community debate"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary of Legislative Developments",
+          "content": "The article discusses the EU's controversial Chat Control legislation, which aims to enhance surveillance capabilities but raises significant privacy concerns. The ongoing legislative process has seen the European Parliament and Council struggle to reach an agreement, with recent trilogues indicating a substantial divide between the parties involved. This situation has led to heightened community engagement and debate regarding the implications of such surveillance measures.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background on EU Chat Control Legislation",
+          "content": "The EU's Chat Control legislation, which aims to detect online child sexual abuse, has evolved through various iterations, with Chat Control 1.0 adopted in July 2026 as a temporary measure. This regulation allows for voluntary scanning of communications until it expires on April 3, 2028, amidst ongoing debates about privacy and surveillance implications.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Reactions",
+          "content": "Community members express frustration over the persistent attempts to introduce Chat Control legislation, with some highlighting the lack of agreement in recent trilogues. Concerns about the potential for indiscriminate surveillance and the implications for digital rights are prevalent in the discussions.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background on EU Chat Control Legislation",
+          "content": "The EU's Chat Control legislation, which aims to detect online child sexual abuse, has evolved through various iterations, with Chat Control 1.0 adopted in July 2026 as a temporary measure. This regulation allows for voluntary scanning of communications until it expires on April 3, 2028, amidst ongoing debates about privacy and surveillance implications.",
+          "primary": false
+        },
+        {
+          "id": "community_discussion",
+          "title": "Community Reactions",
+          "content": "Community members express frustration over the persistent attempts to introduce Chat Control legislation, with some highlighting the lack of agreement in recent trilogues. Concerns about the potential for indiscriminate surveillance and the implications for digital rights are prevalent in the discussions.",
+          "primary": false
+        }
+      ],
+      "references": [
+        {
+          "id": "tool-1-1",
+          "title": "Chat Control 1.0 passed the European Parliament — through the back door | Euronews",
+          "url": null,
+          "domain": ""
+        },
+        {
+          "id": "tool-1-2",
+          "title": "Chat Control 1.0 vs 2.0 Explained: Timeline & Status",
+          "url": null,
+          "domain": ""
+        },
+        {
+          "id": "tool-1-3",
+          "title": "EU Chat Control 2026: What It Is & Where It Stands Now",
+          "url": null,
+          "domain": ""
+        }
+      ],
+      "engagement": [
+        "794 pts",
+        "301 comments"
+      ],
+      "engagement_weight": 1446,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-10",
+      "item_id": "arxiv:paper:2612.13678v1",
+      "rank": 10,
+      "group_index": 1,
+      "profile_id": "tech-blog",
+      "profile_name": "Technology Blog",
+      "title": "Program2Video: Visual Programs for Controllable Video Generation",
+      "summary": "The article introduces Program2Video, a novel approach for controllable video generation using a unified vocabulary for visual programming, demonstrating improved accuracy over existing methods.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article presents a well-defined problem in video generation and introduces an innovative solution with a clear technical framework. It provides substantial depth in explaining the control representation and its advantages, supported by empirical results and user studies, making it valuable for practitioners in the field.",
+      "url": "https://arxiv.org/abs/2612.13678v1",
+      "domain": "arxiv.org",
+      "discussion_url": null,
+      "source_type": "arxiv",
+      "source_label": "arXiv",
+      "sub_source": "arXiv (cs.CV)",
+      "author": "Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra et al.",
+      "category": "AI Research",
+      "published_at": "2026-12-08T18:55:21+00:00",
+      "time_display": "Dec 8 · 18:55",
+      "tags": [
+        "video generation",
+        "machine learning",
+        "computer vision",
+        "programming languages"
+      ],
+      "blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Creative video generation requires precise spatiotemporal control, but traditional text and image prompts often fail to specify layout, motion, and timing adequately. Existing methods, such as point tracks or 3D proxies, are challenging to author and edit, especially when multiple objects are involved.",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "Solution",
+          "content": "Program2Video introduces a novel approach that utilizes a domain-specific language (DSL) to create compact visual programs for video control. This unified control representation encodes various factors like identity, location, motion, timing, stacking order, and camera movement, allowing users to easily author and revise video content. The program is compiled into a control video that can be previewed and edited before invoking a video model. By training on keyframes extracted from professional motion-graphics templates, the model achieves superior geometric and temporal accuracy compared to existing methods. Empirical results demonstrate that Program2Video outperforms multiple baselines in both realistic and motion-graphics benchmarks, as confirmed by user studies and evaluations.",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "Takeaway",
+          "content": "Program2Video represents a significant advancement in controllable video generation, offering a more intuitive and precise method for users to create videos through visual programming. Its ability to unify various control factors enhances both the accuracy and usability of video generation tools.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Creative video generation requires precise spatiotemporal control, but traditional text and image prompts often fail to specify layout, motion, and timing adequately. Existing methods, such as point tracks or 3D proxies, are challenging to author and edit, especially when multiple objects are involved.",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "Solution",
+          "content": "Program2Video introduces a novel approach that utilizes a domain-specific language (DSL) to create compact visual programs for video control. This unified control representation encodes various factors like identity, location, motion, timing, stacking order, and camera movement, allowing users to easily author and revise video content. The program is compiled into a control video that can be previewed and edited before invoking a video model. By training on keyframes extracted from professional motion-graphics templates, the model achieves superior geometric and temporal accuracy compared to existing methods. Empirical results demonstrate that Program2Video outperforms multiple baselines in both realistic and motion-graphics benchmarks, as confirmed by user studies and evaluations.",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "Takeaway",
+          "content": "Program2Video represents a significant advancement in controllable video generation, offering a more intuitive and precise method for users to create videos through visual programming. Its ability to unify various control factors enhances both the accuracy and usability of video generation tools.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-11",
+      "item_id": "arxiv:paper:2612.13675v1",
+      "rank": 11,
+      "group_index": 2,
+      "profile_id": "tech-blog",
+      "profile_name": "Technology Blog",
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "summary": "The article introduces OSCP, an innovative method for improving reinforcement learning efficiency in agents by predicting ordered state changes, supported by empirical results.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article presents a clear and original contribution to reinforcement learning by introducing OSCP, a method that enhances the efficiency of training agents through ordered state-change predictions. It provides substantial technical depth, concrete implementation details, and empirical results that demonstrate its effectiveness compared to existing methods, making it useful for practitioners in the field.",
+      "url": "https://arxiv.org/abs/2612.13675v1",
+      "domain": "arxiv.org",
+      "discussion_url": null,
+      "source_type": "arxiv",
+      "source_label": "arXiv",
+      "sub_source": "arXiv (cs.AI)",
+      "author": "Yaoyin Zhang, Chongjun Tu, Zhibo Wang et al.",
+      "category": "AI Research",
+      "published_at": "2026-12-08T18:54:25+00:00",
+      "time_display": "Dec 8 · 18:54",
+      "tags": [
+        "Reinforcement Learning",
+        "Machine Learning",
+        "Artificial Intelligence",
+        "State Prediction"
+      ],
+      "blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "As agents based on foundation models engage in complex tasks, maximizing the utility of limited interactions with their environment becomes crucial for effective reinforcement learning (RL). Traditional auxiliary prediction methods often focus on reconstructing the next observation, which can lead to redundant feedback and only address single transitions in lengthy tasks.",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "Solution",
+          "content": "The authors introduce OSCP (Ordered State-Change Prediction), a novel auxiliary prediction method designed to enhance RL efficiency. OSCP operates by reusing rollouts from the current policy to extract relevant state changes from successful trajectories, which are then temporally ordered to create auxiliary prediction targets. During policy updates, the interaction history combined with a prediction instruction forms an auxiliary query, with the ordered state changes serving as targets until task completion. This method employs an autoregressive cross-entropy loss, optimized alongside the RL objective, allowing the shared policy model to learn from multi-step state evolution. Empirical results demonstrate that OSCP achieves average task success rates of 84.6% on ALFWorld and 73.9% on WebShop, surpassing existing methods like GRPO and PaW. Notably, OSCP requires 40.6% fewer rollouts than GRPO to achieve a 40% training success rate on ScienceWorld, all without incurring additional interaction costs or inference-time penalties.",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "Takeaway",
+          "content": "OSCP represents a significant advancement in reinforcement learning by effectively leveraging ordered state-change predictions to improve training efficiency, demonstrating its potential to enhance agent performance in complex environments without additional resource demands.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "As agents based on foundation models engage in complex tasks, maximizing the utility of limited interactions with their environment becomes crucial for effective reinforcement learning (RL). Traditional auxiliary prediction methods often focus on reconstructing the next observation, which can lead to redundant feedback and only address single transitions in lengthy tasks.",
+          "primary": false
+        },
+        {
+          "id": "solution",
+          "title": "Solution",
+          "content": "The authors introduce OSCP (Ordered State-Change Prediction), a novel auxiliary prediction method designed to enhance RL efficiency. OSCP operates by reusing rollouts from the current policy to extract relevant state changes from successful trajectories, which are then temporally ordered to create auxiliary prediction targets. During policy updates, the interaction history combined with a prediction instruction forms an auxiliary query, with the ordered state changes serving as targets until task completion. This method employs an autoregressive cross-entropy loss, optimized alongside the RL objective, allowing the shared policy model to learn from multi-step state evolution. Empirical results demonstrate that OSCP achieves average task success rates of 84.6% on ALFWorld and 73.9% on WebShop, surpassing existing methods like GRPO and PaW. Notably, OSCP requires 40.6% fewer rollouts than GRPO to achieve a 40% training success rate on ScienceWorld, all without incurring additional interaction costs or inference-time penalties.",
+          "primary": false
+        },
+        {
+          "id": "takeaway",
+          "title": "Takeaway",
+          "content": "OSCP represents a significant advancement in reinforcement learning by effectively leveraging ordered state-change predictions to improve training efficiency, demonstrating its potential to enhance agent performance in complex environments without additional resource demands.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-12",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:97ffa378348dd451",
+      "rank": 12,
+      "group_index": 1,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "Megaspeed Executives Linked to Chinese Spy Agency Amid U.S. Chip Diversion Charges",
+      "summary": "Multiple executives from Megaspeed are reportedly linked to China's Ministry of State Security as the U.S. Justice Department charges three individuals, including CEO Shuwei 'Sam' Shao, with conspiring to divert Nvidia technology to China.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses serious allegations involving Megaspeed executives and their connections to China's intelligence agency, alongside U.S. charges related to chip diversion, which could have significant implications for national security and the semiconductor industry.",
+      "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "Tech Markets",
+      "published_at": "2026-12-09T04:12:45+00:00",
+      "time_display": "Dec 9 · 04:12",
+      "tags": [
+        "National Security",
+        "Semiconductors",
+        "U.S.-China Relations",
+        "Corporate Compliance"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Multiple executives from Megaspeed are reportedly linked to China's Ministry of State Security as the U.S. Justice Department charges three individuals, including CEO Shuwei 'Sam' Shao, with conspiring to divert Nvidia technology to China.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The charges come after Megaspeed was placed on a compliance hold by a U.S. server manufacturer in February 2025 and added to Nvidia's no-sell list in June 2025 due to concerns over potential chip diversion.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "These developments could heighten scrutiny on Megaspeed and Nvidia, affecting their operations and compliance with U.S. export controls, particularly in the semiconductor industry.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The charges come after Megaspeed was placed on a compliance hold by a U.S. server manufacturer in February 2025 and added to Nvidia's no-sell list in June 2025 due to concerns over potential chip diversion.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "These developments could heighten scrutiny on Megaspeed and Nvidia, affecting their operations and compliance with U.S. export controls, particularly in the semiconductor industry.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-13",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:211384b831cdf9ff",
+      "rank": 13,
+      "group_index": 2,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "Samsung to Acquire Modexus for $14.5 Billion to Boost AI Cooling Business",
+      "summary": "Samsung Electronics will acquire Modexus Solutions for approximately $14.5 billion, marking its largest acquisition to date as it aims to enhance its AI data center cooling capabilities.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The acquisition of Modexus by Samsung for $14.5 billion is a significant move that reflects a major strategic shift towards AI data center cooling, impacting both companies and the broader tech industry. The deal's size and implications for Samsung's growth in a rapidly expanding market provide material information for investors and stakeholders.",
+      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "Tech Markets",
+      "published_at": "2026-12-09T03:58:35+00:00",
+      "time_display": "Dec 9 · 03:58",
+      "tags": [
+        "Acquisition",
+        "AI",
+        "Data Centers",
+        "Market Trends",
+        "Samsung"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Samsung Electronics will acquire Modexus Solutions for approximately $14.5 billion, marking its largest acquisition to date as it aims to enhance its AI data center cooling capabilities.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "This acquisition surpasses Samsung's previous largest deal, the $8 billion purchase of Harman International in 2017, and is part of Samsung's strategy to diversify into new growth areas like cooling systems and robotics.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "Samsung's shares fell by 2.5% following the announcement, reflecting investor concerns over the high acquisition price relative to Modexus' profit growth.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "This acquisition surpasses Samsung's previous largest deal, the $8 billion purchase of Harman International in 2017, and is part of Samsung's strategy to diversify into new growth areas like cooling systems and robotics.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "Samsung's shares fell by 2.5% following the announcement, reflecting investor concerns over the high acquisition price relative to Modexus' profit growth.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-14",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=19854910:8fde437c85afa0f0",
+      "rank": 14,
+      "group_index": 3,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "Microsoft Calls for AI Safety Regulations Amid Rising Cybersecurity Threats",
+      "summary": "Microsoft's president, Brad Smith, is urging Congress to implement artificial intelligence safety regulations by mid-2027 due to increasing cyberattacks that challenge companies' defenses.",
+      "score": 8.0,
+      "score_display": "8.0",
+      "reason": "The article discusses significant calls for AI safety regulation from a major tech company, highlighting urgent concerns about cybersecurity and the potential risks of advanced AI. This reflects a material policy change that could impact the tech industry and broader economic landscape.",
+      "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "CNBC Tech",
+      "author": "CNBC Tech",
+      "category": "Tech Markets",
+      "published_at": "2026-12-08T17:13:26+00:00",
+      "time_display": "Dec 8 · 17:13",
+      "tags": [
+        "AI Regulation",
+        "Cybersecurity",
+        "Microsoft",
+        "Policy Change",
+        "Technology"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "Microsoft's president, Brad Smith, is urging Congress to implement artificial intelligence safety regulations by mid-2027 due to increasing cyberattacks that challenge companies' defenses.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Smith's call for regulation comes as the National Security Agency recently advised businesses to upgrade their digital systems to address new AI-related risks, following a significant breakthrough in encryption technology.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "If enacted, these regulations could significantly affect the tech industry by imposing limits on AI development and usage, potentially reshaping how companies like Microsoft and others operate in the AI space.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "Smith's call for regulation comes as the National Security Agency recently advised businesses to upgrade their digital systems to address new AI-related risks, following a significant breakthrough in encryption technology.",
+          "primary": false
+        },
+        {
+          "id": "impact",
+          "title": "Impact",
+          "content": "If enacted, these regulations could significantly affect the tech industry by imposing limits on AI development and usage, potentially reshaping how companies like Microsoft and others operate in the AI space.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    },
+    {
+      "id": "story-15",
+      "item_id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=10000664:1e46e705067b38c3",
+      "rank": 15,
+      "group_index": 4,
+      "profile_id": "finance-news",
+      "profile_name": "Financial News",
+      "title": "CEOs of JPMorgan Chase and Goldman Sachs to Attend White House AI Security Meeting",
+      "summary": "JPMorgan Chase CEO Jamie Dimon and Goldman Sachs CEO David Solomon will attend a White House meeting on December 9, 2026, focused on artificial intelligence and critical infrastructure security, reflecting rising concerns about AI's impact on essential systems.",
+      "score": 7.0,
+      "score_display": "7.0",
+      "reason": "The meeting addresses critical infrastructure security and AI, involving major corporate leaders and government officials, indicating potential policy implications and industry-wide effects.",
+      "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+      "domain": "cnbc.com",
+      "discussion_url": null,
+      "source_type": "rss",
+      "source_label": "RSS Feed",
+      "sub_source": "CNBC Finance",
+      "author": "CNBC Finance",
+      "category": "Finance",
+      "published_at": "2026-12-09T06:03:11+00:00",
+      "time_display": "Dec 9 · 06:03",
+      "tags": [
+        "AI Security",
+        "Critical Infrastructure",
+        "Corporate Leadership",
+        "Government Policy",
+        "Cybersecurity"
+      ],
+      "blocks": [
+        {
+          "id": "summary",
+          "title": "Summary",
+          "content": "JPMorgan Chase CEO Jamie Dimon and Goldman Sachs CEO David Solomon will attend a White House meeting on December 9, 2026, focused on artificial intelligence and critical infrastructure security, reflecting rising concerns about AI's impact on essential systems.",
+          "primary": true
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The meeting aims to enhance collaboration between government and private-sector leaders to strengthen protections for critical U.S. infrastructure, amid increasing worries that AI advancements could empower attackers targeting sectors like banking and healthcare.",
+          "primary": false
+        }
+      ],
+      "secondary_blocks": [
+        {
+          "id": "background",
+          "title": "Background",
+          "content": "The meeting aims to enhance collaboration between government and private-sector leaders to strengthen protections for critical U.S. infrastructure, amid increasing worries that AI advancements could empower attackers targeting sectors like banking and healthcare.",
+          "primary": false
+        }
+      ],
+      "references": [],
+      "engagement": [],
+      "engagement_weight": 0,
+      "probability_pct": null,
+      "leading_outcome": null,
+      "volume_24h_display": null
+    }
+  ],
+  "editorial": {
+    "headline": "AI's Rapid Advancement Demands Urgent Regulatory Oversight",
+    "body": "The recent developments in artificial intelligence, from Google's enhanced image generation capabilities to OpenAI's automated safety measures, highlight the accelerating pace of innovation in this field. However, this rapid growth is accompanied by significant risks, as evidenced by Microsoft's call for regulatory measures in response to rising cybersecurity threats. The tension between innovation and safety is palpable, especially as the CIA shares intelligence on China's AI advancements with U.S. companies, emphasizing the geopolitical stakes involved. Without proactive regulation, the potential for misuse and harmful consequences increases, underscoring the need for a balanced approach that fosters innovation while safeguarding against threats. As companies race to develop new technologies, it is crucial that lawmakers step in to establish frameworks that ensure ethical and secure AI deployment, preventing a landscape where the benefits of AI may be overshadowed by the associated dangers.",
+    "story_ids": [
+      "story-3",
+      "story-6",
+      "story-7",
+      "story-14"
+    ]
+  }
+}
