@@ -1,8 +1,27 @@
 {
-  "latest_date": "2026-12-09",
+  "latest_date": "2026-12-10",
   "default_language": "zh",
-  "updated_at": "2026-12-09T07:23:35Z",
+  "updated_at": "2026-12-10T11:00:57Z",
   "editions": [
+    {
+      "date": "2026-12-10",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "titles": {
+        "zh": "地平线每日快报",
+        "en": "Horizon Daily"
+      },
+      "selected_count": {
+        "zh": 16,
+        "en": 16
+      },
+      "top_headline": {
+        "zh": "研究人员称攻击者正在利用 NemesIIS，影响 1500 多台 Microsoft IIS 服务器",
+        "en": "Critical Microsoft IIS Vulnerability NemesIIS Actively Exploited"
+      }
+    },
     {
       "date": "2026-12-09",
       "languages": [
